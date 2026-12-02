@@ -412,5 +412,161 @@
     "explanation": "",
     "source": "課本第 7-39 頁，歷屆試題區，已核對課本印刷答案。",
     "images": []
+  },
+  {
+    "id": "ch07-lab-08",
+    "chapter": 7,
+    "paper": "lab",
+    "number": 8,
+    "year": 106,
+    "page": "7-39",
+    "stem": "關於金氧半場效電晶體（MOSFET）放大電路常見的三種基本架構，共源極（Common Source）、共汲極（Common Drain）、共閘極（Common Gate），下列敘述何者正確？",
+    "options": [
+      "共源極放大電路中，輸入電壓信號經由閘極送入，輸出電壓信號經由汲極取出，且輸出與輸入電壓信號必定會同相位",
+      "共閘極放大電路中，輸出與輸入電壓信號之相位接近，且具有較低之輸入阻抗",
+      "共汲極放大電路中，具有低輸入阻抗，且電壓增益大於 1",
+      "共汲極放大電路中，具有高輸入阻抗與低輸出阻抗，可適用於阻抗匹配之用，且輸出電壓信號與輸入電壓信號相位差約 180°"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 7-39 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": []
+  },
+  {
+    "id": "ch07-lab-09",
+    "chapter": 7,
+    "paper": "lab",
+    "number": 9,
+    "year": 107,
+    "page": "7-39",
+    "stem": "下列有關場效電晶體（FET）的敘述何者錯誤？",
+    "options": [
+      "N 通道 JFET 操作於飽和區時之大信號模型為一電流控制電壓源",
+      "P 通道增強型 MOSFET 操作於飽和區時之交流小信號模型為一電壓控制電流源",
+      "應用於線性放大器設計時，靜態工作點必在直流負載線上",
+      "應用於線性放大器設計時，靜態工作點必在交流負載線上"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 7-39 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": []
+  },
+  {
+    "id": "ch07-lab-10",
+    "chapter": 7,
+    "paper": "lab",
+    "number": 10,
+    "year": 108,
+    "page": "7-39",
+    "stem": "如圖（4）所示電路中增強型 MOSFET 操作在飽和區，若其轉導 gₘ 為 5 mS，則電路的電壓增益為下列何者？",
+    "options": [
+      "+10 V/V",
+      "+5 V/V",
+      "−10 V/V",
+      "−5 V/V"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 7-39 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/lab-10.jpg"
+    ]
+  },
+  {
+    "id": "ch07-lab-11",
+    "chapter": 7,
+    "paper": "lab",
+    "number": 11,
+    "year": 110,
+    "page": "7-39",
+    "stem": "關於場效電晶體放大器，下列敘述何者正確？",
+    "options": [
+      "為了提高共源極（Common Source）放大器的電流增益，故在源極電阻旁並聯一個旁路電容",
+      "共汲極（Common Drain）放大器具有高輸入阻抗、低輸出阻抗的特性，且輸入與輸出信號為同相位",
+      "共閘極（Common Gate）放大器具有低輸入阻抗、高輸出阻抗的特性，且輸入與輸出信號相位相反",
+      "共源極（Common Source）放大器具有高輸入阻抗的特性，且輸入與輸出信號為同相位"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 7-39 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": []
+  },
+  {
+    "id": "ch07-latest-01",
+    "chapter": 7,
+    "paper": "latest",
+    "number": 1,
+    "year": 111,
+    "page": "7-40",
+    "stem": "某增強型 N 通道 MOSFET 共汲極（CD）放大電路工作於飽和區，當輸入信號為頻率 500 Hz、峰對峰值 1 V 之正弦波，在輸出信號不失真下，若以示波器觀測其輸出信號波形，則下列敘述何者正確？",
+    "options": [
+      "輸出信號峰對峰值約為 4 V",
+      "輸出信號峰對峰值約為 3 V",
+      "輸出信號峰對峰值約為 2 V",
+      "輸出信號峰對峰值約為 1 V"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 7-40 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": []
+  },
+  {
+    "id": "ch07-latest-02",
+    "chapter": 7,
+    "paper": "latest",
+    "number": 2,
+    "year": 111,
+    "page": "7-40",
+    "stem": "某 N 通道增強型 MOSFET 工作於飽和區，臨界電壓 Vₜ = 1 V，參數 K = 2 mA/V² 且閘源極間電壓 VGS = 3 V，則參數互導 gₘ 約為何？",
+    "options": [
+      "4 mA/V",
+      "6 mA/V",
+      "8 mA/V",
+      "10 mA/V"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 7-40 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": []
+  },
+  {
+    "id": "ch07-latest-03",
+    "chapter": 7,
+    "paper": "latest",
+    "number": 3,
+    "year": 112,
+    "page": "7-40",
+    "stem": "某 N 通道空乏型 MOSFET，夾止（pinch-off）電壓 Vₚ = −3 V，IDSS = 10 mA，於電路中將其偏壓操作於飽和區，且閘－源極間電壓 VGS = −1 V，則 MOSFET 之轉移電導 gₘ 約為何？",
+    "options": [
+      "1.11 mA/V",
+      "2.22 mA/V",
+      "3.33 mA/V",
+      "4.44 mA/V"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 7-40 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": []
+  },
+  {
+    "id": "ch07-latest-04",
+    "chapter": 7,
+    "paper": "latest",
+    "number": 4,
+    "year": 112,
+    "page": "7-40",
+    "stem": "如圖（1）(a) 之 MOSFET 實驗電路，Rₛ = 300 Ω，VR 已調整使得放大電路操作於最佳工作點。信號產生器（F.G.）頻率設於 2 kHz，以示波器 CH1 量測 vᵢ、CH2 量測 vₒ，波形如圖（1）(b) 與圖（1）(c) 所示。CH1、CH2 之輸入耦合均設置於 DC，且示波器已完成歸零與調整適當。此電路之電壓增益 vₒ/vᵢ 約為何？",
+    "options": [
+      "15",
+      "1.5",
+      "−15",
+      "−29"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 7-40 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/latest-04.jpg"
+    ]
   }
 ]
