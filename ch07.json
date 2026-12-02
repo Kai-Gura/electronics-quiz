@@ -1,0 +1,273 @@
+[
+  {
+    "id": "ch07-theory-01",
+    "chapter": 7,
+    "paper": "theory",
+    "number": 1,
+    "year": 0,
+    "page": "7-34",
+    "stem": "如圖（1）所示電路，假設 N 通道 MOSFET 電晶體工作點之 Iᴅ = 0.6 mA，臨界（threshold）電壓 Vₜ = 1 V，電容值視為無窮大，試求其小訊號電壓增益 vₒ/vᵢ 為何？",
+    "options": [
+      "−10",
+      "−8",
+      "−6",
+      "−4"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 7-34 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/theory-01.jpg"
+    ]
+  },
+  {
+    "id": "ch07-theory-02",
+    "chapter": 7,
+    "paper": "theory",
+    "number": 2,
+    "year": 0,
+    "page": "7-34",
+    "stem": "如圖（2）所示電路，假設電晶體之 gₘ = 0.2 mA/V，rₒ 可忽略不計，試求其電壓增益 vₒ/vᵢ 值約為何？",
+    "options": [
+      "1/4",
+      "−1/3",
+      "1/2",
+      "−3/5"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 7-34 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/theory-02.jpg"
+    ]
+  },
+  {
+    "id": "ch07-theory-03",
+    "chapter": 7,
+    "paper": "theory",
+    "number": 3,
+    "year": 0,
+    "page": "7-34",
+    "stem": "如圖（3）所示共源極放大器的偏壓電路設計中，下列敘述何者有誤？",
+    "options": [
+      "Rɢ₁ 和 Rɢ₂ 用於設定閘極偏壓",
+      "Rₛ 可穩定溫度對汲極電流的影響",
+      "Rᴅ 的功用是將電流轉換成電壓變動並設定汲極電壓",
+      "最適合 FET 作小信號放大的工作區為非飽和區"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 7-34 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/theory-03.jpg"
+    ]
+  },
+  {
+    "id": "ch07-theory-04",
+    "chapter": 7,
+    "paper": "theory",
+    "number": 4,
+    "year": 0,
+    "page": "7-35",
+    "stem": "下列四種典型的 FET 共源偏壓電路中，VGS(t) 為 FET 導通的臨限電壓，參數 k 的單位為 mA/V²，VDSQ 為 FET 的汲極與源極間的直流工作電壓。假設四個 FET 的歐力電壓皆為 ∞，Aᵥ = vₒ(t)/vᵢ(t) 為小信號電壓增益，試問下列何者可得最大的電壓增益 |Aᵥ|？",
+    "options": [
+      "圖（A）",
+      "圖（B）",
+      "圖（C）",
+      "圖（D）"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 7-35 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/theory-04.jpg"
+    ]
+  },
+  {
+    "id": "ch07-theory-05",
+    "chapter": 7,
+    "paper": "theory",
+    "number": 5,
+    "year": 0,
+    "page": "7-35",
+    "stem": "如圖（4）所示之 FET 放大器電路中，Aᵥ = vₒ(t)/vᵢ(t) 為小信號之電壓增益，試問移除旁路電容 Cʙ 後，其 |Aᵥ| 與移除前比較有何不同？",
+    "options": [
+      "變小",
+      "變大",
+      "不受影響",
+      "極性改變"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 7-35 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/theory-05.jpg"
+    ]
+  },
+  {
+    "id": "ch07-theory-06",
+    "chapter": 7,
+    "paper": "theory",
+    "number": 6,
+    "year": 103,
+    "page": "7-35",
+    "stem": "如圖（5）所示電路，MOSFET 之臨界電壓（threshold voltage）Vₜ = 1 V，參數 K = 0.4 mA/V²，不考慮汲極輸出電阻，則 Vₒ/Vᵢ 約為何？",
+    "options": [
+      "−12.5",
+      "−9.9",
+      "−8.3",
+      "−6.4"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 7-35 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/theory-06.jpg"
+    ]
+  },
+  {
+    "id": "ch07-theory-09",
+    "chapter": 7,
+    "paper": "theory",
+    "number": 9,
+    "year": 105,
+    "page": "7-36",
+    "stem": "如圖（7）所示電路，若 MOSFET 電晶體之轉移電導 gₘ = 2 mA/V，汲極電阻 rᴅ = 50 kΩ，則此電路之小訊號電壓增益 Vₒ/Vᵢ 約為何值？",
+    "options": [
+      "0.79",
+      "0.91",
+      "1.09",
+      "1.58"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 7-36 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/theory-09.jpg"
+    ]
+  },
+  {
+    "id": "ch07-theory-10",
+    "chapter": 7,
+    "paper": "theory",
+    "number": 10,
+    "year": 106,
+    "page": "7-36",
+    "stem": "如圖（8）所示 FET 小信號模型電路，其中放大因數 μ = gₘrᴅ，則由輸出端 vₒ 看入的輸出阻抗 Zₒ 為何？",
+    "options": [
+      "Rᴅ + rᴅ + (1 + μ)Rₛ",
+      "Rᴅ ∥ rᴅ ∥ (1 + μ)Rₛ",
+      "Rᴅ + [rᴅ ∥ (1 + μ)Rₛ]",
+      "Rᴅ ∥ [rᴅ + (1 + μ)Rₛ]"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 7-36 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/theory-10.jpg"
+    ]
+  },
+  {
+    "id": "ch07-theory-11",
+    "chapter": 7,
+    "paper": "theory",
+    "number": 11,
+    "year": 107,
+    "page": "7-36",
+    "stem": "如圖（9）所示之增強型 MOSFET 電晶體電路，其參數 K = 2 mA/V²，直流汲極電流 Iᴅ = 2 mA。若汲極交流電阻 rᴅ 忽略不計，則小信號電壓增益 vₒ/vᵢ 約為何？",
+    "options": [
+      "−2.22",
+      "−4.32",
+      "−5.18",
+      "−6.03"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 7-36 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/theory-11.jpg"
+    ]
+  },
+  {
+    "id": "ch07-theory-12",
+    "chapter": 7,
+    "paper": "theory",
+    "number": 12,
+    "year": 108,
+    "page": "7-37",
+    "stem": "如圖（10）所示之放大電路，MOSFET 之 Iᴅₛₛ = 12 mA，夾止電壓（pinch-off voltage）Vₚ = −2 V，其工作點之 Iᴅ = 3 mA，則此放大器之小信號電壓增益 Aᵥ = vₒ/vᵢ 及其輸出電阻 Rₒ 各約為何？",
+    "options": [
+      "Aᵥ = 7.5，Rₒ = 1.25 kΩ",
+      "Aᵥ = 12.5，Rₒ = 1.25 kΩ",
+      "Aᵥ = 7.5，Rₒ = 2.5 kΩ",
+      "Aᵥ = 12.5，Rₒ = 2.5 kΩ"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 7-37 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/theory-12.jpg"
+    ]
+  },
+  {
+    "id": "ch07-theory-13",
+    "chapter": 7,
+    "paper": "theory",
+    "number": 13,
+    "year": 109,
+    "page": "7-37",
+    "stem": "如圖（11）所示之 MOSFET 放大電路，已知 MOSFET 之臨界電壓 Vₜ = 1.5 V，參數 K = 2 mA/V²。若 VDD = 15 V，Rɢ₁ = 300 kΩ，Rɢ₂ = 60 kΩ，Rₛ = 1 kΩ，Rᴅ = 10 kΩ，則此電路之交流信號電壓增益 vₒ/vᵢ 為何？",
+    "options": [
+      "7.4",
+      "15.6",
+      "20",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 7-37 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/theory-13.jpg"
+    ]
+  },
+  {
+    "id": "ch07-lab-01",
+    "chapter": 7,
+    "paper": "lab",
+    "number": 1,
+    "year": 0,
+    "page": "7-37",
+    "stem": "如圖（1）所示之共源極放大器，旁路電容 Cₛ 之主要功用為下列何者？",
+    "options": [
+      "增加輸入阻抗",
+      "提高電流增益",
+      "提高電壓增益",
+      "降低輸出阻抗"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 7-37 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/lab-01.jpg"
+    ]
+  },
+  {
+    "id": "ch07-lab-02",
+    "chapter": 7,
+    "paper": "lab",
+    "number": 2,
+    "year": 0,
+    "page": "7-37",
+    "stem": "N 通道增強型 MOSFET 的臨界電壓（threshold voltage）為 2 V，當 VGS = 5 V 時，MOSFET 工作於飽和區（夾止區），且 Iᴅ = 3 mA。若 VGS = 8 V，則轉移電導 gₘ 為何？",
+    "options": [
+      "1 mS",
+      "2 mS",
+      "4 mS",
+      "6 mS"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 7-37 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": []
+  }
+]
