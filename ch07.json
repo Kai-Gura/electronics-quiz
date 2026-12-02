@@ -126,6 +126,48 @@
     ]
   },
   {
+    "id": "ch07-theory-07",
+    "chapter": 7,
+    "paper": "theory",
+    "number": 7,
+    "year": 104,
+    "page": "7-36",
+    "stem": "如圖（6）所示之放大電路，若 MOSFET 工作於夾止區，且轉移電導 gₘ = 0.5 mA/V，不考慮汲極等效輸出電阻，則 Vₒ/Vᵢ 約為何？",
+    "options": [
+      "−1.6",
+      "−2.5",
+      "−6.8",
+      "−12.3"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 7-36 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/theory-07.jpg"
+    ]
+  },
+  {
+    "id": "ch07-theory-08",
+    "chapter": 7,
+    "paper": "theory",
+    "number": 8,
+    "year": 104,
+    "page": "7-36",
+    "stem": "如圖（6）所示，MOSFET 工作於夾止區，轉移電導 gₘ = 0.5 mA/V，不考慮汲極等效輸出電阻。則 Iₒ/Iᵢ 約為何？",
+    "options": [
+      "750",
+      "55",
+      "−55",
+      "−750"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 7-36 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/theory-07.jpg"
+    ]
+  },
+  {
     "id": "ch07-theory-09",
     "chapter": 7,
     "paper": "theory",
@@ -268,6 +310,107 @@
     "answer": 2,
     "explanation": "",
     "source": "課本第 7-37 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": []
+  },
+  {
+    "id": "ch07-lab-03",
+    "chapter": 7,
+    "paper": "lab",
+    "number": 3,
+    "year": 0,
+    "page": "7-38",
+    "stem": "增強型 MOSFET 之共源極放大電路如圖（2）所示，電路已偏壓於飽和區。若 MOSFET 之臨界電壓 Vₜ = 1 V、元件參數 K = 0.5 mA/V²、閘極偏壓 VGS = 3 V，則放大電路之電壓增益約為多少？",
+    "options": [
+      "−4",
+      "−6",
+      "−10",
+      "−15"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 7-38 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/lab-03.jpg"
+    ]
+  },
+  {
+    "id": "ch07-lab-04",
+    "chapter": 7,
+    "paper": "lab",
+    "number": 4,
+    "year": 0,
+    "page": "7-38",
+    "stem": "在電晶體放大電路的各種組態中，共汲極放大電路與下列何種組態的放大電路之特性最相似？",
+    "options": [
+      "共射極",
+      "共集極",
+      "共基極",
+      "共閘極"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 7-38 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": []
+  },
+  {
+    "id": "ch07-lab-05",
+    "chapter": 7,
+    "paper": "lab",
+    "number": 5,
+    "year": 0,
+    "page": "7-38",
+    "stem": "下列何者是 N 通道增強型金氧半型場效應電晶體（MOSFET）共源極放大電路？",
+    "options": [
+      "圖 A",
+      "圖 B",
+      "圖 C",
+      "圖 D"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 7-38 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/lab-05.jpg"
+    ]
+  },
+  {
+    "id": "ch07-lab-06",
+    "chapter": 7,
+    "paper": "lab",
+    "number": 6,
+    "year": 0,
+    "page": "7-38",
+    "stem": "圖（3）為 NMOS FET 之放大器電路，汲極電流 Iᴅ = K(VGS − Vₜ)²，K = 10 mA/V²，設 NMOS FET 之汲源極小訊號電阻 rᵈ = ∞ Ω，臨界電壓 Vₜ = 1 V。若忽略輸入端的直流阻絕電容，則此電路的小訊號低頻電壓增益為何？",
+    "options": [
+      "−4",
+      "−9",
+      "−14",
+      "−19"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 7-38 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/lab-06.jpg"
+    ]
+  },
+  {
+    "id": "ch07-lab-07",
+    "chapter": 7,
+    "paper": "lab",
+    "number": 7,
+    "year": 105,
+    "page": "7-39",
+    "stem": "下列有關場效電晶體放大器之敘述何者錯誤？",
+    "options": [
+      "共源極（CS）放大器輸入阻抗大，適合輸入電壓訊號",
+      "共閘極（CG）放大器輸入阻抗小，適合輸入電流訊號",
+      "共汲極（CD）放大器輸出與輸入電壓訊號同相，適合作電壓放大器",
+      "共汲極（CD）放大器輸入阻抗大，適合輸入電壓訊號"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 7-39 頁，歷屆試題區，已核對課本印刷答案。",
     "images": []
   }
 ]
