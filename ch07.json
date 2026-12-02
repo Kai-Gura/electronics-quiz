@@ -568,5 +568,150 @@
     "images": [
       "data/ch07-figures/latest-04.jpg"
     ]
+  },
+  {
+    "id": "ch07-latest-05",
+    "chapter": 7,
+    "paper": "latest",
+    "number": 5,
+    "year": 112,
+    "page": "7-41",
+    "stem": "如圖（2）所示 MOSFET 放大電路，RG = 1.2 MΩ，RD = 2.2 kΩ，RS = 1.2 kΩ，RL = 10 kΩ，汲極交流電阻 rᵈ 忽略不計。若電晶體操作於飽和區，此 MOSFET 於工作點之轉移電導 gₘ = 2.4 mA/V，則電壓增益 vₒ/vᵢ 約為何？",
+    "options": [
+      "−8.6",
+      "−6.22",
+      "−5.12",
+      "−4.33"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 7-41 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/latest-05.jpg"
+    ]
+  },
+  {
+    "id": "ch07-latest-06",
+    "chapter": 7,
+    "paper": "latest",
+    "number": 6,
+    "year": 113,
+    "page": "7-41",
+    "stem": "如圖（3）所示放大電路，電晶體操作於飽和區，若 N 通道 MOSFET 工作點之轉移電導 gₘ = 4 mA/V，RD = 2 kΩ，RS = 1 kΩ，則此電路之電流增益 Aᵢ = iₒ/iᵢ 約為何？（忽略汲極電阻 rᵈ。）",
+    "options": [
+      "0.81",
+      "0.62",
+      "0.36",
+      "0.13"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 7-41 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/latest-06.jpg"
+    ]
+  },
+  {
+    "id": "ch07-latest-07",
+    "chapter": 7,
+    "paper": "latest",
+    "number": 7,
+    "year": 113,
+    "page": "7-41",
+    "stem": "如圖（4）所示放大電路，F.G. 為訊號產生器，MOSFET 之夾止電壓 Vₚ = −3 V，IDSS = 10 mA。若要將汲、源極間之工作點電壓 VDS 設定為 7.5 V，則電阻 RG 之選用應為何？",
+    "options": [
+      "9 kΩ",
+      "12 kΩ",
+      "15 kΩ",
+      "18 kΩ"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 7-41 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/latest-07.jpg"
+    ]
+  },
+  {
+    "id": "ch07-latest-08",
+    "chapter": 7,
+    "paper": "latest",
+    "number": 8,
+    "year": 113,
+    "page": "7-41",
+    "stem": "如圖（4）所示放大電路，F.G. 為訊號產生器，MOSFET 之夾止電壓 Vₚ = −3 V，IDSS = 10 mA。若工作點電壓 VDS 設定為 7.5 V，並忽略汲極電阻 rᵈ，則電壓增益 Aᵥ = vₒ/vᵢ 約為何？",
+    "options": [
+      "−1.28",
+      "−1.86",
+      "−2.25",
+      "−3.25"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 7-41 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/latest-07.jpg"
+    ]
+  },
+  {
+    "id": "ch07-latest-09",
+    "chapter": 7,
+    "paper": "latest",
+    "number": 9,
+    "year": 114,
+    "page": "7-41",
+    "stem": "一 N 通道 D-MOSFET 電路操作於飽和區（夾止區），MOSFET 之夾止電壓 Vₚ = −4 V，IDSS = 10 mA，工作點之 VGS = −3 V，則此工作點之交流轉移電導 gₘ 為何？",
+    "options": [
+      "0.82 mA/V",
+      "1.25 mA/V",
+      "1.56 mA/V",
+      "1.82 mA/V"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 7-41 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": []
+  },
+  {
+    "id": "ch07-latest-10",
+    "chapter": 7,
+    "paper": "latest",
+    "number": 10,
+    "year": 114,
+    "page": "7-42",
+    "stem": "如圖（5）所示放大電路，VDD = 15.6 V，MOSFET 之臨界電壓 Vₜ = 2 V，參數 K = 0.3 mA/V²。調整 RG1 使直流工作點之汲極電流 Iᴅ = 1.2 mA。（F.G. 為信號產生器。）則此工作點下之 MOSFET 交流轉移電導 gₘ 為何？",
+    "options": [
+      "1.2 mA/V",
+      "1.8 mA/V",
+      "2.4 mA/V",
+      "3.2 mA/V"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 7-42 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/latest-10.jpg"
+    ]
+  },
+  {
+    "id": "ch07-latest-11",
+    "chapter": 7,
+    "paper": "latest",
+    "number": 11,
+    "year": 114,
+    "page": "7-42",
+    "stem": "如圖（5）所示放大電路，VDD = 15.6 V，MOSFET 之臨界電壓 Vₜ = 2 V，參數 K = 0.3 mA/V²。調整 RG1 使直流工作點之汲極電流 Iᴅ = 1.2 mA。（F.G. 為信號產生器。）則此工作點下之輸入阻抗 Zᵢ 約為何？",
+    "options": [
+      "45.2 kΩ",
+      "38.6 kΩ",
+      "33.3 kΩ",
+      "24.5 kΩ"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 7-42 頁，歷屆試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch07-figures/latest-10.jpg"
+    ]
   }
 ]
