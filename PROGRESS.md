@@ -44,3 +44,9 @@
 課本歷屆試題區（第 8-24～8-25 頁）共 4 題，已收錄 4／4 題（民國 111～114 年）。網站載入 [ch08.json](ch08.json)，答案已與[課本印刷答案索引](data/ch08-answer-key.json)核對。第 8-26～8-29 頁屬模擬演練。詳細解析及官方來源查核待補。
 
 第 4 題的課本題幹寫「圖（3）」，同頁附圖標為「圖（4）」。網站以「如附圖所示」指向題目內的電路圖。
+
+## 第九章 金氧半場效電晶體數位電路
+
+更新日期：2026-12-04。課本第 9-33～9-34 頁的「最新統測試題」已收錄 6／6 題，涵蓋民國 111～114 年。網站載入 [ch09.json](ch09.json)，六題均已核對[課本印刷答案索引](data/ch09-answer-key.json)。本次收錄範圍為最新統測試題，模擬演練暫緩。
+
+[題圖](data/ch09-figures/)裁自技專校院入學測驗中心公布的電機與電子群專業科目（一）試卷，依課本題號對應 [111 年第 39、40 題](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm)、[112 年第 37 題](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm)、[113 年第 37 題](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm)及 [114 年第 37、50 題](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm)。第 6 題的附圖包含波形及依 A–D 排列的四個電路選項。

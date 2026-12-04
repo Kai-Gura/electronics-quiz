@@ -1,0 +1,129 @@
+[
+  {
+    "id": "ch09-latest-01",
+    "chapter": 9,
+    "paper": "latest",
+    "number": 1,
+    "year": 111,
+    "page": "9-33",
+    "stem": "如圖（1）所示數位邏輯電路，其輸出 Y 為何？",
+    "options": [
+      "Y = ¬(AB)",
+      "Y = AB",
+      "Y = ¬(A + B)",
+      "Y = A + B"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 9-33 頁，最新統測試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch09-figures/latest-01.png"
+    ]
+  },
+  {
+    "id": "ch09-latest-02",
+    "chapter": 9,
+    "paper": "latest",
+    "number": 2,
+    "year": 111,
+    "page": "9-33",
+    "stem": "圖（2）所示為某邏輯電路之輸入 A、B 與輸出 Y 的波形，若 +Vᴅᴅ 為高準位（邏輯 1），0 V 為低準位（邏輯 0），則此邏輯電路為何？",
+    "options": [
+      "互斥或閘",
+      "及閘",
+      "反及閘",
+      "或閘"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 9-33 頁，最新統測試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch09-figures/latest-02.png"
+    ]
+  },
+  {
+    "id": "ch09-latest-03",
+    "chapter": 9,
+    "paper": "latest",
+    "number": 3,
+    "year": 112,
+    "page": "9-33",
+    "stem": "如圖（3）所示 MOSFET 邏輯電路，下列敘述何者錯誤？",
+    "options": [
+      "此電路之功能為反或閘（NOR gate）",
+      "若 A 為低電位，B 為高電位，則輸出 Y 為高電位",
+      "若 A 為高電位，B 為低電位，則輸出 Y 為低電位",
+      "輸入與輸出的布林代數關係為 Y = ¬(A + B)"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 9-33 頁，最新統測試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch09-figures/latest-03.png"
+    ]
+  },
+  {
+    "id": "ch09-latest-04",
+    "chapter": 9,
+    "paper": "latest",
+    "number": 4,
+    "year": 113,
+    "page": "9-34",
+    "stem": "如圖（4）所示 CMOS 數位電路，下列何者為輸出 Y 的布林代數式？",
+    "options": [
+      "Y = (A̅ + B̅)(C̅ + D̅) + E̅",
+      "Y = (A + B)(C + D) + E",
+      "Y = (A̅ + B̅)(C + D) + E",
+      "Y = (A + B)(C̅ + D̅) + E̅"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 9-34 頁，最新統測試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch09-figures/latest-04.png"
+    ]
+  },
+  {
+    "id": "ch09-latest-05",
+    "chapter": 9,
+    "paper": "latest",
+    "number": 5,
+    "year": 114,
+    "page": "9-34",
+    "stem": "如圖（5）所示 CMOS 數位電路，其輸出 Y 的布林代數式為何？",
+    "options": [
+      "A̅B̅(C + D)",
+      "AB(C̅ + D̅)",
+      "AB(C + D)",
+      "A̅B̅(C̅ + D̅)"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 9-34 頁，最新統測試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch09-figures/latest-05.png"
+    ]
+  },
+  {
+    "id": "ch09-latest-06",
+    "chapter": 9,
+    "paper": "latest",
+    "number": 6,
+    "year": 114,
+    "page": "9-34",
+    "stem": "某 MOSFET 數位電路的輸入 A、B 及輸出 Y 波形如圖（6）所示，若 +Vᴅᴅ 為高準位（邏輯 1），0 V 為低準位（邏輯 0），則此數位電路為何？",
+    "options": [
+      "見附圖（A）",
+      "見附圖（B）",
+      "見附圖（C）",
+      "見附圖（D）"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 9-34 頁，最新統測試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch09-figures/latest-06.png",
+      "data/ch09-figures/latest-06-options.png"
+    ]
+  }
+]
