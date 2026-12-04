@@ -1,0 +1,668 @@
+[
+  {
+    "id": "ch10-theory-01",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 1,
+    "year": 100,
+    "page": "10-67",
+    "stem": "如圖（1）所示之理想運算放大器（OPA）組成的電路，若兩個輸入端分別輸入有效值電壓各為 10 mV 與 20 mV 之同頻率、同相位的正弦波信號，則該電路輸出 Vₒ 的有效值為何？",
+    "options": [
+      "50 mV",
+      "100 mV",
+      "150 mV",
+      "−150 mV"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-67 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-01.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-02",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 2,
+    "year": 100,
+    "page": "10-67",
+    "stem": "如圖（2）所示之理想運算放大器電路，則輸出電壓 Vₒ 為何？",
+    "options": [
+      "5 V",
+      "7.5 V",
+      "10 V",
+      "−10 V"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 10-67 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-02.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-03",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 3,
+    "year": 100,
+    "page": "10-67",
+    "stem": "如圖（3）所示之理想運算放大器電路，求電壓增益 Aᵥ = Vₒ/Vᵢ 值為何？",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "11"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 10-67 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-03.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-04",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 4,
+    "year": 100,
+    "page": "10-67",
+    "stem": "如圖（4）所示之理想運算放大器電路，該放大器電路為單端信號輸入，差動輸出，求電壓增益 Aᵥ = Vₒ/Vᵢ 為何？",
+    "options": [
+      "2.52",
+      "4.34",
+      "6.83",
+      "9.34"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-67 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-04.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-05",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 5,
+    "year": 101,
+    "page": "10-68",
+    "stem": "圖（5）放大電路中，Vᵢₒ 為考慮運算放大器的輸入抵補電壓後的等效電壓值。若 vᵢ(t) = 0 V 時，測得 vₒ(t) = 20 mV，則 Vᵢₒ =？",
+    "options": [
+      "2.5 mV",
+      "5 mV",
+      "10 mV",
+      "20 mV"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-68 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-05.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-06",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 6,
+    "year": 101,
+    "page": "10-68",
+    "stem": "圖（6）所示之運算放大器電路中，V_Z 為稽納二極體的崩潰電壓，若 V_Z = 6 V，試問在正常工作下的 I_f 為何？",
+    "options": [
+      "2 mA",
+      "1.5 mA",
+      "1.25 mA",
+      "1 mA"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 10-68 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-06.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-07",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 7,
+    "year": 102,
+    "page": "10-68",
+    "stem": "一差動放大器，其兩輸入電壓分別為 Vᵢ₁ = 55 μV、Vᵢ₂ = 45 μV，共模拒斥比 CMRR(dB) = 40 dB，差模增益為 A_d = 500，則下列何者正確？",
+    "options": [
+      "共模增益 A_c = 10",
+      "差模輸入電壓 V_d = 5 μV",
+      "共模輸入電壓 V_c = 100 μV",
+      "輸出電壓 Vₒ = 5.25 mV"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 10-68 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": []
+  },
+  {
+    "id": "ch10-theory-08",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 8,
+    "year": 102,
+    "page": "10-68",
+    "stem": "如圖（7）所示運算放大器電路，若要設計為非反相加法器使得 Vₒ = V₁ + V₂ + V₃，則電阻 R_f 應為多少歐姆？",
+    "options": [
+      "5 kΩ",
+      "10 kΩ",
+      "20 kΩ",
+      "30 kΩ"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 10-68 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-08.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-09",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 9,
+    "year": 102,
+    "page": "10-68",
+    "stem": "如圖（8）所示之理想運算放大器電路，其中電容 C = 0.5 μF，假設初始的電容電壓為零，電阻 R = 200 kΩ，若輸入電壓 Vᵢ(t) = 1 V，當開關 SW 在 t = 0 時關上，則在經過 2 秒後，其輸出電壓 Vₒ(t) 應為多少？",
+    "options": [
+      "20 V",
+      "15 V",
+      "−15 V",
+      "−20 V"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-68 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-09.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-10",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 10,
+    "year": 103,
+    "page": "10-69",
+    "stem": "下列何者為運算放大器的輸入電壓變動時，輸出電壓的最大變化率？",
+    "options": [
+      "共模拒斥比（CMRR）",
+      "輸入抵補電壓",
+      "轉動率（slew rate, SR）",
+      "輸出電壓擺幅"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-69 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": []
+  },
+  {
+    "id": "ch10-theory-11",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 11,
+    "year": 103,
+    "page": "10-69",
+    "stem": "如圖（9）所示理想運算放大器之電路，Vₒ 約為何？",
+    "options": [
+      "−6 V",
+      "−10 V",
+      "10 V",
+      "12 V"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-69 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-11.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-12",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 12,
+    "year": 103,
+    "page": "10-69",
+    "stem": "如圖（10）所示理想運算放大器之電路，則下列敘述何者正確？",
+    "options": [
+      "電流增益為 1",
+      "電壓增益為 1",
+      "輸入阻抗非常小",
+      "輸出阻抗非常大"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 10-69 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-12.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-13",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 13,
+    "year": 104,
+    "page": "10-69",
+    "stem": "如圖（11）所示之理想運算放大器電路，R = 1 kΩ，若 V₁ = 1 V、V₂ = 2 V、V₃ = 3 V、V₄ = 4 V，則 Vₒ 為多少伏特？",
+    "options": [
+      "−2",
+      "−1",
+      "4",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-69 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-13.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-14",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 14,
+    "year": 104,
+    "page": "10-69",
+    "stem": "承接圖（11）的理想運算放大器電路，R = 1 kΩ。若 V₁ = −1 V、V₂ = 2 V、V₃ = −3 V 時，Vₒ = 0 V，則 V₄ 為多少伏特？",
+    "options": [
+      "−5",
+      "−4",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-69 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-13.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-15",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 15,
+    "year": 104,
+    "page": "10-69",
+    "stem": "如圖（12）所示之電路，若 Vᵢ 為峰值 ±3 V 之對稱三角波，則 Vₒ 之平均電壓約為多少伏特？",
+    "options": [
+      "−7.5",
+      "−5",
+      "5",
+      "7.5"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-69 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-15.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-16",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 16,
+    "year": 105,
+    "page": "10-69",
+    "stem": "如圖（13）所示之運算放大器電路工作在未飽和情形下，請問電壓增益 Vₒ/Vᵢ 為何？",
+    "options": [
+      "−10",
+      "−5",
+      "5",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-69 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-16.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-17",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 17,
+    "year": 105,
+    "page": "10-70",
+    "stem": "如圖（14）所示之運算放大器電路，稽納二極體（Zener diode）的稽納崩潰電壓為 V_Z = 6.2 V，求在正常工作下的輸出電壓 Vₒ 為多少？",
+    "options": [
+      "3.1 V",
+      "6.2 V",
+      "12.4 V",
+      "15 V"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-70 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-17.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-18",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 18,
+    "year": 105,
+    "page": "10-70",
+    "stem": "如圖（15）所示之兩級運算放大器電路皆工作在未飽和情形下，其中電阻 R₁ = 10 kΩ、R₂ = 20 kΩ、R₃ = R₄ = 30 kΩ、R_f1 = R_f2 = 30 kΩ，當輸入電壓 V₁ = 1 V、V₂ = 2 V、V₃ = 3 V，請問輸出電壓 Vₒ 為多少？",
+    "options": [
+      "9 V",
+      "6 V",
+      "−6 V",
+      "−9 V"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-70 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-18.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-19",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 19,
+    "year": 106,
+    "page": "10-70",
+    "stem": "如圖（16）所示之運算放大器電路，假設 R₁ = R₂ = R_g = R_f = 10 kΩ，且輸入電壓 V₁ = 6 V、V₂ = 8 V，求其正常工作於未飽和時的輸出電壓 Vₒ 為多少？",
+    "options": [
+      "14 V",
+      "8 V",
+      "2 V",
+      "−6 V"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-70 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-19.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-20",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 20,
+    "year": 106,
+    "page": "10-70",
+    "stem": "如圖（17）所示電路，正常工作下輸出電壓波形為三角波時，則其輸入電壓波形為下列何者？",
+    "options": [
+      "方波",
+      "正弦波",
+      "三角波",
+      "鋸齒波"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-70 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-20.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-21",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 21,
+    "year": 106,
+    "page": "10-70",
+    "stem": "如圖（18）所示之電路，其 OPA 之正負飽和電壓為 ±12 V，若 Vᵢ = −5 V、Vᵣ = 1 V、R₁ = 5 kΩ、R₂ = 2 kΩ，求輸出電壓 Vₒ 為多少？",
+    "options": [
+      "+12 V",
+      "+4 V",
+      "−4 V",
+      "−12 V"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-70 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-21.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-22",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 22,
+    "year": 107,
+    "page": "10-71",
+    "stem": "如圖（19）所示之理想運算放大器電路，其輸出電壓 Vₒ 為何？",
+    "options": [
+      "1.5 V",
+      "2.5 V",
+      "6.0 V",
+      "9.0 V"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-71 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-22.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-23",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 23,
+    "year": 107,
+    "page": "10-71",
+    "stem": "如圖（20）所示之理想運算放大器電路，若電阻 R₁ = R₂ = R₃ = R₄ = 100 kΩ、R_A = 10 kΩ，若欲設計輸出電壓 Vₒ = V₁ + V₂ + V₃ + V₄，則 R_B 為何？",
+    "options": [
+      "5 kΩ",
+      "10 kΩ",
+      "20 kΩ",
+      "30 kΩ"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 10-71 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-23.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-24",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 24,
+    "year": 108,
+    "page": "10-71",
+    "stem": "如圖（21）所示之理想運算放大器（OPA）電路，輸入電壓信號 vₛ 為對稱方波，且電路操作於未飽和狀態下，則其輸出電壓 vₒ 應為何種波形？",
+    "options": [
+      "突波",
+      "三角波",
+      "弦波",
+      "方波"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 10-71 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-24.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-25",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 25,
+    "year": 108,
+    "page": "10-71",
+    "stem": "如圖（22）所示之電路，欲使電壓增益為 −11，且輸入電阻為 30 kΩ，則 R₁ 及 R₂ 之值各約為何？",
+    "options": [
+      "R₁ = 2.5 kΩ，R₂ = 27.5 kΩ",
+      "R₁ = 27.5 kΩ，R₂ = 2.5 kΩ",
+      "R₁ = 30 kΩ，R₂ = 330 kΩ",
+      "R₁ = 30 kΩ，R₂ = 2.73 kΩ"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-71 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-25.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-26",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 26,
+    "year": 108,
+    "page": "10-71",
+    "stem": "如圖（23）所示之電路，已知 V₁ = 1 V、V₂ = 2 V、V₃ = 4 V，則 Vₒ 為何？",
+    "options": [
+      "5 V",
+      "7 V",
+      "9 V",
+      "11 V"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 10-71 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-26.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-27",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 27,
+    "year": 109,
+    "page": "10-71",
+    "stem": "運算放大器輸出方波信號時，若信號在 20 μs 內由 −5 V 變動到 +5 V，則其轉動率（slew rate）為何？",
+    "options": [
+      "0.25 V/μs",
+      "0.5 V/μs",
+      "5 V/μs",
+      "10 V/μs"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 10-71 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": []
+  },
+  {
+    "id": "ch10-theory-28",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 28,
+    "year": 109,
+    "page": "10-72",
+    "stem": "如圖（24）所示為具有抑制高頻增益之微分電路，若 R₁ = 1 kΩ、C = 0.1 μF、R₂ = 100 kΩ，則其低頻截止頻率 f_L 約為何？",
+    "options": [
+      "16 Hz",
+      "1 kHz",
+      "1.6 kHz",
+      "1 MHz"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-72 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-28.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-29",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 29,
+    "year": 109,
+    "page": "10-72",
+    "stem": "如圖（25）所示電路，若 R₁ = 2 kΩ、R₂ = 20 kΩ、R₃ = 3 kΩ、R₄ = 30 kΩ、Vₐ = −0.3 V、V_b = 0.2 V，則輸出電壓 Vₒ 為何？",
+    "options": [
+      "5 V",
+      "−5 V",
+      "10 V",
+      "−10 V"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-72 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-29.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-30",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 30,
+    "year": 110,
+    "page": "10-72",
+    "stem": "如圖（26）所示之理想運算放大器電路，若 BJT 之 β = 100，R₁ = R₂ = R₃ = 3 kΩ，R_C = 1 kΩ，當 Vₛ = 5 V，則 Vₒ 約為何？",
+    "options": [
+      "9 V",
+      "11 V",
+      "13 V",
+      "15 V"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 10-72 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-30.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-31",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 31,
+    "year": 110,
+    "page": "10-72",
+    "stem": "如圖（27）所示之理想運算放大器電路，若 V₁ = 2 V、V₂ = 1 V、V₃ = −2 V，則 Vₒ 為何？",
+    "options": [
+      "−5.5 V",
+      "−7.5 V",
+      "−9.5 V",
+      "−11.5 V"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-72 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-31.png"
+    ]
+  },
+  {
+    "id": "ch10-theory-32",
+    "chapter": 10,
+    "paper": "theory",
+    "number": 32,
+    "year": 110,
+    "page": "10-72",
+    "stem": "如圖（28）所示之理想運算放大器電路，若電路工作於線性放大區且電壓增益 Vₒ/Vᵢ 為 −10，輸入電阻 Rᵢ 為 10 kΩ，則電阻 R₁ 及 R₂ 應為何？",
+    "options": [
+      "R₁ = 20 kΩ，R₂ = 200 kΩ",
+      "R₁ = 10 kΩ，R₂ = 200 kΩ",
+      "R₁ = 20 kΩ，R₂ = 100 kΩ",
+      "R₁ = 10 kΩ，R₂ = 100 kΩ"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 10-72 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。",
+    "images": [
+      "data/ch10-figures/theory-32.png"
+    ]
+  }
+]

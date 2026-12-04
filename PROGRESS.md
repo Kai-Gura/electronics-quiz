@@ -50,3 +50,23 @@
 更新日期：2026-12-04。課本第 9-33～9-34 頁的「最新統測試題」已收錄 6／6 題，涵蓋民國 111～114 年。網站載入 [ch09.json](ch09.json)，六題均已核對[課本印刷答案索引](data/ch09-answer-key.json)。本次收錄範圍為最新統測試題，模擬演練暫緩。
 
 [題圖](data/ch09-figures/)裁自技專校院入學測驗中心公布的電機與電子群專業科目（一）試卷，依課本題號對應 [111 年第 39、40 題](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm)、[112 年第 37 題](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm)、[113 年第 37 題](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm)及 [114 年第 37、50 題](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm)。第 6 題的附圖包含波形及依 A–D 排列的四個電路選項。
+
+## 第十章 運算放大器
+
+更新日期：2026-12-04。課本第 10-67～10-72 頁的歷屆「電子學試題」已收錄 32／32 題，涵蓋民國 100～110 年。網站載入 [ch10.json](ch10.json)，答案已逐題核對[課本印刷答案索引](data/ch10-answer-key.json)和技專校院入學測驗中心公布的標準答案。歷屆電子學實習試題及最新統測試題待提供題目頁，模擬演練暫緩。
+
+[28 張獨立 PNG](data/ch10-figures/)取自下列官方試卷。第 13、14 題共用同一張電路圖，第 14 題補足共用圖與電阻條件，供隨機抽題時單獨作答。
+
+| 課本題號 | 統測年度 | 專業科目（一）原題號 | 來源 |
+| --- | --- | --- | --- |
+| 1–4 | 100 | 41、45–47 | [試卷](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTEucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTEtc3RhbmRhcmQucGRm) |
+| 5–6 | 101 | 31–32 | [試卷](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTEucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTEtc3RhbmRhcmQucGRm) |
+| 7–9 | 102 | 45–47 | [試卷](https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEtc3RhbmRhcmQucGRm) |
+| 10–12 | 103 | 45–47 | [試卷](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEtc3RhbmRhcmQucGRm) |
+| 13–15 | 104 | 20–22 | [試卷](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm) |
+| 16–18 | 105 | 20–22 | [試卷](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm) |
+| 19–21 | 106 | 20–22 | [試卷](https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEtc3RhbmRhcmQucGRm) |
+| 22–23 | 107 | 21–22 | [試卷](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTEucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTEtc3RhbmRhcmQucGRm) |
+| 24–26 | 108 | 11–13 | [試卷](https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEtc3RhbmRhcmQucGRm) |
+| 27–29 | 109 | 23–25 | [試卷](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEtc3RhbmRhcmQucGRm) |
+| 30–32 | 110 | 20–22 | [試卷](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEtc3RhbmRhcmQucGRm) |
