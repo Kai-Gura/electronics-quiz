@@ -1,0 +1,84 @@
+[
+  {
+    "id": "ch08-latest-01",
+    "chapter": 8,
+    "paper": "latest",
+    "number": 1,
+    "year": 111,
+    "page": "8-24",
+    "stem": "有關 MOSFET 共源極 CS 組態電路與共閘極 CG 組態電路組成之疊接放大電路，下列敘述何者正確？",
+    "options": [
+      "總電壓增益 |Aᵥ| 小於 1",
+      "輸出電壓與輸入電壓同相位",
+      "共閘極組態電路用來提升輸入阻抗",
+      "有效減低米勒電容效應"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 8-24 頁，最新統測試題區，已核對課本印刷答案。",
+    "images": []
+  },
+  {
+    "id": "ch08-latest-02",
+    "chapter": 8,
+    "paper": "latest",
+    "number": 2,
+    "year": 112,
+    "page": "8-24",
+    "stem": "如圖（1）所示 MOSFET 疊接放大電路，Rₛ = 300 Ω，Rᴅ = 2.7 kΩ，Rɢ₁ = Rɢ₂ = 3 MΩ，Rɢ₃ = 4.7 MΩ。已知 MOSFET 均操作於飽和區且 Q₁ 之轉移電導 gₘ₁ = 25 mA/V，Q₂ 之轉移電導 gₘ₂ = 30 mA/V，汲極交流電阻 r_d 均忽略不計，則電壓增益 vₒ/vᵢ 為何？",
+    "options": [
+      "−55",
+      "−67.5",
+      "−74.2",
+      "−81"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 8-24 頁，最新統測試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch08-figures/latest-02.jpg"
+    ]
+  },
+  {
+    "id": "ch08-latest-03",
+    "chapter": 8,
+    "paper": "latest",
+    "number": 3,
+    "year": 113,
+    "page": "8-24",
+    "stem": "如圖（2）所示電路之 N 通道 MOSFET 疊接放大電路，電晶體 M₁ 之臨界電壓（threshold voltage）Vₜ₁ = 3 V、參數 K₁ = 4 mA/V²，電晶體 M₂ 之臨界電壓 Vₜ₂ = 2.5 V、參數 K₂ = 1 mA/V²，Rɢ = 1 MΩ，Rʟ = 10 kΩ，若汲極電阻 r_d 皆忽略，則此電路之電壓增益 Aᵥ = vₒ/vᵢ 約為何？",
+    "options": [
+      "−1.98",
+      "−2.82",
+      "−3.56",
+      "−4.58"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 8-24 頁，最新統測試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch08-figures/latest-03.jpg"
+    ]
+  },
+  {
+    "id": "ch08-latest-04",
+    "chapter": 8,
+    "paper": "latest",
+    "number": 4,
+    "year": 114,
+    "page": "8-25",
+    "stem": "如附圖所示串級放大實驗電路，MOSFET Q₁ 之參數 K₁ = 0.5 mA/V²、臨界電壓 Vₜ₁ = 1 V，Q₂ 之參數 K₂ = 0.5 mA/V²、臨界電壓 Vₜ₂ = 1.5 V。調整 Rɢ₁ 後測得兩電晶體直流工作點之 Q₁ 汲極電流 Iᴅ₁ = 0.5 mA、Q₂ 汲極電流 Iᴅ₂ = 2 mA，則放大器之電壓增益 vₒ/vᵢ 為何？",
+    "options": [
+      "15",
+      "−10",
+      "−12",
+      "−15"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 8-25 頁，最新統測試題區，已核對課本印刷答案。",
+    "images": [
+      "data/ch08-figures/latest-04.jpg"
+    ]
+  }
+]
