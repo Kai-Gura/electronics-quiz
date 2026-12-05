@@ -8,14 +8,85 @@
 | 電子學實習（lab） | 1–42（42 題） | 無 |
 | 最新統測（latest） | 1–5、7–12（11 題） | 6（1 題） |
 
-本批新增 11 題，累計 118／120。已匯入題目的答案皆與印刷索引一致。其餘題號須從照片確認題幹、選項、圖及歷屆試題身分。
+前次新增 11 題，累計 118／120。已匯入題目的答案皆與印刷索引一致。其餘題號須從照片確認題幹、選項、圖及歷屆試題身分。
 
 ## 照片
 
 - 歷屆試題第 49 題：第 2-64 頁照片右側的圖（24）受書脊彎曲影響，需比對其他照片。第 63 題已找到較完整的照片並收錄。
 - 最新統測第 6 題：第 2-74 頁照片的圖（4）輸出端右緣在書脊處不清楚，待核對重拍照片。
 
-- 歷屆試題第 52 題（課本第 2-64 頁）：使用者回報網站題圖有誤。待比對課本原圖、替換題圖，再確認正式網站顯示正確。
+- 歷屆試題第 52 題（課本第 2-64 頁）：原題圖有誤。第 52、53 題已換成同一張官方整流電路圖（104 年專業科目一第 4、5 題）。
+
+## 第二章題圖更新
+
+更新日期：2026-12-05。現有 65 題附圖的題目已逐題比對。63 題改用 [官方試卷的獨立 PNG](data/ch02-figures/)，共 66 張檔案。各題的題幹、答案、ABCD 順序及識別碼均沿用原題庫。
+
+| 課本分區 | 已更換題圖 | 原圖保留 |
+| --- | --- | --- |
+| 歷屆電子學試題 | 31 題 | 2 題 |
+| 歷屆電子學實習試題 | 27 題 | 0 題 |
+| 最新統測試題 | 5 題 | 0 題 |
+
+### 原圖保留，待核對
+
+- 歷屆電子學試題第 15 題（第 2-59 頁）．尚未找到能確認為同一題的官方試卷電路及輸出曲線。
+- 歷屆電子學試題第 30 題（第 2-61 頁）．原卷圖的電源標示為 Vₛ，課本與網站題幹用 Vᵢ，另在稽納二極體旁標註 Vᴢ，保留原題圖。
+
+歷屆電子學試題第 49 題及最新統測第 6 題仍待清楚的課本原頁核對，維持待收錄。
+
+### 題圖核對備註
+
+- 歷屆電子學試題第 1 題．二技原卷與課本的 C、D 選項順序不同。僅替換相符的電路圖，題庫維持課本的選項順序及答案。
+- 歷屆電子學試題第 58 題．官方圖（三）與課本圖（28）的電路及標示相符。原卷問 D₄，課本題幹問 D₂，兩者的最大逆向電壓相同。
+- 歷屆電子學實習試題第 35 題．原卷兩條曲線均呈點線，與課本的實線、虛線畫法不同。圖上（1）、（2）的編號及相對位置一致。
+
+### 官方試卷題號對照
+
+| 課本分區 | 課本題號 | 統測年度與考科 | 官方題號 |
+| --- | --- | --- | --- |
+| 歷屆電子學試題 | 1 | [90 年 二技01-1](https://web1.tcte.edu.tw/EXAM/090_2y/01-1.pdf) | 4 |
+| 歷屆電子學試題 | 7 | [91 年 03-1](https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-03-1.pdf) | 13 |
+| 歷屆電子學試題 | 8 | [91 年 04-1](https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-04-1.pdf) | 28 |
+| 歷屆電子學試題 | 9、11、12 | [92 年 03-1](https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1.pdf) | 30、31、28 |
+| 歷屆電子學試題 | 17、18 | [93 年 03-1](https://web1.tcte.edu.tw/EXAM/093_4y/93-4y-03-1.pdf) | 28、29 |
+| 歷屆電子學試題 | 23、24 | [94 年 03-1](https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-1.pdf) | 31、29 |
+| 歷屆電子學試題 | 27、28 | [95 年 03-1](https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMS5wZGY=) | 39、45 |
+| 歷屆電子學試題 | 32、33 | [98 年 04-1](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMS5wZGY=) | 26、27 |
+| 歷屆電子學試題 | 36 | [99 年 04-1](https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMS5wZGY=) | 27 |
+| 歷屆電子學試題 | 39、40、41、42 | [100 年 04-1](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTEucGRm) | 28、29、30、32 |
+| 歷屆電子學試題 | 43、44 | [101 年 04-1](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTEucGRm) | 37、38 |
+| 歷屆電子學試題 | 46 | [102 年 04-1](https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEucGRm) | 28 |
+| 歷屆電子學試題 | 52、53 | [104 年 04-1](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm) | 4、5 |
+| 歷屆電子學試題 | 56 | [105 年 04-1](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm) | 3 |
+| 歷屆電子學試題 | 57、58 | [106 年 04-1](https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEucGRm) | 2、3 |
+| 歷屆電子學試題 | 60 | [107 年 04-1](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTEucGRm) | 4 |
+| 歷屆電子學試題 | 63、64 | [109 年 04-1](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEucGRm) | 15、16 |
+| 歷屆電子學試題 | 66 | [110 年 04-1](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEucGRm) | 3 |
+| 歷屆電子學實習試題 | 1 | [91 年 03-2](https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-03-2.pdf) | 29 |
+| 歷屆電子學實習試題 | 4 | [93 年 03-2](https://web1.tcte.edu.tw/EXAM/093_4y/93-4y-03-2.pdf) | 26 |
+| 歷屆電子學實習試題 | 6、7 | [94 年 03-2](https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-2.pdf) | 21、22 |
+| 歷屆電子學實習試題 | 8 | [95 年 03-2](https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMi5wZGY=) | 22 |
+| 歷屆電子學實習試題 | 9 | [96 年 03-2](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMi5wZGY=) | 34 |
+| 歷屆電子學實習試題 | 11 | [97 年 04-2](https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDQtMi5wZGY=) | 1 |
+| 歷屆電子學實習試題 | 14 | [98 年 03-2](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDMtMi5wZGY=) | 17 |
+| 歷屆電子學實習試題 | 15、16 | [98 年 04-2](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMi5wZGY=) | 31、34 |
+| 歷屆電子學實習試題 | 17 | [99 年 03-2](https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDMtMi5wZGY=) | 16 |
+| 歷屆電子學實習試題 | 18、19 | [99 年 04-2](https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMi5wZGY=) | 21、22 |
+| 歷屆電子學實習試題 | 24 | [103 年 03-2](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTAzLTIucGRm) | 21 |
+| 歷屆電子學實習試題 | 25 | [103 年 04-2](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTIucGRm) | 29 |
+| 歷屆電子學實習試題 | 26 | [104 年 03-2](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTAzLTIucGRm) | 21 |
+| 歷屆電子學實習試題 | 27 | [104 年 04-2](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTIucGRm) | 28 |
+| 歷屆電子學實習試題 | 28、29 | [105 年 03-2](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTAzLTIucGRm) | 21、22 |
+| 歷屆電子學實習試題 | 33 | [107 年 03-2](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTAzLTIucGRm) | 23 |
+| 歷屆電子學實習試題 | 34 | [108 年 03-2](https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTAzLTIucGRm) | 25 |
+| 歷屆電子學實習試題 | 35、36 | [108 年 04-2](https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTIucGRm) | 28、33 |
+| 歷屆電子學實習試題 | 37 | [109 年 03-2](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTAzLTIucGRm) | 22 |
+| 歷屆電子學實習試題 | 40、41 | [110 年 03-2](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTAzLTIucGRm) | 28、29 |
+| 歷屆電子學實習試題 | 42 | [110 年 04-2](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTIucGRm) | 31 |
+| 最新統測試題 | 1 | [111 年 04-1](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm) | 27 |
+| 最新統測試題 | 4、5 | [112 年 04-1](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm) | 28、45 |
+| 最新統測試題 | 7 | [113 年 04-1](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm) | 26 |
+| 最新統測試題 | 12 | [114 年 04-1](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm) | 42 |
 
 ## 第七章 金氧半場效電晶體放大電路
 
