@@ -37,8 +37,6 @@ function solutionDetails(question) {
   const guided = el('button', '一步步教學');
   general.type = guided.type = 'button';
   const images = question.images || [];
-  const pictures = el('button', '例題圖片');
-  pictures.type = 'button';
   const content = el('div', '');
   content.className = 'solution-content';
   content.setAttribute('aria-live', 'polite');
@@ -46,13 +44,7 @@ function solutionDetails(question) {
   function showMode(mode) {
     general.setAttribute('aria-pressed', String(mode === 'general'));
     guided.setAttribute('aria-pressed', String(mode === 'guided'));
-    pictures.setAttribute('aria-pressed', String(mode === 'pictures'));
     content.replaceChildren();
-    if (mode === 'pictures') {
-      content.append(solutionImageGallery(images));
-      return;
-    }
-
     const sections = question.solution?.[mode];
     const usable = Array.isArray(sections) && sections.filter(section =>
       typeof section?.title === 'string' && typeof section.text === 'string' && section.text.trim());
@@ -78,9 +70,7 @@ function solutionDetails(question) {
 
   general.onclick = () => showMode('general');
   guided.onclick = () => showMode('guided');
-  pictures.onclick = () => showMode('pictures');
   modes.append(general, guided);
-  if (images.length) modes.append(pictures);
   details.append(summary, modes, content, el('small', '答案來源：' + question.source));
   showMode('general');
   return details;
