@@ -36,4 +36,12 @@ fetch('ch10.json',{cache:'no-store'}).then(r=>{
   save();
   refresh();
 }).catch(e=>{$('notice').textContent='第十章題庫載入失敗：'+e.message});
+fetch('ch11.json',{cache:'no-store'}).then(r=>{
+  if(!r.ok)throw Error('ch11.json '+r.status);
+  return r.json();
+}).then(bank=>{
+  merge(bank);
+  save();
+  refresh();
+}).catch(e=>{$('notice').textContent='第十一章題庫載入失敗：'+e.message});
 </script></body></html>

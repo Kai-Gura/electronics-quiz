@@ -1,0 +1,655 @@
+[
+  {
+    "id": "ch11-theory-01",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 1,
+    "year": 100,
+    "page": "11-58",
+    "stem": "圖（1）為理想運算放大器組成的振盪電路，請問下列相關敘述何者正確？",
+    "options": [
+      "僅適用於產生 10 kHz 以下之低頻振盪信號",
+      "此電路為考畢子（Colpitts）振盪電路",
+      "電感值 L 愈大，振盪頻率愈高",
+      "屬於 RLC 相移振盪電路的一種"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 11-58 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 100 年統測 04-1 第 43 題。",
+    "images": [
+      "data/ch11-figures/theory-01.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-02",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 2,
+    "year": 101,
+    "page": "11-58",
+    "stem": "施密特觸發電路的應用之一，是可以藉由其磁滯效應（hysteresis effect）將輸入的週期性信號轉換成週期性方波信號輸出。圖（2）電路中，假設運算放大器的輸出正負飽和電壓 ±Vsat = ±12 V，輸入電壓 vₛ(t) 為一週期性三角波信號，R₂ = 3R₁ 且 Vref = 0 V 時，下列何者為正確的輸出電壓信號 vₒ(t)？（圖中的垂直虛線為時間的參考對齊線）",
+    "options": [
+      "如選項圖（A）",
+      "如選項圖（B）",
+      "如選項圖（C）",
+      "如選項圖（D）"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 11-58 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 101 年統測 04-1 第 33 題。",
+    "images": [
+      "data/ch11-figures/theory-02.png",
+      "data/ch11-figures/theory-02-options.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-03",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 3,
+    "year": 101,
+    "page": "11-59",
+    "stem": "承上題（圖（2）的施密特觸發電路，輸入為週期性三角波信號 vₛ(t)，R₂ = 3R₁ 且 Vref = 0 V），下列措施，何者可有效提高輸出方波信號的頻率？",
+    "options": [
+      "提高 Vref 值",
+      "降低 Vref 值",
+      "減少 R₂/R₁ 的比值",
+      "縮短三角波信號 vₛ(t) 的週期"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 11-59 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 101 年統測 04-1 第 34 題。",
+    "images": [
+      "data/ch11-figures/theory-02.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-04",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 4,
+    "year": 101,
+    "page": "11-59",
+    "stem": "圖（3）為 555 IC 的典型方波產生器電路，其輸出方波信號的週期為 T = T₊ + T₋，其中 T₊ 和 T₋ 分別為正負電位的時間。令工作週期 = (T₊/T) × 100%，試問下列何種 R₁ 和 R₂ 的組合可得工作週期 = 75% 的週期性方波信號？",
+    "options": [
+      "R₁ = 1 kΩ，R₂ = 2 kΩ",
+      "R₁ = 2 kΩ，R₂ = 1 kΩ",
+      "R₁ = 1 kΩ，R₂ = 3 kΩ",
+      "R₁ = 3 kΩ，R₂ = 1 kΩ"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 11-59 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 101 年統測 04-1 第 35 題。",
+    "images": [
+      "data/ch11-figures/theory-04.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-05",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 5,
+    "year": 102,
+    "page": "11-59",
+    "stem": "高頻 LC 振盪器的方塊圖如圖（4）所示，請問下列敘述何者正確？",
+    "options": [
+      "當 X₁ 與 X₂ 為電容器，X₃ 為電感器時，此電路稱為哈特萊（Hartley）振盪器",
+      "當 X₁ 與 X₃ 為電容器，X₂ 為電感器時，此電路稱為哈特萊（Hartley）振盪器",
+      "當 X₁ 與 X₂ 為電容器，X₃ 為電感器時，此電路稱為考畢子（Colpitts）振盪器",
+      "當 X₁ 與 X₃ 為電容器，X₂ 為電感器時，此電路稱為考畢子（Colpitts）振盪器"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 11-59 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 102 年統測 04-1 第 48 題。",
+    "images": [
+      "data/ch11-figures/theory-05.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-06",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 6,
+    "year": 102,
+    "page": "11-59",
+    "stem": "如圖（5）所示之施密特（Schmitt）觸發電路，若已知電源電壓 VCC = 13 V，輸出之正飽和電壓 +Vsat = 12 V，負飽和電壓 −Vsat = −12 V，Vᵣ = 3 V，則各臨界電壓值，下列何者正確？",
+    "options": [
+      "上臨界電壓 Vᵤ = 4.5 V",
+      "上臨界電壓 Vᵤ = 12 V",
+      "下臨界電壓 VL = 3 V",
+      "下臨界電壓 VL = 1/3 V"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 11-59 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 102 年統測 04-1 第 49 題。",
+    "images": [
+      "data/ch11-figures/theory-06.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-07",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 7,
+    "year": 102,
+    "page": "11-60",
+    "stem": "如圖（6）所示為 555 定時 IC 之多諧振盪器，當按下彈跳開關 SW 後，輸出端需要經過時間 t_d 後，才能恢復為原先的穩定狀態，據此下列敘述何者正確？",
+    "options": [
+      "此電路為單穩態多諧振盪器",
+      "當電路在穩態時，其輸出電壓為 VCC",
+      "t_d ≒ 0.55 ms",
+      "t_d ≒ 1.1 ms"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 11-60 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 102 年統測 04-1 第 50 題。",
+    "images": [
+      "data/ch11-figures/theory-07.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-08",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 8,
+    "year": 103,
+    "page": "11-60",
+    "stem": "如圖（7）所示之振盪電路，正常工作下 Vₒ 之頻率約為何？",
+    "options": [
+      "20 Hz",
+      "100 Hz",
+      "200 Hz",
+      "1000 Hz"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 11-60 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 103 年統測 04-1 第 48 題。",
+    "images": [
+      "data/ch11-figures/theory-08.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-09",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 9,
+    "year": 103,
+    "page": "11-60",
+    "stem": "如圖（8）所示之振盪電路，Vₒ 之振盪頻率為 10 kHz，回授因數 β = −1/29，則 R_f 之最小值約為何？",
+    "options": [
+      "10 kΩ",
+      "87 kΩ",
+      "92 kΩ",
+      "100 kΩ"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 11-60 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 103 年統測 04-1 第 49 題。",
+    "images": [
+      "data/ch11-figures/theory-09.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-10",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 10,
+    "year": 103,
+    "page": "11-61",
+    "stem": "如圖（9）所示之施密特觸發電路，其遲滯電壓為何？",
+    "options": [
+      "15 V",
+      "10 V",
+      "7 V",
+      "5 V"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 11-61 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 103 年統測 04-1 第 50 題。",
+    "images": [
+      "data/ch11-figures/theory-10.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-11",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 11,
+    "year": 104,
+    "page": "11-61",
+    "stem": "如圖（10）所示之電路，R₂ = 2 kΩ，V_R = −2 V，若其上臨界電壓為 4 V，則 R₁ 約為多少 kΩ？",
+    "options": [
+      "1.5",
+      "2.8",
+      "3.6",
+      "4.8"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 11-61 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 104 年統測 04-1 第 23 題。",
+    "images": [
+      "data/ch11-figures/theory-11.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-12",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 12,
+    "year": 104,
+    "page": "11-61",
+    "stem": "如圖（10）所示之電路，若 R₁ = R₂ = 2 kΩ 且 V_R = 2 V，則其下臨界電壓為多少伏特？",
+    "options": [
+      "−8",
+      "−6",
+      "−4",
+      "−2"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 11-61 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 104 年統測 04-1 第 24 題。",
+    "images": [
+      "data/ch11-figures/theory-11.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-13",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 13,
+    "year": 104,
+    "page": "11-61",
+    "stem": "下列有關 555 計時 IC 的控制電壓腳（第 5 腳）之敘述，何者錯誤？",
+    "options": [
+      "可改變輸出之電壓大小",
+      "可改變輸出之振盪頻率",
+      "可改變內部上比較器之參考電位",
+      "可改變內部下比較器之參考電位"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 11-61 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 104 年統測 04-1 第 25 題。",
+    "images": []
+  },
+  {
+    "id": "ch11-theory-14",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 14,
+    "year": 105,
+    "page": "11-61",
+    "stem": "有關多諧振盪器的敘述，下列何者錯誤？",
+    "options": [
+      "多諧振盪器之輸出波形為非正弦波",
+      "無穩態多諧振盪器有一個輸入觸發信號",
+      "單穩態多諧振盪器的輸出狀態包括一種穩定狀態和一種暫時狀態",
+      "雙穩態多諧振盪器之工作情形有如數位電路的正反器"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 11-61 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 105 年統測 04-1 第 23 題。",
+    "images": []
+  },
+  {
+    "id": "ch11-theory-15",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 15,
+    "year": 105,
+    "page": "11-61",
+    "stem": "有一施密特（Schmitt）觸發電路如圖（11）所示，其中 +V_CC 和 −V_CC 為電源電壓，Vᵣ 為參考電壓，若輸出之正飽和電壓為 +V_sat，負飽和電壓為 −V_sat，則其遲滯電壓 V_H 為下列何者？",
+    "options": [
+      "(2V_sat R₁)/R₂",
+      "(2V_sat R₂)/R₁",
+      "(2V_sat R₁)/(R₁ + R₂)",
+      "(2V_sat R₂)/(R₁ + R₂)"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 11-61 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 105 年統測 04-1 第 24 題。",
+    "images": [
+      "data/ch11-figures/theory-15.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-16",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 16,
+    "year": 105,
+    "page": "11-61",
+    "stem": "三角波信號產生電路可以應用施密特（Schmitt）觸發電路與下列何種電路來組成？",
+    "options": [
+      "微分器電路",
+      "比較器電路",
+      "隨耦器電路",
+      "積分器電路"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 11-61 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 105 年統測 04-1 第 25 題。",
+    "images": []
+  },
+  {
+    "id": "ch11-theory-17",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 17,
+    "year": 106,
+    "page": "11-62",
+    "stem": "有一放大器的截止頻率為 100 Hz 和 20 kHz，當輸入訊號為中頻段 2 kHz 弦波時之輸出功率為 120 W。若僅改變輸入訊號頻率至 20 kHz，則此時之輸出功率約為多少？",
+    "options": [
+      "30 W",
+      "60 W",
+      "84.85 W",
+      "120 W"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 11-62 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 106 年統測 04-1 第 14 題。",
+    "images": []
+  },
+  {
+    "id": "ch11-theory-18",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 18,
+    "year": 106,
+    "page": "11-62",
+    "stem": "關於弦波振盪器之敘述，下列何者錯誤？",
+    "options": [
+      "RC 相移振盪器是屬於低頻弦波振盪器",
+      "音頻振盪器一般使用考畢子振盪器（Colpitts oscillator）",
+      "石英晶體振盪是應用晶體本身具有壓電效應而產生振盪",
+      "振盪器電路是不需外加輸入信號，只要應用其直流電源即可轉換為特定頻率之弦波輸出"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 11-62 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 106 年統測 04-1 第 23 題。",
+    "images": []
+  },
+  {
+    "id": "ch11-theory-19",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 19,
+    "year": 106,
+    "page": "11-62",
+    "stem": "如圖（12）所示之振盪電路，於正常工作下，輸出電壓 Vₒ 之頻率約為何？",
+    "options": [
+      "100 Hz",
+      "398 Hz",
+      "796 Hz",
+      "100 kHz"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 11-62 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 106 年統測 04-1 第 24 題。",
+    "images": [
+      "data/ch11-figures/theory-19.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-20",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 20,
+    "year": 106,
+    "page": "11-62",
+    "stem": "如圖（13）所示為 555 IC 所組成之方波產生電路，下列何種 R₁ 和 R₂ 的關係可以得到最接近工作週期 50% 的方波信號？",
+    "options": [
+      "R₁ ≫ R₂",
+      "R₁ = 2R₂",
+      "R₂ = 2R₁",
+      "R₂ ≫ R₁"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 11-62 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 106 年統測 04-1 第 25 題。",
+    "images": [
+      "data/ch11-figures/theory-20.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-21",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 21,
+    "year": 107,
+    "page": "11-62",
+    "stem": "如圖（14）所示之理想運算放大器 RC 相移振盪器，若此電路已工作於振盪頻率 1300 Hz，且 Rᵢ ≫ R，則下列何者正確？（提示：√6 ≒ 2.45）",
+    "options": [
+      "R = 500 Ω，C = 0.01 μF",
+      "R = 1 kΩ，C = 0.05 μF",
+      "R = 2 kΩ，C = 0.01 μF",
+      "R = 2 kΩ，C = 0.05 μF"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 11-62 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 107 年統測 04-1 第 23 題。",
+    "images": [
+      "data/ch11-figures/theory-21.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-22",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 22,
+    "year": 107,
+    "page": "11-63",
+    "stem": "如圖（15）所示之電路，在正常振盪情況下，Vₒ 之週期約為何？（提示：ln 2 ≒ 0.7）",
+    "options": [
+      "0.7 R_B C₁",
+      "0.7 R_C₁ C₂",
+      "0.7(R_C₁ C₁ + R_C₂ C₂)",
+      "0.7(R_B₁ C₁ + R_B₂ C₂)"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 11-63 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 107 年統測 04-1 第 24 題。",
+    "images": [
+      "data/ch11-figures/theory-22.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-23",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 23,
+    "year": 107,
+    "page": "11-63",
+    "stem": "如圖（16）所示之施密特（Schmitt）觸發電路，V_CC 為電源電壓，OPA 輸出飽和電壓大小為 V_sat，Vᵣ 為參考電壓，Vᵢ 為輸入電壓，則其遲滯（hysteresis）電壓 Vₕ 為何？",
+    "options": [
+      "2 V_sat (R₂/R₁)",
+      "2 V_sat (R₁/R₂)",
+      "(2 V_sat R₂)/(R₁ + R₂)",
+      "(2 V_sat R₁)/(R₁ + R₂)"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 11-63 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 107 年統測 04-1 第 25 題。",
+    "images": [
+      "data/ch11-figures/theory-23.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-24",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 24,
+    "year": 108,
+    "page": "11-63",
+    "stem": "利用運算放大器及 RC 相移電路來設計振盪器，下列敘述何者錯誤？",
+    "options": [
+      "直流供電，產生交流信號輸出",
+      "回授網路之相移為 180 度",
+      "迴路增益 |βA| ≥ 1",
+      "RC 相移形成負回授特性"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 11-63 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 108 年統測 04-1 第 14 題。",
+    "images": []
+  },
+  {
+    "id": "ch11-theory-25",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 25,
+    "year": 108,
+    "page": "11-63",
+    "stem": "有關正回授電路的特性，下列敘述何者正確？",
+    "options": [
+      "可增加系統穩定度",
+      "可增加系統頻寬",
+      "可降低雜訊干擾",
+      "可產生週期性信號"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 11-63 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 108 年統測 04-1 第 15 題。",
+    "images": []
+  },
+  {
+    "id": "ch11-theory-26",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 26,
+    "year": 108,
+    "page": "11-63",
+    "stem": "如圖（17）所示之理想振盪器電路，下列敘述何者錯誤？",
+    "options": [
+      "vₒ 之波形為三角波",
+      "電路可產生週期性信號",
+      "電容 C 兩端之電壓波形近似三角波",
+      "vₒ 之頻率與電阻 R 及電容 C 有關"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 11-63 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 108 年統測 04-1 第 16 題。",
+    "images": [
+      "data/ch11-figures/theory-26.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-27",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 27,
+    "year": 109,
+    "page": "11-63",
+    "stem": "一正回授放大器電路形成之振盪器，其回授增益 β = 0.02，欲輸出振幅穩定之正弦波，則放大器之電壓增益 |Aᵥ| 應調整為何？",
+    "options": [
+      "75",
+      "50",
+      "48",
+      "45"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 11-63 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 109 年統測 04-1 第 6 題。",
+    "images": []
+  },
+  {
+    "id": "ch11-theory-28",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 28,
+    "year": 109,
+    "page": "11-64",
+    "stem": "如圖（18）所示之振盪器電路，下列敘述何者正確？",
+    "options": [
+      "方塊 A 之 OPA 電路功能為微分電路",
+      "方塊 B 之 OPA 電路功能為積分電路",
+      "vₒ₂ 之輸出為方波",
+      "vₒ₁ 之輸出為弦波"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 11-64 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 109 年統測 04-1 第 7 題。",
+    "images": [
+      "data/ch11-figures/theory-28.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-29",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 29,
+    "year": 109,
+    "page": "11-64",
+    "stem": "如圖（19）所示之電路，V_CC = 15 V，R₁ = 20 kΩ，R₂ = 100 kΩ，OPA 飽和電壓 Vₛₐₜ = 13.5 V，則磁滯（hysteresis）電壓為何？",
+    "options": [
+      "3.2 V",
+      "4.8 V",
+      "5.4 V",
+      "7.8 V"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 11-64 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 109 年統測 04-1 第 8 題。",
+    "images": [
+      "data/ch11-figures/theory-29.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-30",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 30,
+    "year": 110,
+    "page": "11-64",
+    "stem": "有關史密特觸發器（Schmitt trigger），下列敘述何者錯誤？",
+    "options": [
+      "常用於波形整形電路",
+      "可消除雜訊干擾",
+      "利用負回授技術",
+      "具有兩個臨界電壓"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 11-64 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 110 年統測 04-1 第 23 題。",
+    "images": []
+  },
+  {
+    "id": "ch11-theory-31",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 31,
+    "year": 110,
+    "page": "11-64",
+    "stem": "如圖（20）所示電路，上臨界電壓 V_U 及遲滯電壓 V_H 各為何？",
+    "options": [
+      "V_U = 1 V、V_H = 3 V",
+      "V_U = 1 V、V_H = 2 V",
+      "V_U = 2 V、V_H = 3 V",
+      "V_U = 4 V、V_H = 6 V"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 11-64 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 110 年統測 04-1 第 24 題。",
+    "images": [
+      "data/ch11-figures/theory-31.png"
+    ]
+  },
+  {
+    "id": "ch11-theory-32",
+    "chapter": 11,
+    "paper": "theory",
+    "number": 32,
+    "year": 110,
+    "page": "11-64",
+    "stem": "有關多諧振盪器在正常工作下，下列敘述何者錯誤？",
+    "options": [
+      "以 BJT 組成無穩態多諧振盪器，BJT 會切換於飽和區與截止區",
+      "單穩態多諧振盪器被觸發時，才會輸出脈波",
+      "無穩態多諧振盪器需另加觸發信號才可轉態",
+      "雙穩態多諧振盪器需另加觸發信號才可轉態"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 11-64 頁，歷屆試題「電子學試題」區，已核對課本印刷答案。民國 110 年統測 04-1 第 25 題。",
+    "images": []
+  }
+]
