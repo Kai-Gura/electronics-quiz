@@ -664,5 +664,858 @@
     "images": [
       "data/ch10-figures/theory-32.png"
     ]
+  },
+  {
+    "id": "ch10-lab-01",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 1,
+    "year": 100,
+    "page": "10-73",
+    "stem": "圖（1）所示，已知運算放大器輸出之正負飽和電壓為 ±13.5 V，設輸入電壓 Vᵢ = −5 V，則其輸出電壓 Vₒ 為何？",
+    "options": [
+      "18 V",
+      "−18 V",
+      "13.5 V",
+      "−13.5 V"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 10-73 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 100 年統測 03-2 第 27 題。",
+    "images": [
+      "data/ch10-figures/lab-01.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-02",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 2,
+    "year": 100,
+    "page": "10-73",
+    "stem": "圖（2）所示運算放大器電路，其輸出波形 Vₒ 為下列何者？",
+    "options": [
+      "如選項圖（A）",
+      "如選項圖（B）",
+      "如選項圖（C）",
+      "如選項圖（D）"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-73 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 100 年統測 03-2 第 32 題。",
+    "images": [
+      "data/ch10-figures/lab-02.png",
+      "data/ch10-figures/lab-02-options.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-03",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 3,
+    "year": 100,
+    "page": "10-73",
+    "stem": "有關理想運算放大器的特性，下列敘述何者正確？",
+    "options": [
+      "開迴路電壓增益為 1",
+      "輸入阻抗為 0",
+      "輸出阻抗為無限大",
+      "頻帶寬度為無限大"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 10-73 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 100 年統測 04-2 第 35 題。",
+    "images": []
+  },
+  {
+    "id": "ch10-lab-04",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 4,
+    "year": 100,
+    "page": "10-73",
+    "stem": "如圖（3）所示的電路，求輸出電壓 Vₒ 之值為何？",
+    "options": [
+      "−1.9 V",
+      "−0.95 V",
+      "−1.5 V",
+      "2 V"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 10-73 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 100 年統測 04-2 第 36 題。",
+    "images": [
+      "data/ch10-figures/lab-04.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-05",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 5,
+    "year": 101,
+    "page": "10-73",
+    "stem": "有關理想運算放大器的特性敘述，下列何者有誤？",
+    "options": [
+      "頻帶寬度無限大",
+      "輸入電阻為零",
+      "電壓增益無限大",
+      "輸出電阻為零"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 10-73 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 101 年統測 03-2 第 31 題。",
+    "images": []
+  },
+  {
+    "id": "ch10-lab-06",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 6,
+    "year": 101,
+    "page": "10-74",
+    "stem": "以下關於實際運算放大器的敘述，何者不正確？",
+    "options": [
+      "在其他條件相等的情形下，運算放大器的差模（Differential Mode）開迴路增益越大，所製作的應用電路特性會越好",
+      "運算放大器的開迴路增益越大，共模拒斥比 CMRR 就越大",
+      "運算放大器用來製作加法電路時，可完成反相與非反相兩種",
+      "運算放大器的迴轉率（Slew Rate）越大，輸出訊號越不易失真"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 10-74 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 101 年統測 04-2 第 33 題。",
+    "images": []
+  },
+  {
+    "id": "ch10-lab-07",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 7,
+    "year": 102,
+    "page": "10-74",
+    "stem": "圖（4）是 OPA 電路的輸出波形 Vₒ，示波器使用 ×1 的探棒，垂直與水平刻度分別為 2 V/DIV、1 ms/DIV，則輸入信號 Vᵢ 的峰值電壓為多少？",
+    "options": [
+      "1.2 V（見附圖 A）",
+      "1.5 V（見附圖 B）",
+      "1.8 V（見附圖 C）",
+      "2.1 V（見附圖 D）"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-74 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 102 年統測 03-2 第 18 題。",
+    "images": [
+      "data/ch10-figures/lab-07.png",
+      "data/ch10-figures/lab-07-options.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-08",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 8,
+    "year": 102,
+    "page": "10-74",
+    "stem": "一個非反相放大器如圖（5）所示，下列敘述何者錯誤？",
+    "options": [
+      "vₒ/vᵢ = (R_A + R_B)/R_A",
+      "當 R_A = ∞、R_B = 0 Ω 時，vₒ/vᵢ = 1",
+      "本電路具有負回授",
+      "當 R_A = 0 Ω、R_B = ∞ 時，可視為電壓隨耦器"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 10-74 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 102 年統測 04-2 第 34 題。",
+    "images": [
+      "data/ch10-figures/lab-08.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-09",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 9,
+    "year": 103,
+    "page": "10-74",
+    "stem": "如圖（6）所示之電路，若 V_CC = 15 V、R₁ = R₃ = 10 kΩ、R₂ = R₄ = 20 kΩ、V₁ = 8 V、V₂ = 5 V，則 Vₒ 為何？",
+    "options": [
+      "−6 V",
+      "−3 V",
+      "+3 V",
+      "+6 V"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-74 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 103 年統測 03-2 第 29 題。",
+    "images": [
+      "data/ch10-figures/lab-09.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-10",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 10,
+    "year": 103,
+    "page": "10-75",
+    "stem": "如圖（7）所示之電路，則下列敘述何者正確？",
+    "options": [
+      "LED₁ 燈滅，LED₂ 燈亮",
+      "LED₁ 燈亮，LED₂ 燈滅",
+      "LED₁ 燈亮，LED₂ 燈亮",
+      "LED₁ 燈滅，LED₂ 燈滅"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-75 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 103 年統測 03-2 第 34 題。",
+    "images": [
+      "data/ch10-figures/lab-10.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-11",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 11,
+    "year": 104,
+    "page": "10-75",
+    "stem": "如圖（8）所示之電路，實驗時其偏壓電源 V_CC = 15 V，若輸入信號為振幅 1 V 且頻率為 1 kHz 之弦波電壓，下列敘述何者正確？",
+    "options": [
+      "輸出信號為弦波信號且與輸入信號同相位",
+      "輸出信號為弦波信號且與輸入信號反相",
+      "輸出信號為方波信號且與輸入信號同相位",
+      "輸出信號為方波信號且與輸入信號反相"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 10-75 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 104 年統測 03-2 第 32 題。",
+    "images": [
+      "data/ch10-figures/lab-11.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-12",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 12,
+    "year": 104,
+    "page": "10-75",
+    "stem": "如圖（9）所示之理想運算放大器電路，其偏壓電源 V_CC = 15 V，則輸出電壓 Vₒ 為何？",
+    "options": [
+      "10 V",
+      "5 V",
+      "−2 V",
+      "−4 V"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 10-75 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 104 年統測 03-2 第 33 題。",
+    "images": [
+      "data/ch10-figures/lab-12.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-13",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 13,
+    "year": 105,
+    "page": "10-75",
+    "stem": "如圖（10）所示之理想運算放大器電路，vₒ 值應為何？",
+    "options": [
+      "0 V",
+      "4 V",
+      "8 V",
+      "12 V"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-75 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 105 年統測 03-2 第 32 題。",
+    "images": [
+      "data/ch10-figures/lab-13.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-14",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 14,
+    "year": 105,
+    "page": "10-75",
+    "stem": "如圖（11）所示之理想運算放大器電路，若 vₒ = 8 V，則 vᵢ 應為何？",
+    "options": [
+      "−4 V",
+      "−3 V",
+      "1 V",
+      "2 V"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 10-75 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 105 年統測 03-2 第 33 題。",
+    "images": [
+      "data/ch10-figures/lab-14.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-15",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 15,
+    "year": 105,
+    "page": "10-76",
+    "stem": "關於運算放大器（OPA）應用電路的實現，下列何者為正確？",
+    "options": [
+      "利用運算放大器（OPA）實現非零電位檢測器時，OPA 需使用負回授電路架構",
+      "利用運算放大器（OPA）實現減法器時，OPA 之非反相輸入端電壓會追隨反相輸入端電壓",
+      "利用運算放大器（OPA）實現反相放大器時，此反相放大器之輸入阻抗為無限大",
+      "利用運算放大器（OPA）實現積分器時，OPA 會工作於線性區"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 10-76 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 105 年統測 04-2 第 35 題。",
+    "images": []
+  },
+  {
+    "id": "ch10-lab-16",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 16,
+    "year": 105,
+    "page": "10-76",
+    "stem": "小明上電子學實習課時，詳細聽老師講解運算放大器的理想特性與應用後，終於知道理想的運算放大器有幾項特點。由此，當選擇運算放大器來設計反相放大器時，下列何者錯誤？",
+    "options": [
+      "運算放大器的輸入阻抗愈大愈好",
+      "運算放大器的共模拒斥比（CMRR），愈大愈能抑制雜訊效應",
+      "運算放大器的差模增益 A_d 愈小愈好",
+      "運算放大器的共模增益 A_c 愈小愈好"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-76 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 105 年統測 04-2 第 36 題。",
+    "images": []
+  },
+  {
+    "id": "ch10-lab-17",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 17,
+    "year": 106,
+    "page": "10-76",
+    "stem": "如圖（12）所示之理想運算放大器電路，R = 20 kΩ，若 vₒ = 2 V，則 R_f 值應為何？",
+    "options": [
+      "20 kΩ",
+      "30 kΩ",
+      "40 kΩ",
+      "50 kΩ"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-76 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 106 年統測 03-2 第 31 題。",
+    "images": [
+      "data/ch10-figures/lab-17.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-18",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 18,
+    "year": 106,
+    "page": "10-76",
+    "stem": "如圖（13）所示之電路，若 vᵢ = sin(2πt) V，則 vₒ 波形每週期之正電壓時間與負電壓時間之比為何？",
+    "options": [
+      "1:1",
+      "1:2",
+      "1:3",
+      "1:4"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-76 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 106 年統測 03-2 第 32 題。",
+    "images": [
+      "data/ch10-figures/lab-18.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-19",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 19,
+    "year": 106,
+    "page": "10-76",
+    "stem": "如圖（14）所示，為使用運算放大器（OPA）之四個不同應用電路。假設運算放大器均為理想，則下列敘述何者錯誤？",
+    "options": [
+      "圖（i）中 Vₒ₁ = −Vᵢ",
+      "圖（ii）中 Vₒ₂ = 2Vᵢ",
+      "圖（iii）中 Vₒ₃ = Vᵢ",
+      "圖（iv）中 Vₒ₄ = V₁ − V₂"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 10-76 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 106 年統測 04-2 第 28 題。",
+    "images": [
+      "data/ch10-figures/lab-19.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-20",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 20,
+    "year": 107,
+    "page": "10-77",
+    "stem": "下列有關圖（15）所示的理想運算放大器電路之敘述，何者正確？",
+    "options": [
+      "Rₚ 可限制低頻電壓增益",
+      "Rₚ 可提升輸出阻抗",
+      "Rₚ 用來限制高頻電壓增益",
+      "Rₚ 使 A 和 B 兩端點電壓不相等"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-77 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 107 年統測 03-2 第 31 題。",
+    "images": [
+      "data/ch10-figures/lab-20.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-21",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 21,
+    "year": 107,
+    "page": "10-77",
+    "stem": "如圖（16）所示之理想運算放大器電路，若 vᵢ = 0.5 sin(30t) mV，則 vₒ 之平均值約為何？",
+    "options": [
+      "−15 V",
+      "−6 V",
+      "4 V",
+      "8 V"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 10-77 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 107 年統測 03-2 第 32 題。",
+    "images": [
+      "data/ch10-figures/lab-21.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-22",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 22,
+    "year": 107,
+    "page": "10-77",
+    "stem": "下列運算放大器（OPA）的應用電路中，何者並未用到負回授架構？",
+    "options": [
+      "電壓隨耦器",
+      "窗形比較器",
+      "韋恩電橋振盪器",
+      "積分器"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 10-77 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 107 年統測 04-2 第 32 題。",
+    "images": []
+  },
+  {
+    "id": "ch10-lab-23",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 23,
+    "year": 108,
+    "page": "10-77",
+    "stem": "如圖（17）所示之理想運算放大器電路，則 Vₒ 為何？（圖中電阻值以 kΩ 為單位。）",
+    "options": [
+      "−9 V",
+      "−3 V",
+      "6 V",
+      "9 V"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 10-77 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 108 年統測 03-2 第 32 題。",
+    "images": [
+      "data/ch10-figures/lab-23.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-24",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 24,
+    "year": 108,
+    "page": "10-77",
+    "stem": "如圖（18）所示之理想運算放大器電路，則下列敘述何者正確？",
+    "options": [
+      "當 vᵢ 的頻率 f ≪ 1/(2πRₛC) 時，電路工作如同積分器",
+      "當 vᵢ 的頻率 f ≫ 1/(2πRₛC) 時，電路工作如同積分器",
+      "當 vᵢ 的頻率 f ≪ 1/(2πRₛC) 時，電路工作如同微分器",
+      "當 vᵢ 的頻率 f ≫ 1/(2πRₛC) 時，電路工作如同非反相放大器"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-77 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 108 年統測 03-2 第 33 題。",
+    "images": [
+      "data/ch10-figures/lab-24.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-25",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 25,
+    "year": 108,
+    "page": "10-78",
+    "stem": "實驗圖（19）之電路，運算放大器進行線性放大功能，則輸出電壓 Vₒ 與輸入電壓間之表示式，下列何者正確？",
+    "options": [
+      "Vₒ = −V₁ − V₂ + 3(V₃ + V₄ + V₅)/4",
+      "Vₒ = −V₁ − V₂ + 2(V₃ + V₄ + V₅)",
+      "Vₒ = −V₁ − V₂ + V₃ + V₄ + V₅",
+      "Vₒ = −V₁ − V₂ + 3(V₃ + V₄ + V₅)/2"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-78 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 108 年統測 04-2 第 34 題。",
+    "images": [
+      "data/ch10-figures/lab-25.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-26",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 26,
+    "year": 109,
+    "page": "10-78",
+    "stem": "一個使用運算放大器（OPA）的非反相加法器電路如圖（20），輸出電壓 vₒ 與兩個輸入電壓 vᵢ₁ 與 vᵢ₂ 的關係式為何？",
+    "options": [
+      "vₒ = 5vᵢ₁ + 10vᵢ₂",
+      "vₒ = 10vᵢ₁ + 5vᵢ₂",
+      "vₒ = 10vᵢ₁ + 20vᵢ₂",
+      "vₒ = 20vᵢ₁ + 10vᵢ₂"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 10-78 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 109 年統測 04-2 第 31 題。",
+    "images": [
+      "data/ch10-figures/lab-26.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-27",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 27,
+    "year": 109,
+    "page": "10-78",
+    "stem": "如圖（21）所示電路，運算放大器之輸出正、負飽和電壓分別為 +12 V 和 −12 V，Vᵢ = 1.5 V，則 Vₙ 為何？",
+    "options": [
+      "−1.5 V",
+      "0 V",
+      "1.2 V",
+      "1.5 V"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-78 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 109 年統測 03-2 第 30 題。",
+    "images": [
+      "data/ch10-figures/lab-27.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-28",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 28,
+    "year": 109,
+    "page": "10-78",
+    "stem": "如圖（22）所示運算放大器電路，已知 3R₁ = 2R₂，運算放大器飽和電壓為 ±Vₛₐₜ，則下列何者為其輸出、輸入轉移特性曲線？",
+    "options": [
+      "見附圖（A）",
+      "見附圖（B）",
+      "見附圖（C）",
+      "見附圖（D）"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 10-78 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 109 年統測 03-2 第 31 題。",
+    "images": [
+      "data/ch10-figures/lab-28.png",
+      "data/ch10-figures/lab-28-options.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-29",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 29,
+    "year": 110,
+    "page": "10-79",
+    "stem": "如圖（23）所示之電路，V_CC = 15 V，Rᵢ = 20 kΩ，R_f = 40 kΩ，若 vᵢ = 1 sin(ωt) V，則 vₒ 之波形為何？（示波器垂直檔位 2 V/DIV，探棒 1：1）",
+    "options": [
+      "見附圖（A）",
+      "見附圖（B）",
+      "見附圖（C）",
+      "見附圖（D）"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-79 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 110 年統測 03-2 第 24 題。",
+    "images": [
+      "data/ch10-figures/lab-29.png",
+      "data/ch10-figures/lab-29-options.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-30",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 30,
+    "year": 110,
+    "page": "10-79",
+    "stem": "如圖（24）所示之電路，V_CC = 15 V，Rᵢ = 20 kΩ，C_f = 0.1 μF，若 vᵢ = 5 sin(1000t) V，則 vₒ 之波形為何？",
+    "options": [
+      "2.5 cos(1000t) V",
+      "−2.5 cos(1000t) V",
+      "2.5 sin(1000t) mV",
+      "−2.5 sin(1000t) mV"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-79 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 110 年統測 03-2 第 25 題。",
+    "images": [
+      "data/ch10-figures/lab-30.png"
+    ]
+  },
+  {
+    "id": "ch10-lab-31",
+    "chapter": 10,
+    "paper": "lab",
+    "number": 31,
+    "year": 110,
+    "page": "10-79",
+    "stem": "圖（25）為理想運算放大器構成之電路，下列何者錯誤？",
+    "options": [
+      "若 v_CM = 0，則 vₒ/v_DM = R₂/R₁",
+      "輸出阻抗為零",
+      "v_CM = (v₂ − v₁)/2",
+      "若 v_DM = 0，則 vₒ/v_CM = 0"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-79 頁，歷屆試題「電子學實習試題」區，已核對課本印刷答案。民國 110 年統測 04-2 第 28 題。",
+    "images": [
+      "data/ch10-figures/lab-31.png"
+    ]
+  },
+  {
+    "id": "ch10-latest-01",
+    "chapter": 10,
+    "paper": "latest",
+    "number": 1,
+    "year": 111,
+    "page": "10-80",
+    "stem": "如圖（1）所示理想運算放大器應用電路，在正常工作下，若 Vₒ = V₁ + V₂，則電阻 Rₛ 應為何？",
+    "options": [
+      "20 kΩ",
+      "10 kΩ",
+      "5 kΩ",
+      "2.5 kΩ"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 10-80 頁，歷屆試題「最新統測試題」區，已核對課本印刷答案。民國 111 年統測 04-1 第 36 題。",
+    "images": [
+      "data/ch10-figures/latest-01.png"
+    ]
+  },
+  {
+    "id": "ch10-latest-02",
+    "chapter": 10,
+    "paper": "latest",
+    "number": 2,
+    "year": 111,
+    "page": "10-80",
+    "stem": "如圖（2）所示理想運算放大器電路，下列敘述何者正確？",
+    "options": [
+      "此為積分電路",
+      "若 vᵢ 為方波，則 vₒ 為三角波",
+      "若 vᵢ 為弦波，則 vₒ 的振幅與 R 及 C 值有關",
+      "若 vᵢ 為三角波，則 vₒ 為正弦波"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-80 頁，歷屆試題「最新統測試題」區，已核對課本印刷答案。民國 111 年統測 04-1 第 37 題。",
+    "images": [
+      "data/ch10-figures/latest-02.png"
+    ]
+  },
+  {
+    "id": "ch10-latest-03",
+    "chapter": 10,
+    "paper": "latest",
+    "number": 3,
+    "year": 111,
+    "page": "10-80",
+    "stem": "如圖（3）所示理想運算放大器電路，輸入電壓 Vᵢ = 1 V 時，分別量測到 Vₓ 為 −5 V、Vₒ 為 −10 V，則電阻 R₁ 及 R₂ 值分別為何？",
+    "options": [
+      "R₁ = 1 kΩ，R₂ = 10 kΩ",
+      "R₁ = 1 kΩ，R₂ = 5 kΩ",
+      "R₁ = 5 kΩ，R₂ = 10 kΩ",
+      "R₁ = 5 kΩ，R₂ = 5 kΩ"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-80 頁，歷屆試題「最新統測試題」區，已核對課本印刷答案。民國 111 年統測 04-1 第 49 題。",
+    "images": [
+      "data/ch10-figures/latest-03.png"
+    ]
+  },
+  {
+    "id": "ch10-latest-04",
+    "chapter": 10,
+    "paper": "latest",
+    "number": 4,
+    "year": 112,
+    "page": "10-80",
+    "stem": "如圖（4）所示電路，其中 Iₒ = 1 mA、BJT 之 β = 99，則電壓 Vᵣ 及電阻 R 分別為何？",
+    "options": [
+      "Vᵣ = 7.5 V，R = 2.5 Ω",
+      "Vᵣ = 7.5 V，R = 10 Ω",
+      "Vᵣ = 10 V，R = 50 Ω",
+      "Vᵣ = 10 V，R = 100 Ω"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "課本第 10-80 頁，歷屆試題「最新統測試題」區，已核對課本印刷答案。民國 112 年統測 04-1 第 38 題。",
+    "images": [
+      "data/ch10-figures/latest-04.png"
+    ]
+  },
+  {
+    "id": "ch10-latest-05",
+    "chapter": 10,
+    "paper": "latest",
+    "number": 5,
+    "year": 112,
+    "page": "10-81",
+    "stem": "如圖（5）所示之理想運算放大器電路與波形，若輸入電壓 vₛ 為 500 Hz 之對稱三角波，則輸出電壓 vₒ 之峰對峰值為何？",
+    "options": [
+      "16 V",
+      "12 V",
+      "8 V",
+      "4 V"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-81 頁，歷屆試題「最新統測試題」區，已核對課本印刷答案。民國 112 年統測 04-1 第 39 題。",
+    "images": [
+      "data/ch10-figures/latest-05.png"
+    ]
+  },
+  {
+    "id": "ch10-latest-06",
+    "chapter": 10,
+    "paper": "latest",
+    "number": 6,
+    "year": 112,
+    "page": "10-81",
+    "stem": "如圖（6）所示之理想運算放大器電路，輸出電壓 Vₒ 為何？",
+    "options": [
+      "4 V",
+      "6 V",
+      "8 V",
+      "10 V"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "source": "課本第 10-81 頁，歷屆試題「最新統測試題」區，已核對課本印刷答案。民國 112 年統測 04-1 第 40 題。",
+    "images": [
+      "data/ch10-figures/latest-06.png"
+    ]
+  },
+  {
+    "id": "ch10-latest-07",
+    "chapter": 10,
+    "paper": "latest",
+    "number": 7,
+    "year": 113,
+    "page": "10-81",
+    "stem": "如圖（7）所示理想運算放大器（OPA）放大電路，若 R = 100 kΩ，則其電壓增益 Aᵥ = vₒ/vᵢ 為何？",
+    "options": [
+      "15",
+      "12",
+      "8",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-81 頁，歷屆試題「最新統測試題」區，已核對課本印刷答案。民國 113 年統測 04-1 第 38 題。",
+    "images": [
+      "data/ch10-figures/latest-07.png"
+    ]
+  },
+  {
+    "id": "ch10-latest-08",
+    "chapter": 10,
+    "paper": "latest",
+    "number": 8,
+    "year": 113,
+    "page": "10-81",
+    "stem": "如圖（8）所示理想 OPA 放大電路，輸出電壓 Vₒ 為何？",
+    "options": [
+      "12 V",
+      "6 V",
+      "−8 V",
+      "−10 V"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-81 頁，歷屆試題「最新統測試題」區，已核對課本印刷答案。民國 113 年統測 04-1 第 39 題。",
+    "images": [
+      "data/ch10-figures/latest-08.png"
+    ]
+  },
+  {
+    "id": "ch10-latest-09",
+    "chapter": 10,
+    "paper": "latest",
+    "number": 9,
+    "year": 114,
+    "page": "10-81",
+    "stem": "如圖（9）所示理想運算放大器電路，其輸出電壓 Vₒ 為何？",
+    "options": [
+      "10 mV",
+      "20 mV",
+      "30 mV",
+      "55 mV"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "source": "課本第 10-81 頁，歷屆試題「最新統測試題」區，已核對課本印刷答案。民國 114 年統測 04-1 第 36 題。",
+    "images": [
+      "data/ch10-figures/latest-09.png"
+    ]
+  },
+  {
+    "id": "ch10-latest-10",
+    "chapter": 10,
+    "paper": "latest",
+    "number": 10,
+    "year": 114,
+    "page": "10-82",
+    "stem": "如圖（10）所示電路，輸出 Vₒ 飽和電壓為 ±15 V，若輸出為 +15 V 時，則輸入電壓 Vᵢ 可能為何？",
+    "options": [
+      "−8 V",
+      "−2 V",
+      "2 V",
+      "8 V"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "課本第 10-82 頁，歷屆試題「最新統測試題」區，已核對課本印刷答案。民國 114 年統測 04-1 第 47 題。",
+    "images": [
+      "data/ch10-figures/latest-10.png"
+    ]
   }
 ]

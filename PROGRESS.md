@@ -53,9 +53,9 @@
 
 ## 第十章 運算放大器
 
-更新日期：2026-12-04。課本第 10-67～10-72 頁的歷屆「電子學試題」已收錄 32／32 題，涵蓋民國 100～110 年。網站載入 [ch10.json](ch10.json)，答案已逐題核對[課本印刷答案索引](data/ch10-answer-key.json)和技專校院入學測驗中心公布的標準答案。歷屆電子學實習試題及最新統測試題待提供題目頁，模擬演練暫緩。
+更新日期：2026-12-05。課本第 10-67～10-72 頁的歷屆「電子學試題」已收錄 32／32 題，涵蓋民國 100～110 年。網站載入 [ch10.json](ch10.json)，答案已逐題核對[課本印刷答案索引](data/ch10-answer-key.json)和技專校院入學測驗中心公布的標準答案。已補收課本第 10-73～10-79 頁歷屆「電子學實習試題」31／31 題，以及第 10-80～10-82 頁「最新統測試題」10／10 題。第十章三區共 73 題，模擬演練暫緩。
 
-[28 張獨立 PNG](data/ch10-figures/)取自下列官方試卷。第 13、14 題共用同一張電路圖，第 14 題補足共用圖與電阻條件，供隨機抽題時單獨作答。
+電子學試題的 [28 張獨立 PNG](data/ch10-figures/)取自下列官方試卷。第 13、14 題共用同一張電路圖，第 14 題補足共用圖與電阻條件，供隨機抽題時單獨作答。
 
 | 課本題號 | 統測年度 | 專業科目（一）原題號 | 來源 |
 | --- | --- | --- | --- |
@@ -70,3 +70,34 @@
 | 24–26 | 108 | 11–13 | [試卷](https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEtc3RhbmRhcmQucGRm) |
 | 27–29 | 109 | 23–25 | [試卷](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEtc3RhbmRhcmQucGRm) |
 | 30–32 | 110 | 20–22 | [試卷](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEtc3RhbmRhcmQucGRm) |
+
+### 電子學實習試題與最新統測試題來源
+
+本批新增 39 張獨立 PNG，第十章共有 67 張。圖形選項維持課本的 A–D 順序。電子學實習第 23 題的官方圖只標電阻數值，題幹補註課本所列的 kΩ 單位。
+
+| 課本分區 | 課本題號 | 統測年度 | 原試卷題號 | 來源 |
+| --- | --- | --- | --- | --- |
+| 電子學實習試題 | 1、2 | 100 | 27、32 | [試卷](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTAzLTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTAzLTItc29sdmUucGRm) |
+| 電子學實習試題 | 3、4 | 100 | 35、36 | [試卷](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTItc29sdmUucGRm) |
+| 電子學實習試題 | 5 | 101 | 31 | [試卷](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTAzLTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTAzLTItc29sdmUucGRm) |
+| 電子學實習試題 | 6 | 101 | 33 | [試卷](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTItc29sdmUucGRm) |
+| 電子學實習試題 | 7 | 102 | 18 | [試卷](https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTAzLTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTAzLTItc3RhbmRhcmQucGRm) |
+| 電子學實習試題 | 8 | 102 | 34 | [試卷](https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTItc3RhbmRhcmQucGRm) |
+| 電子學實習試題 | 9、10 | 103 | 29、34 | [試卷](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTAzLTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTAzLTItc3RhbmRhcmQucGRm) |
+| 電子學實習試題 | 11、12 | 104 | 32、33 | [試卷](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTAzLTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTAzLTItc3RhbmRhcmQucGRm) |
+| 電子學實習試題 | 13、14 | 105 | 32、33 | [試卷](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTAzLTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTAzLTItc3RhbmRhcmQucGRm) |
+| 電子學實習試題 | 15、16 | 105 | 35、36 | [試卷](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTItc3RhbmRhcmQucGRm) |
+| 電子學實習試題 | 17、18 | 106 | 31、32 | [試卷](https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTAzLTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTAzLTItc3RhbmRhcmQucGRm) |
+| 電子學實習試題 | 19 | 106 | 28 | [試卷](https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTItc3RhbmRhcmQucGRm) |
+| 電子學實習試題 | 20、21 | 107 | 31、32 | [試卷](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTAzLTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTAzLTItc3RhbmRhcmQucGRm) |
+| 電子學實習試題 | 22 | 107 | 32 | [試卷](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTItc3RhbmRhcmQucGRm) |
+| 電子學實習試題 | 23、24 | 108 | 32、33 | [試卷](https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTAzLTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTAzLTItc3RhbmRhcmQucGRm) |
+| 電子學實習試題 | 25 | 108 | 34 | [試卷](https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTItc3RhbmRhcmQucGRm) |
+| 電子學實習試題 | 27、28 | 109 | 30、31 | [試卷](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTAzLTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTAzLTItc3RhbmRhcmQucGRm) |
+| 電子學實習試題 | 26 | 109 | 31 | [試卷](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTItc3RhbmRhcmQucGRm) |
+| 電子學實習試題 | 29、30 | 110 | 24、25 | [試卷](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTAzLTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTAzLTItc3RhbmRhcmQucGRm) |
+| 電子學實習試題 | 31 | 110 | 28 | [試卷](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTIucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTItc3RhbmRhcmQucGRm) |
+| 最新統測試題 | 1、2、3 | 111 | 36、37、49 | [試卷](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm) |
+| 最新統測試題 | 4、5、6 | 112 | 38、39、40 | [試卷](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm) |
+| 最新統測試題 | 7、8 | 113 | 38、39 | [試卷](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtc3RhbmRhcmQucGRm) |
+| 最新統測試題 | 9、10 | 114 | 36、47 | [試卷](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm)・[標準答案](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm) |
