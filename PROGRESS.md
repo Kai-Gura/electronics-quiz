@@ -122,6 +122,12 @@
 
 [題圖](data/ch09-figures/)裁自技專校院入學測驗中心公布的電機與電子群專業科目（一）試卷，依課本題號對應 [111 年第 39、40 題](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm)、[112 年第 37 題](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm)、[113 年第 37 題](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm)及 [114 年第 37、50 題](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm)。第 6 題的附圖包含波形及依 A–D 排列的四個電路選項。
 
+### 雙模式詳解試行
+
+更新日期：2026-12-05。第九章最新統測 6 題已加入一般詳解與一步步教學，依據使用者提供的課本解答第 18 頁及原有官方試題圖。教學包含讀圖提示、真值表或布林式推導、選項辨析及常見錯誤。
+
+作答後可用「查看詳解」展開，預設收合。計時模擬在交卷後提供詳解。一般詳解沿用其他題目的既有解析，缺少內容的模式顯示「詳解待補」。後續可在題庫項目的 `solution.general` 與 `solution.guided` 加入由 `title`、`text` 組成的段落陣列，原有題目 ID、圖片及紀錄格式照常使用。
+
 ## 第十章 運算放大器
 
 更新日期：2026-12-05。課本第 10-67～10-72 頁的歷屆「電子學試題」已收錄 32／32 題，涵蓋民國 100～110 年。網站載入 [ch10.json](ch10.json)，答案已逐題核對[課本印刷答案索引](data/ch10-answer-key.json)和技專校院入學測驗中心公布的標準答案。已補收課本第 10-73～10-79 頁歷屆「電子學實習試題」31／31 題，以及第 10-80～10-82 頁「最新統測試題」10／10 題。第十章三區共 73 題，模擬演練暫緩。
