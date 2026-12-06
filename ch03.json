@@ -4829,7 +4829,7 @@
   },
   {
     "id": "ch03-lab-32",
-    "year": 0,
+    "year": 105,
     "number": 32,
     "chapter": 3,
     "paper": "lab",
@@ -4843,9 +4843,9 @@
     "answer": 0,
     "explanation": "溫度越高，同電流所需VBE越低，因此左側曲線溫度較高。",
     "page": "3-70",
-    "source": "課本第3-70頁，電子學實習第32題。已核對課本印刷答案；統測來源待核實。",
+    "source": "課本第 3-70 頁，電子學實習第 32 題。對應 105 年統測 04-2 第 30 題，已比對課本答案索引及官方公告答案。",
     "images": [
-      "data/ch03-figures/legacy/ch03-lab-32-01.png"
+      "data/ch03-figures/lab-32.png"
     ],
     "solution": {
       "general": [
@@ -4888,7 +4888,7 @@
   },
   {
     "id": "ch03-lab-33",
-    "year": 0,
+    "year": 106,
     "number": 33,
     "chapter": 3,
     "paper": "lab",
@@ -4902,7 +4902,7 @@
     "answer": 1,
     "explanation": "25×20mA=500mW，超過400mW。",
     "page": "3-70",
-    "source": "課本第3-70頁，電子學實習第33題。已核對課本印刷答案；統測來源待核實。",
+    "source": "課本第 3-70 頁，電子學實習第 33 題。對應 106 年統測 03-2 第 24 題，已比對課本答案索引及官方公告答案。",
     "solution": {
       "general": [
         {
@@ -4944,7 +4944,7 @@
   },
   {
     "id": "ch03-lab-34",
-    "year": 0,
+    "year": 106,
     "number": 34,
     "chapter": 3,
     "paper": "lab",
@@ -4958,7 +4958,7 @@
     "answer": 0,
     "explanation": "黑棒接集極並透過手指供應基極偏壓，紅棒接射極，可觀察放大導通。",
     "page": "3-70",
-    "source": "課本第3-70頁，電子學實習第34題。已核對課本印刷答案；統測來源待核實。",
+    "source": "課本第 3-70 頁，電子學實習第 34 題。對應 106 年統測 04-2 第 22 題，已比對課本答案索引及官方公告答案。",
     "solution": {
       "general": [
         {
@@ -5000,7 +5000,7 @@
   },
   {
     "id": "ch03-lab-35",
-    "year": 0,
+    "year": 106,
     "number": 35,
     "chapter": 3,
     "paper": "lab",
@@ -5014,9 +5014,9 @@
     "answer": 3,
     "explanation": "IB與IC近似不變，RC增加使VCE下降，靠近飽和。",
     "page": "3-71",
-    "source": "課本第3-71頁，電子學實習第35題。已核對課本印刷答案；統測來源待核實。",
+    "source": "課本第 3-71 頁，電子學實習第 35 題。對應 106 年統測 03-2 第 25 題，已比對課本答案索引及官方公告答案。",
     "images": [
-      "data/ch03-figures/legacy/ch03-lab-35-01.png"
+      "data/ch03-figures/lab-35.png"
     ],
     "solution": {
       "general": [
@@ -5059,7 +5059,7 @@
   },
   {
     "id": "ch03-lab-36",
-    "year": 0,
+    "year": 106,
     "number": 36,
     "chapter": 3,
     "paper": "lab",
@@ -5073,9 +5073,9 @@
     "answer": 2,
     "explanation": "正半週削波表示靠近截止，β過小使IC偏小、VCE偏高。",
     "page": "3-71",
-    "source": "課本第3-71頁，電子學實習第36題。已核對課本印刷答案；統測來源待核實。",
+    "source": "課本第 3-71 頁，電子學實習第 36 題。對應 106 年統測 04-2 第 23 題，已比對課本答案索引及官方公告答案。",
     "images": [
-      "data/ch03-figures/legacy/ch03-lab-36-01.png"
+      "data/ch03-figures/lab-36.png"
     ],
     "solution": {
       "general": [
@@ -5295,7 +5295,7 @@
   },
   {
     "id": "ch03-lab-40",
-    "year": 0,
+    "year": 107,
     "number": 40,
     "chapter": 3,
     "paper": "lab",
@@ -5309,9 +5309,9 @@
     "answer": 0,
     "explanation": "基射接面如順偏二極體，IB隨VBE呈指數上升。",
     "page": "3-72",
-    "source": "課本第3-72頁，電子學實習第40題。已核對課本印刷答案；統測來源待核實。",
+    "source": "課本第 3-72 頁，電子學實習第 40 題。對應 107 年統測 04-2 第 29 題，已比對課本答案索引及官方公告答案。",
     "images": [
-      "data/ch03-figures/legacy/ch03-lab-40-01.png"
+      "data/ch03-figures/lab-40.png"
     ],
     "solution": {
       "general": [
@@ -5354,7 +5354,7 @@
   },
   {
     "id": "ch03-lab-41",
-    "year": 0,
+    "year": 107,
     "number": 41,
     "chapter": 3,
     "paper": "lab",
@@ -5368,7 +5368,7 @@
     "answer": 2,
     "explanation": "歐姆檔可判別PN接面極性；β=IC/IB。",
     "page": "3-72",
-    "source": "課本第3-72頁，電子學實習第41題。已核對課本印刷答案；統測來源待核實。",
+    "source": "課本第 3-72 頁，電子學實習第 41 題。對應 107 年統測 04-2 第 28 題，已比對課本答案索引及官方公告答案。",
     "solution": {
       "general": [
         {
@@ -5410,7 +5410,7 @@
   },
   {
     "id": "ch03-lab-42",
-    "year": 0,
+    "year": 108,
     "number": 42,
     "chapter": 3,
     "paper": "lab",
@@ -5424,7 +5424,7 @@
     "answer": 2,
     "explanation": "IB=93μA，理論IC=9.3mA超過飽和上限，故IC=(10−0.2)/2k=4.9mA。",
     "page": "3-72",
-    "source": "課本第3-72頁，電子學實習第42題。已核對課本印刷答案；統測來源待核實。",
+    "source": "課本第 3-72 頁，電子學實習第 42 題。對應 108 年統測 03-2 第 26 題，已比對課本答案索引及官方公告答案。原卷圖的電阻數值未標單位，保留課本原圖。",
     "images": [
       "data/ch03-figures/legacy/ch03-lab-42-01.png"
     ],
@@ -5469,7 +5469,7 @@
   },
   {
     "id": "ch03-lab-43",
-    "year": 0,
+    "year": 108,
     "number": 43,
     "chapter": 3,
     "paper": "lab",
@@ -5483,7 +5483,7 @@
     "answer": 0,
     "explanation": "黑棒為正，正常NPN放大導通時接集極。",
     "page": "3-72",
-    "source": "課本第3-72頁，電子學實習第43題。已核對課本印刷答案；統測來源待核實。",
+    "source": "課本第 3-72 頁，電子學實習第 43 題。對應 108 年統測 03-2 第 23 題，已比對課本答案索引及官方公告答案。",
     "solution": {
       "general": [
         {
