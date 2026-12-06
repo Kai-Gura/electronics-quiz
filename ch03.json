@@ -1426,7 +1426,7 @@
   },
   {
     "id": "ch03-theory-27",
-    "year": 0,
+    "year": 101,
     "number": 27,
     "chapter": 3,
     "paper": "theory",
@@ -1439,9 +1439,9 @@
     ],
     "answer": 1,
     "explanation": "兩條負載線的電壓截距同為 18 V，電流截距分別是 7.2 與 14.4 mA。總有效串聯電阻從 18/7.2 = 2.50 kΩ 變為 18/14.4 = 1.25 kΩ。射極支路未動，所以 RC 也減少 1.25 kΩ，由 2 kΩ 變為 0.75 kΩ。",
-    "source": "課本第 3-59 頁，第 27 題。統測年份、原始題號及官方來源待核實。",
+    "source": "課本第 3-59 頁，電子學第 27 題。對應 101 年統測 04-1 第 45 題，已比對課本答案索引及官方公告答案。",
     "images": [
-      "data/ch03-figures/legacy/ch03-theory-27-01.png"
+      "data/ch03-figures/theory-27.png"
     ],
     "solution": {
       "general": [
@@ -2188,7 +2188,7 @@
   },
   {
     "id": "ch03-theory-41",
-    "year": 0,
+    "year": 106,
     "number": 41,
     "chapter": 3,
     "paper": "theory",
@@ -2201,7 +2201,7 @@
     ],
     "answer": 3,
     "explanation": "射極必須有效地把多數載子注入基極，故典型電晶體的射極摻雜最重。集極需承受逆向電壓，典型集極的耐壓區摻雜較輕。",
-    "source": "課本第 3-61 頁，第 41 題。統測年份、原始題號及官方來源待核實。",
+    "source": "課本第 3-61 頁，電子學第 41 題。對應 106 年統測 04-1 第 6 題，已比對課本答案索引及官方公告答案。",
     "solution": {
       "general": [
         {
@@ -2243,7 +2243,7 @@
   },
   {
     "id": "ch03-theory-42",
-    "year": 0,
+    "year": 106,
     "number": 42,
     "chapter": 3,
     "paper": "theory",
@@ -2256,7 +2256,7 @@
     ],
     "answer": 0,
     "explanation": "在題指的純集極回授偏壓中，基極電流由集極經電阻供給。要有正向基極電流便需 VC > VB，因此 BC 接面無法順偏至飽和。射極電阻提供穩定偏壓的負回授；射極隨耦器有電流放大能力。",
-    "source": "課本第 3-61 頁，第 42 題。統測年份、原始題號及官方來源待核實。",
+    "source": "課本第 3-61 頁，電子學第 42 題。對應 106 年統測 04-1 第 8 題，已比對課本答案索引及官方公告答案。",
     "solution": {
       "general": [
         {
@@ -2298,7 +2298,7 @@
   },
   {
     "id": "ch03-theory-43",
-    "year": 0,
+    "year": 106,
     "number": 43,
     "chapter": 3,
     "paper": "theory",
@@ -2311,9 +2311,9 @@
     ],
     "answer": 2,
     "explanation": "射極接地。IB = (6−0.7)/100 kΩ = 53 μA，IC = 100 IB = 5.3 mA，RC 壓降為 5.3 V，所以 VCE = 12−5.3 = 6.7 V。",
-    "source": "課本第 3-61 頁，第 43 題。統測年份、原始題號及官方來源待核實。",
+    "source": "課本第 3-61 頁，電子學第 43 題。對應 106 年統測 04-1 第 7 題，已比對課本答案索引及官方公告答案。",
     "images": [
-      "data/ch03-figures/legacy/ch03-theory-43-01.png"
+      "data/ch03-figures/theory-43.png"
     ],
     "solution": {
       "general": [
@@ -2407,7 +2407,7 @@
   },
   {
     "id": "ch03-theory-45",
-    "year": 0,
+    "year": 107,
     "number": 45,
     "chapter": 3,
     "paper": "theory",
@@ -2420,7 +2420,7 @@
     ],
     "answer": 3,
     "explanation": "電流上升會使射極電阻的壓降增加。基極電壓近似固定時，VBE 隨之下降，原本的電流增幅被抑制，因此是負回授。集極回授也能抑制電流上升。",
-    "source": "課本第 3-62 頁，第 45 題。統測年份、原始題號及官方來源待核實。",
+    "source": "課本第 3-62 頁，電子學第 45 題。對應 107 年統測 04-1 第 8 題，已比對課本答案索引及官方公告答案。",
     "solution": {
       "general": [
         {
@@ -2462,7 +2462,7 @@
   },
   {
     "id": "ch03-theory-46",
-    "year": 0,
+    "year": 107,
     "number": 46,
     "chapter": 3,
     "paper": "theory",
@@ -2475,9 +2475,9 @@
     ],
     "answer": 2,
     "explanation": "射極接地，集極電位為 6 V。RC 電流為 (12−6)/1 kΩ = 6 mA，於集極節點分成 IC 與 IB，故 IB = 6 mA/151。RB 壓降為 6−0.7 = 5.3 V，得 RB 約 133.4 kΩ。",
-    "source": "課本第 3-62 頁，第 46 題。統測年份、原始題號及官方來源待核實。",
+    "source": "課本第 3-62 頁，電子學第 46 題。對應 107 年統測 04-1 第 9 題，已比對課本答案索引及官方公告答案。",
     "images": [
-      "data/ch03-figures/legacy/ch03-theory-46-01.png"
+      "data/ch03-figures/theory-46.png"
     ],
     "solution": {
       "general": [
@@ -2516,7 +2516,7 @@
   },
   {
     "id": "ch03-theory-47",
-    "year": 0,
+    "year": 107,
     "number": 47,
     "chapter": 3,
     "paper": "theory",
@@ -2529,9 +2529,9 @@
     ],
     "answer": 1,
     "explanation": "RC = (5−2)/10 mA = 300 Ω。基極至少需 10 mA/50 = 0.2 mA。以矽電晶體 VBE 約 0.7 V 估算，20 kΩ 可提供 0.215 mA，30 kΩ 只提供約 0.143 mA，所以選 B。",
-    "source": "課本第 3-62 頁，第 47 題。統測年份、原始題號及官方來源待核實。",
+    "source": "課本第 3-62 頁，電子學第 47 題。對應 107 年統測 04-1 第 7 題，已比對課本答案索引及官方公告答案。",
     "images": [
-      "data/ch03-figures/legacy/ch03-theory-47-01.png"
+      "data/ch03-figures/theory-47.png"
     ],
     "solution": {
       "general": [
@@ -2625,7 +2625,7 @@
   },
   {
     "id": "ch03-theory-49",
-    "year": 0,
+    "year": 108,
     "number": 49,
     "chapter": 3,
     "paper": "theory",
@@ -2638,9 +2638,9 @@
     ],
     "answer": 2,
     "explanation": "IB = (5−0.7)/10 kΩ = 0.43 mA。若在主動區將需 43 mA，但集極負載只能供應 (10−0.2)/1 kΩ = 9.8 mA，故電晶體飽和，集極實際電流為 9.8 mA。",
-    "source": "課本第 3-62 頁，第 49 題。統測年份、原始題號及官方來源待核實。",
+    "source": "課本第 3-62 頁，電子學第 49 題。對應 108 年統測 04-1 第 8 題，已比對課本答案索引及官方公告答案。",
     "images": [
-      "data/ch03-figures/legacy/ch03-theory-49-01.png"
+      "data/ch03-figures/theory-49.png"
     ],
     "solution": {
       "general": [
@@ -2679,7 +2679,7 @@
   },
   {
     "id": "ch03-theory-50",
-    "year": 0,
+    "year": 108,
     "number": 50,
     "chapter": 3,
     "paper": "theory",
@@ -2692,7 +2692,7 @@
     ],
     "answer": 3,
     "explanation": "共射極的輸入增加會提高集極電流，使 RC 壓降增加、輸出下降。靠近飽和時，集極電壓向下擺幅受 VCE(sat) 限制，削去的是輸出負半週，因此 D 敘述錯誤。",
-    "source": "課本第 3-63 頁，第 50 題。統測年份、原始題號及官方來源待核實。",
+    "source": "課本第 3-63 頁，電子學第 50 題。對應 108 年統測 04-1 第 17 題，已比對課本答案索引及官方公告答案。",
     "solution": {
       "general": [
         {
@@ -2734,7 +2734,7 @@
   },
   {
     "id": "ch03-theory-51",
-    "year": 0,
+    "year": 108,
     "number": 51,
     "chapter": 3,
     "paper": "theory",
@@ -2747,9 +2747,9 @@
     ],
     "answer": 2,
     "explanation": "飽和集極電流為 (12−0.2)/1 kΩ = 11.8 mA。剛達飽和所需基極電流約 11.8/100 = 0.118 mA，最大 RB = (5−0.7)/0.118 mA ≈ 36.4 kΩ。",
-    "source": "課本第 3-63 頁，第 51 題。統測年份、原始題號及官方來源待核實。",
+    "source": "課本第 3-63 頁，電子學第 51 題。對應 108 年統測 04-1 第 18 題，已比對課本答案索引及官方公告答案。",
     "images": [
-      "data/ch03-figures/legacy/ch03-theory-51-01.png"
+      "data/ch03-figures/theory-51.png"
     ],
     "solution": {
       "general": [
@@ -5525,7 +5525,7 @@
   },
   {
     "id": "ch03-lab-44",
-    "year": 0,
+    "year": 108,
     "number": 44,
     "chapter": 3,
     "paper": "lab",
@@ -5539,7 +5539,7 @@
     "answer": 2,
     "explanation": "IB=6−5.95=0.05mA，β=5.95/0.05=119。",
     "page": "3-72",
-    "source": "課本第3-72頁，電子學實習第44題。已核對課本印刷答案；統測來源待核實。",
+    "source": "課本第 3-72 頁，電子學實習第 44 題。對應 108 年統測 04-2 第 26 題，已比對課本答案索引及官方公告答案。",
     "solution": {
       "general": [
         {

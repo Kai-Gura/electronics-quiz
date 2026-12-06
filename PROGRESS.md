@@ -92,7 +92,7 @@
 
 更新日期：2026-12-05。網站自動載入 [ch03.json](ch03.json)，整合原先內嵌 72 題與補充檔 39 題，保留原 ID、題幹、ABCD 順序及既有答案。現有歷屆電子學試題 57 題、實習試題 54 題，共 111 題，已逐題核對[既有答案索引](data/ch03-answer-key.json)。答案索引另列 11 題最新統測，題目原頁待補。
 
-本批 42 題換成 [41 張獨立官方 PNG](data/ch03-figures/)，第 37、38 題共用圖。已為 62 題整理一般詳解與一步步教學，教學內可展開附圖。其餘題目沿用已有的一般詳解，一步步教學顯示「詳解待補」。
+目前 48 題採用 [47 張獨立官方 PNG](data/ch03-figures/)，電子學第 37、38 題共用圖。111 題已備齊一般詳解與一步步教學，教學內可展開及放大原題圖。
 
 ### 發布紀錄與待辦
 
@@ -130,13 +130,15 @@
 - 第十四批已保存本機提交 `205f138`，JSON 及 Chromium 測試通過。GitHub `main` 已提交 [`ddc4b86`](https://github.com/Kai-Gura/electronics-quiz/commit/ddc4b86cbec1bf521dab6fb6ebe75e679925d302)。已核對 GitHub Pages 的首頁、題庫及第三章 60 張 PNG，與提交一致。
 - 維護第十五批核對電子學第 7、12、25、26、32 題及電子學實習第 15、16 題，補記 94、95、101、102 年官方原卷來源，累計 72／111 題。實習第 16 題對應 101 年 04-2 第 29 題，原卷選項 B 印作 2BC848，課本為 2SC848。官方更正接受 B 或 C，題庫保留課本版本的選項與答案 C，並於雙模式詳解補記差異。其餘六題公告答案與課本索引一致。
 - 第十五批已保存本機提交 `6275bf6`，JSON 及 Chromium 測試通過。GitHub `main` 已提交 [`90f58bb`](https://github.com/Kai-Gura/electronics-quiz/commit/90f58bb6cb054b29a8b978dcde865078bd58a784)。已核對 GitHub Pages 的首頁、題庫及第三章 60 張 PNG，與提交一致。
-- 下一批續查仍未核實來源的 39 題（電子學 23 題、電子學實習 16 題），優先按出版年份、同頁題目和課本原圖排查。最新統測 11 題仍待課本原頁。若無相符原卷，保留課本原圖並記錄查核範圍。
+- 維護第十六批核對電子學第 27、41、42、43、45、46、47、49、50、51 題及實習第 44 題，補記 101、106、107、108 年官方原卷及公告答案，累計 83／111 題。電子學第 27、43、46、47、49、51 題改用官方原卷的六張獨立 PNG，原課本圖保留備查。尚待比對 13 題原圖。
+- 第十六批在本機完成，JSON 與 Chromium 測試通過，GitHub 提交與 GitHub Pages 部署待核對。
+- 下一批續查仍未核實來源的 28 題（電子學 13 題、電子學實習 15 題），優先按出版年份、同頁題目和課本原圖排查。最新統測 11 題仍待課本原頁。若無相符原卷，保留課本原圖並記錄查核範圍。
 
 ### 保留原圖，待核對
 
 以下題目目前保留原題圖，僅逐像素轉存為獨立 PNG，解析度與畫面不變。查到的候選資料不足以確認為同一原題或無法確認電路圖細節。
 
-- 歷屆電子學試題第 2、3、4、5、13、27、43、46、47、49、51 題。
+- 歷屆電子學試題第 2、3、4、5、13 題。
 - 歷屆電子學實習試題第 2、14、29、32、35、36、40、42 題。
 
 發布時也將首頁直接內嵌的第一、五章舊圖原樣轉為獨立 PNG。本次僅變更兩章的存放位置，原圖像素及題目資訊均已比對。
@@ -173,6 +175,11 @@
 | 歷屆電子學實習試題 | 1 | [96 年 04-2](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDQtMi5wZGY=) | 14 |
 | 歷屆電子學實習試題 | 3 | [98 年 04-2](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMi5wZGY=) | 33 |
 | 歷屆電子學實習試題 | 4 | [99 年 03-2](https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDMtMi5wZGY=) | 20 |
+| 歷屆電子學試題 | 27 | [101 年 04-1](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTEucGRm) | 45 |
+| 歷屆電子學試題 | 41、42、43 | [106 年 04-1](https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEucGRm) | 6、8、7 |
+| 歷屆電子學試題 | 45、46、47 | [107 年 04-1](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTEucGRm) | 8、9、7 |
+| 歷屆電子學試題 | 49、50、51 | [108 年 04-1](https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEucGRm) | 8、17、18 |
+| 歷屆電子學實習試題 | 44 | [108 年 04-2](https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTIucGRm) | 26 |
 
 ## 第七章 金氧半場效電晶體放大電路
 
