@@ -103,8 +103,9 @@
 - 首批已保存本機提交 `f16c46e`。JSON 及 Chromium 測試通過，GitHub `main` 已提交 [`df3039b`](https://github.com/Kai-Gura/electronics-quiz/commit/df3039bd5db79c76ddc99362dd2fd9e03d3a164d)。已核對正式網站的首頁、題庫及第三章 60 張 PNG 與該提交一致。
 - 2026-12-06 維護第二批：補完電子學試題第 27、30、32、35、36 題的雙模式詳解，合計 72 題。五題均對照既有課本答案索引並重新驗算或逐項判讀。第 27 題的 18 V、7.2 mA、14.4 mA 與原集極電阻 2 kΩ 已比對現有課本圖。五題的統測年份、原卷題號及官方答案仍待查核。
 - 第二批已保存本機提交 `0846231`，JSON 及 Chromium 測試通過。GitHub `main` 已提交 [`6cd6bb4`](https://github.com/Kai-Gura/electronics-quiz/commit/6cd6bb4e4e124b88f2cd7446c083e1b12d88ba01)。GitHub Pages 的首頁、題庫及第三章 60 張 PNG 已核對，與提交一致。
-- 尚有 39 題待補一步步教學。電子學試題第 41、42、43、45、46、47、48、49、50、51、56 題。電子學實習試題第 2、5、6、10、12、14、15、16、17、20、22、29、30、32、34、35、36、37、39、40、41、42、43、45、47、48、50、53 題。
-- 下一批優先處理電子學試題第 41、42、43、45、46 題中可核實的題目。另有來源審查排程指出實習第 50～54 題對應課本第 3-74 頁及 110 年原卷，可進一步取回逐題對照，優先核對待補詳解的第 50、53 題。最新統測 11 題仍須查得題目原頁並對照官方試卷。
+- 維護第三批補完電子學試題第 41、42、43、45、46 題與電子學實習第 50、53 題的雙模式詳解，合計 79 題。電子學五題對照課本答案索引，第 43、46 題的接線已比對現有圖並驗算，五題的統測來源仍待查。實習兩題已對照課本第 3-74 頁、原卷與公告答案，皆為 A，並補記統測年度及原卷題號。
+- 尚有 32 題待補一步步教學。電子學試題第 47、48、49、50、51、56 題。電子學實習試題第 2、5、6、10、12、14、15、16、17、20、22、29、30、32、34、35、36、37、39、40、41、42、43、45、47、48 題。
+- 下一批優先處理尚缺詳解的電子學第 47～51、56 題。最新統測 11 題仍須查得題目原頁並對照官方試卷。
 
 ### 保留原圖，待核對
 
@@ -142,8 +143,8 @@
 | 歷屆電子學實習試題 | 39 | [107 年 04-2](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTIucGRm) | 35 |
 | 歷屆電子學實習試題 | 46 | [109 年 03-2](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTAzLTIucGRm) | 26 |
 | 歷屆電子學實習試題 | 49 | [109 年 04-2](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTIucGRm) | 35 |
-| 歷屆電子學實習試題 | 51、52 | [110 年 03-2](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTAzLTIucGRm) | 32、33 |
-| 歷屆電子學實習試題 | 54 | [110 年 04-2](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTIucGRm) | 33 |
+| 歷屆電子學實習試題 | 50、51、52 | [110 年 03-2](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTAzLTIucGRm) | 31、32、33 |
+| 歷屆電子學實習試題 | 53、54 | [110 年 04-2](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTIucGRm) | 32、33 |
 | 歷屆電子學實習試題 | 1 | [96 年 04-2](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDQtMi5wZGY=) | 14 |
 | 歷屆電子學實習試題 | 3 | [98 年 04-2](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMi5wZGY=) | 33 |
 | 歷屆電子學實習試題 | 4 | [99 年 03-2](https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDMtMi5wZGY=) | 20 |
