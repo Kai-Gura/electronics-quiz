@@ -222,7 +222,7 @@
 - 第二十三批已保存本機提交 `44dd689`，JSON 及 Chromium 測試通過。GitHub `main` 已提交 [`c8fed5a`](https://github.com/Kai-Gura/electronics-quiz/commit/c8fed5a70fa509c9c57c567a36aa82dc349c2c48)。已核對 GitHub Pages 首頁、第三與第四章電子學題庫及兩章共 105 張 PNG，全部與提交一致。
 
 - 維護第二十四批核對電子學第 25–30 題的原卷、公告答案與課本索引，補齊兩種詳解。第 25、28 題換用官方獨立 PNG。第四章累計 32／84 題，52 題待核對。下一批優先查第 32–35、38、40 題，並保留第 34、35 題共用圖。
-- 第二十四批在本機完成，JSON 與 Chromium 測試通過，GitHub 與 Pages 尚待核對。
+- 第二十四批已保存本機提交 `e585207`，JSON 及 Chromium 測試通過。GitHub `main` 已提交 [`ee052c7`](https://github.com/Kai-Gura/electronics-quiz/commit/ee052c7b5644acbc3c70f46a4e030e053263e1ae)。已核對 GitHub Pages 首頁、第三與第四章電子學題庫及兩章共 107 張 PNG，全部與提交一致。
 
 | 第四章電子學題號 | 官方來源 | 原試卷題號 |
 | --- | --- | --- |
