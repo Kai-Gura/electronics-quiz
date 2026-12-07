@@ -136,8 +136,9 @@
 - 第十七批已保存本機提交 `7a4a829`，JSON 及 Chromium 測試通過。GitHub `main` 已提交 [`01ef46e`](https://github.com/Kai-Gura/electronics-quiz/commit/01ef46e8a5e30ec881a65104bfbd8895d0736d9f)。已逐檔核對 GitHub Pages 的首頁、題庫及第三章 70 張 PNG，全部與提交一致。
 - 維護第十八批核對電子學第 21、48 題及實習第 10、12、13、14、29 題，補記 99、100、101、104、108 年官方原卷及公告答案，累計 99／111 題。實習第 14、29 題改用原卷 PNG。
 - 第十八批已保存本機提交 `d67fb85`，JSON 及 Chromium 測試通過。GitHub `main` 已提交 [`43339be`](https://github.com/Kai-Gura/electronics-quiz/commit/43339be91eae595aa46eba3c0308f80a25fbb1d3)。已逐檔核對 GitHub Pages 的首頁、題庫及第三章 72 張 PNG，全部與提交一致。
-- 下一批續查仍未核實來源的 12 題（電子學 11 題、電子學實習 1 題），優先按出版年份、同頁題目和課本原圖排查。最新統測 11 題仍待課本原頁。若無相符原卷，保留課本原圖並記錄查核範圍。
-- 原卷來源待核對題號為電子學第 1、2、3、4、5、6、9、11、13、16、44 題，以及實習第 2 題。
+- 維護第十九批核對電子學第 1、44 題，對應 92、107 年的官方原卷及公告答案，第三章累計 101／111 題。網站首頁、年度篩選、概況與題庫驗證的年度下限同步調整為 92 年，讓第 1 題能正常載入及篩選。
+- 仍未核實來源的 10 題（電子學 9 題、電子學實習 1 題），優先按出版年份、同頁題目和課本原圖排查。最新統測 11 題仍待課本原頁。若無相符原卷，保留課本原圖並記錄查核範圍。
+- 原卷來源待核對題號為電子學第 2、3、4、5、6、9、11、13、16 題，以及實習第 2 題。
 
 ### 保留原圖，待核對
 
@@ -195,6 +196,23 @@
 | 歷屆電子學實習試題 | 12、13、14 | 101 年 03-2 [原卷](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTAzLTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTAzLTItc3RhbmRhcmQucGRm) | 22、23、25 |
 | 歷屆電子學實習試題 | 29 | 104 年 04-2 [原卷](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTItc3RhbmRhcmQucGRm) | 34 |
 | 歷屆電子學試題 | 48 | 108 年 04-1 [原卷](https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEtc3RhbmRhcmQucGRm) | 7 |
+
+### 第十九批新增原卷對照
+
+| 第三章電子學題號 | 官方來源 | 原試卷題號 |
+| --- | --- | --- |
+| 1 | [92 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1-solve.pdf) | 32 |
+| 44 | [107 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTEtc3RhbmRhcmQucGRm) | 6 |
+
+## 第四章 雙極性接面電晶體放大電路
+
+- 維護第十九批核對電子學試題第 7–11 題的官方原卷、公告答案與課本索引，並補齊兩種詳解。第四章載入時以題目 ID 更新舊快取，讓既有使用者也能看到詳解。第四章共 84 題，目前 5 題完成來源與雙模式詳解核對。其餘 79 題待續查，優先查核同頁第 1–6、12 題及題圖。第三章仍待原卷、圖檔或課本原頁的題目列於上節。
+- 第十九批在本機完成，JSON 與 Chromium 測試通過，GitHub 提交與 GitHub Pages 部署待核對。
+
+| 第四章電子學題號 | 官方來源 | 原試卷題號 |
+| --- | --- | --- |
+| 7、8 | [96 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS1zdGFuZGFyZC5wZGY=) | 35、46 |
+| 9、10、11 | [97 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS1zdGFuZGFyZC5wZGY=) | 28、31、44 |
 
 ## 第七章 金氧半場效電晶體放大電路
 
