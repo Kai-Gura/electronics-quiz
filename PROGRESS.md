@@ -219,7 +219,7 @@
 - 第二十二批已保存本機提交 `ba46429`，JSON、逐像素比對與 Chromium 測試通過。GitHub `main` 已提交 [`99ef2fe`](https://github.com/Kai-Gura/electronics-quiz/commit/99ef2fe532194e3fc9ca815e54ea34b28b7aa0d9)，已核對 GitHub Pages 的首頁、第三與第四章電子學題庫及兩章合計 100 張 PNG，全部與提交一致。
 
 - 維護第二十三批核對電子學第 18–24 題，並補齊兩種詳解。第 18、20、22、23、24 題改用官方 PNG，第 19 題原卷浮水印與電路符號重疊，保留課本原圖。第 23 題核對出原卷選項 A 印為正值且公告送分，課本 A 為負值，與按圖示電流方向計算一致。保留課本選項及答案並於詳解註明。第四章累計 26／84 題。尚有 58 題待核實，下一批優先查第 25–30 題。
-- 第二十三批在本機完成，JSON 與 Chromium 測試通過，GitHub 與 Pages 尚待核對。
+- 第二十三批已保存本機提交 `44dd689`，JSON 及 Chromium 測試通過。GitHub `main` 已提交 [`c8fed5a`](https://github.com/Kai-Gura/electronics-quiz/commit/c8fed5a70fa509c9c57c567a36aa82dc349c2c48)。已核對 GitHub Pages 首頁、第三與第四章電子學題庫及兩章共 105 張 PNG，全部與提交一致。
 
 | 第四章電子學題號 | 官方來源 | 原試卷題號 |
 | --- | --- | --- |
