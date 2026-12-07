@@ -218,6 +218,9 @@
 - 第二十二批恢復第二十一批成果，並逐像素轉存第四章電子學題庫的 26 筆舊版內嵌圖，合計 24 張獨立 PNG。第 34、35 題與第 45、46 題各沿用原本共用的同一張圖。舊圖逐一核對為原本公開版本中的同一圖片，保留原尺寸與顏色，官圖待查。第四章電子學題庫 JSON 的所有圖片欄位只用路徑，實習題庫留待其題目批次。
 - 第二十二批已保存本機提交 `ba46429`，JSON、逐像素比對與 Chromium 測試通過。GitHub `main` 已提交 [`99ef2fe`](https://github.com/Kai-Gura/electronics-quiz/commit/99ef2fe532194e3fc9ca815e54ea34b28b7aa0d9)，已核對 GitHub Pages 的首頁、第三與第四章電子學題庫及兩章合計 100 張 PNG，全部與提交一致。
 
+- 維護第二十三批核對電子學第 18–24 題，並補齊兩種詳解。第 18、20、22、23、24 題改用官方 PNG，第 19 題原卷浮水印與電路符號重疊，保留課本原圖。第 23 題核對出原卷選項 A 印為正值且公告送分，課本 A 為負值，與按圖示電流方向計算一致。保留課本選項及答案並於詳解註明。第四章累計 26／84 題。尚有 58 題待核實，下一批優先查第 25–30 題。
+- 第二十三批在本機完成，JSON 與 Chromium 測試通過，GitHub 與 Pages 尚待核對。
+
 | 第四章電子學題號 | 官方來源 | 原試卷題號 |
 | --- | --- | --- |
 | 7、8 | [96 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS1zdGFuZGFyZC5wZGY=) | 35、46 |
@@ -230,6 +233,9 @@
 | 1、2 | [91 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-03-1.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-answer-new.pdf) | 16、18 |
 | 13、14、15、16 | [98 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMS1zdGFuZGFyZC5wZGY=) | 33、34、36、35 |
 | 17 | [99 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMS1zdGFuZGFyZC5wZGY=) | 45 |
+| 18、19、20 | [99 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/99_4y/downloader.php?obj=OTktNHktMDQtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/99_4y/downloader.php?obj=OTktNHktMDQtMS1zdGFuZGFyZC5wZGY=) | 32、38、46 |
+| 21、22、23 | [100 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 36、38、39 |
+| 24 | [101 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 48 |
 
 ## 第七章 金氧半場效電晶體放大電路
 
