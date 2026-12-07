@@ -206,13 +206,21 @@
 
 ## 第四章 雙極性接面電晶體放大電路
 
-- 維護第十九批核對電子學試題第 7–11 題的官方原卷、公告答案與課本索引，並補齊兩種詳解。第四章載入時以題目 ID 更新舊快取，讓既有使用者也能看到詳解。第四章共 84 題，目前 5 題完成來源與雙模式詳解核對。其餘 79 題待續查，優先查核同頁第 1–6、12 題及題圖。第三章仍待原卷、圖檔或課本原頁的題目列於上節。
+- 維護第十九批核對電子學試題第 7–11 題的官方原卷、公告答案與課本索引，並補齊兩種詳解。第四章載入時以題目 ID 更新舊快取，讓既有使用者也能看到詳解。該批完成 5 題。第三章仍待原卷、圖檔或課本原頁的題目列於上節。
 - 第十九批已保存本機提交 `37b6689`，JSON 及 Chromium 測試通過，含 92 年篩選、第四章快取更新及既有學習紀錄。GitHub `main` 已提交 [`5267758`](https://github.com/Kai-Gura/electronics-quiz/commit/5267758f0dc05f2848069db5740f4759739c39ab)。已逐檔核對 GitHub Pages 的首頁、第三章與第四章電子學題庫、第三章 72 張 PNG，全部與提交一致。
+
+- 維護第二十批核對電子學第 3、4、12、31、36、37、39 題及兩種詳解。第 3、12 題採官方原卷的獨立 PNG，並核對圖中元件連接與數值。第 12 題說明從基極看入及再計入並聯偏壓電阻的不同數值，兩種算法皆選 A。第四章累計 12／84 題。下批續查未核實的 72 題，優先查核第 1、2、5、6 及 13–16 題。第 1、2 題已有 91 年原卷候選，待核對公告答案及網站年度篩選。
+- 第二十批在本機完成，JSON 與 Chromium 測試通過，GitHub 提交與 GitHub Pages 部署待核對。
 
 | 第四章電子學題號 | 官方來源 | 原試卷題號 |
 | --- | --- | --- |
 | 7、8 | [96 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS1zdGFuZGFyZC5wZGY=) | 35、46 |
 | 9、10、11 | [97 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS1zdGFuZGFyZC5wZGY=) | 28、31、44 |
+| 3、4 | [92 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1-solve.pdf) | 35、36 |
+| 12 | [97 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS1zdGFuZGFyZC5wZGY=) | 46 |
+| 31 | [103 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 36 |
+| 36 | [104 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm) | 13 |
+| 37、39 | [105 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm) | 7、11 |
 
 ## 第七章 金氧半場效電晶體放大電路
 
