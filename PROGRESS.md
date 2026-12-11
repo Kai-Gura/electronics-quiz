@@ -283,6 +283,22 @@
 | 27、28 | [110 年 03-2 原卷](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTAzLTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTAzLTItc3RhbmRhcmQucGRm) | 35（第 9 頁）、34（第 9 頁） |
 | 29 | [110 年 04-2 原卷](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTItc3RhbmRhcmQucGRm) | 35（第 10 頁） |
 
+## 第五章 串級放大電路
+
+- 維護第三十批核對電子學第 1–3、9、10、12、16、17 題及雙模式詳解，第 16、17 題共用同一官圖。第五章網站現有 50 題，8 題已核對，42 題待查。第 3、12 題原卷浮水印貼近或覆蓋圖形，保留清楚的課本圖。同步首頁與原題庫檔案，尚未更換的圖片沿用首頁原有獨立 PNG。
+- 第四章再比對公開原卷文字與既有候選，第 6 題候選的選項及問法不同，其他未核對題號未取得對應原卷，維持 63／84 題。
+- 下一批優先核對第五章實習第 1、3、14、15 題，並查第 4、5、8、30 題的原卷。
+- 第三十批在本機完成。JSON、唯一 ID、答案及 ABCD、圖檔路徑與 Chromium 測試通過。已用舊版瀏覽器紀錄驗證詳解更新、作答、題圖放大與學習紀錄保留。GitHub 與 Pages 尚待核對。
+
+| 第五章電子學題號 | 官方來源 | 原試卷題號 |
+| --- | --- | --- |
+| 1、2 | [91 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-04-1.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-answer-new.pdf) | 15（第 4 頁）、8（第 3 頁） |
+| 3 | [92 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1-solve.pdf) | 37（第 7 頁） |
+| 9 | [96 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS1zdGFuZGFyZC5wZGY=) | 41（第 7 頁） |
+| 10 | [97 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS1zdGFuZGFyZC5wZGY=) | 39（第 6 頁） |
+| 12 | [98 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMS1zdGFuZGFyZC5wZGY=) | 37（第 6 頁） |
+| 16、17 | [101 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 26（第 6 頁）、27（第 6 頁） |
+
 ## 第七章 金氧半場效電晶體放大電路
 
 更新日期：2026-12-02。累計 35／35 題。網站載入 [ch07.json](ch07.json)，答案核對 [印刷答案索引](data/ch07-answer-key.json)。照片涵蓋第 7-34～7-42 頁及答案頁。詳細解析及官方來源查核待補。
