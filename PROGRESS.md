@@ -378,7 +378,7 @@
 
 ## 第七章 金氧半場效電晶體放大電路
 
-更新日期：2026-12-02。累計 35／35 題。網站載入 [ch07.json](ch07.json)，答案核對 [印刷答案索引](data/ch07-answer-key.json)。照片涵蓋第 7-34～7-42 頁及答案頁。詳細解析及官方來源查核待補。
+更新日期：2026-12-02。累計 35／35 題。網站載入 [ch07.json](ch07.json)，答案核對 [印刷答案索引](data/ch07-answer-key.json)。照片涵蓋第 7-34～7-42 頁及答案頁。詳細解析及官方來源查核進度見下。
 
 | 課本分區 | 已匯入 | 待處理 |
 | --- | --- | --- |
@@ -397,6 +397,22 @@
 | 7-37 | 電子學試題第 12、13 題、電子學實習試題第 1 題 |
 | 7-38 | 電子學實習試題第 6 題 |
 | 7-42 | 最新統測試題第 10、11 題（共用圖） |
+### 官方原卷與雙模式詳解
+
+- 維護第三十七批核對電子學第 6–9、13 題及實習第 2、9、11 題的課本答案索引、ABCD、原卷與公告答案。第七章累計 8／35 題核對完成並提供雙模式詳解。電子學第 7、8 題共用同一張104 年統測原圖，保留輸入、輸出電流方向及所有作答條件。另替換第 6、9、13 題的官圖，共 4 張 PNG。實習第 11 題與第六章實習第 11 題的原題、選項和答案相同，沿用已核對的詳解。
+- 第六章仍待核實 13 題，現有早期原卷文字索引未新增確切配對。第七章下一批優先查電子學第 1–5、10–12 題、實習第 1、3–8、10 題，並核對最新統測第 1–11 題。未核實題目保留既有答案及題圖。
+- 第三十七批在本機完成，GitHub 提交與 GitHub Pages 發布尚待核對。
+
+| 第七章題號 | 官方來源 | 原試卷題號 |
+| --- | --- | --- |
+| 電子學 6 | [103 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 44（第 9 頁） |
+| 電子學 7 | [104 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm) | 18（第 4 頁） |
+| 電子學 8 | [104 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm) | 19（第 4 頁） |
+| 電子學 9 | [105 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm) | 19（第 4 頁） |
+| 電子學 13 | [109 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEtc3RhbmRhcmQucGRm) | 4（第 2 頁） |
+| 實習 2 | [99 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/99_4y/downloader.php?obj=OTktNHktMDQtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/99_4y/downloader.php?obj=OTktNHktMDQtMS1zdGFuZGFyZC5wZGY=) | 48（第 8 頁） |
+| 實習 9 | [107 年 04-2 原卷](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTItc3RhbmRhcmQucGRm) | 37（第 7 頁） |
+| 實習 11 | [110 年 04-2 原卷](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTItc3RhbmRhcmQucGRm) | 34（第 9 頁） |
 
 ## 第八章 金氧半場效電晶體多級放大電路
 
