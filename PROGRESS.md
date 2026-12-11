@@ -235,6 +235,10 @@
 - 第四章實習其餘 16 筆原有內嵌圖逐像素轉為獨立 PNG，保留解析度、比例與內容，官圖待查。第 6 題的相似候選所問特性不同，待核實原卷。下一批繼續查實習第 7 題起，優先處理能核對出處的題目。
 - 第二十七批已保存本機提交 `1addc88`。JSON、84 筆唯一 ID、答案與選項順序、16 張原圖像素及 Chromium 測試通過。已驗證作答、兩種詳解、題圖放大與學習紀錄保留。GitHub `main` 已提交 [`db79826`](https://github.com/Kai-Gura/electronics-quiz/commit/db79826e4b2440d390bae65c12a6a803ba7bcba6)。GitHub Pages 的首頁、第三章題庫、第四章兩份題庫及兩章共 134 張 PNG 已核對，全部與提交一致。
 
+- 維護第二十八批核對第四章實習第 9–13、15、16 題的課本頁碼、原卷題號、ABCD 及公告答案並補齊兩種詳解。第 9、11、12、15 題採用官方 PNG。第四章累計 56／84 題，28 題待核對。
+- 第 7、8、14 題的相似原卷所問條件與選項不同，官圖與原卷待查，保留現有題圖。下一批繼續查第 17 題起，優先處理能核對出處的題目。
+- 第二十八批在本機完成。JSON、唯一 ID、答案與選項順序、圖檔路徑及 Chromium 測試通過，已驗證作答、兩種詳解、圖像放大與學習紀錄保留。GitHub 與 Pages 尚待核對。
+
 | 第四章電子學題號 | 官方來源 | 原試卷題號 |
 | --- | --- | --- |
 | 7、8 | [96 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS1zdGFuZGFyZC5wZGY=) | 35、46 |
@@ -264,6 +268,11 @@
 | 1 | [98 年 04-2 原卷](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMi5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMi1zdGFuZGFyZC5wZGY=) | 35（第 7 頁） |
 | 2、3 | [99 年 03-2 原卷](https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDMtMi5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDMtMi1zdGFuZGFyZC5wZGY=) | 23（第 4 頁）、22（第 4 頁） |
 | 4、5 | [99 年 04-2 原卷](https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMi5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMi1zdGFuZGFyZC5wZGY=) | 30（第 6 頁）、23（第 5 頁） |
+| 9 | [102 年 03-2 原卷](https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTAzLTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTAzLTItc3RhbmRhcmQucGRm) | 20（第 4 頁） |
+| 10、11 | [103 年 03-2 原卷](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTAzLTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTAzLTItc3RhbmRhcmQucGRm) | 27（第 6 頁）、28（第 6 頁） |
+| 12 | [103 年 04-2 原卷](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTItc3RhbmRhcmQucGRm) | 36（第 10 頁） |
+| 13 | [104 年 03-2 原卷](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTAzLTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTAzLTItc3RhbmRhcmQucGRm) | 27（第 5 頁） |
+| 15、16 | [105 年 03-2 原卷](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTAzLTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTAzLTItc3RhbmRhcmQucGRm) | 27（第 5 頁）、28（第 5 頁） |
 
 ## 第七章 金氧半場效電晶體放大電路
 
