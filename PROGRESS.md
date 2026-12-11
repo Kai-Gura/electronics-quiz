@@ -331,6 +331,22 @@
 | 實習 10 | [107 年 03-2 原卷](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTAzLTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTAzLTItc3RhbmRhcmQucGRm) | 28（第 5 頁） |
 | 實習 16 | [110 年 03-2 原卷](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTAzLTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTAzLTItc3RhbmRhcmQucGRm) | 21（第 5 頁） |
 
+## 第六章 場效電晶體
+
+- 維護第三十四批核對實習第 1、3–5、9–11 題的原卷、公告答案與課本頁，補齊兩種詳解。第 10 題換用官圖，實習題庫已全數使用 PNG 路徑。第六章現有 38 題，7 題已核對，31 題待查。
+- 實習第 2、6–8 題仍待吻合原卷。第五章餘下 16 題在現有原卷文字庫無確切配對，保留原題、圖與答案。下一批先核對第六章電子學已找到相符原卷的題目及官圖，並整理該題庫舊圖。
+- 第三十四批在本機完成。第六章 38 題的唯一 ID、實習題庫 JSON、答案與 ABCD 順序及新 PNG 均通過檢查。Chromium 已驗證舊學習紀錄、作答、兩種詳解及題圖放大。GitHub 與 Pages 尚待核對。
+
+| 第六章實習題號 | 官方來源 | 原試卷題號 |
+| --- | --- | --- |
+| 1 | [100 年 04-2 原卷](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTItc3RhbmRhcmQucGRm) | 31（第 7 頁） |
+| 3 | [102 年 04-2 原卷](https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTItc3RhbmRhcmQucGRm) | 38（第 7 頁） |
+| 4 | [103 年 04-2 原卷](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTItc3RhbmRhcmQucGRm) | 32（第 8 頁） |
+| 5 | [105 年 03-2 原卷](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTAzLTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTAzLTItc3RhbmRhcmQucGRm) | 30（第 5 頁） |
+| 9 | [109 年 04-2 原卷](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTItc3RhbmRhcmQucGRm) | 30（第 7 頁） |
+| 10 | [110 年 03-2 原卷](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTAzLTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTAzLTItc3RhbmRhcmQucGRm) | 22（第 5 頁） |
+| 11 | [110 年 04-2 原卷](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTItc3RhbmRhcmQucGRm) | 34（第 9 頁） |
+
 ## 第七章 金氧半場效電晶體放大電路
 
 更新日期：2026-12-02。累計 35／35 題。網站載入 [ch07.json](ch07.json)，答案核對 [印刷答案索引](data/ch07-answer-key.json)。照片涵蓋第 7-34～7-42 頁及答案頁。詳細解析及官方來源查核待補。
