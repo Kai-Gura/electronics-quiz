@@ -403,6 +403,10 @@
 - 第六章仍待核實 13 題，現有早期原卷文字索引未新增確切配對。第七章下一批優先查電子學第 1–5、10–12 題、實習第 1、3–8、10 題，並核對最新統測第 1–11 題。未核實題目保留既有答案及題圖。
 - 第三十七批已保存本機提交 `857a07c`。第七章 35 題的 JSON、唯一 ID、課本答案與 ABCD、圖檔及本批雙模式詳解均通過檢查。Chromium 已驗證作答、兩種詳解、共用圖放大及舊學習紀錄。GitHub `main` 已提交 [`731d119`](https://github.com/Kai-Gura/electronics-quiz/commit/731d1190be9984b035396c938195408a204508f7)，GitHub Pages 首頁、相關題庫及 196 張 PNG 共 204 個檔案均與提交一致。
 
+- 維護第三十八批核對最新統測第 1–11 題的課本答案索引、ABCD、原卷與公告答案，補齊雙模式詳解，換用 5 張官圖。第 4 題保留原卷電路與兩個通道的完整網格、刻度與時基記號。第 7、8 題及第 10、11 題各自共用一張官圖，保留各題已知條件。第七章累計 19／35 題核對完成。
+- 下一批續查第七章電子學第 1–5、10–12 題和實習第 1、3–8、10 題，保留待查圖片與答案。
+- 第三十八批在本機完成，GitHub 提交與 GitHub Pages 發布尚待核對。
+
 | 第七章題號 | 官方來源 | 原試卷題號 |
 | --- | --- | --- |
 | 電子學 6 | [103 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 44（第 9 頁） |
@@ -413,6 +417,17 @@
 | 實習 2 | [99 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/99_4y/downloader.php?obj=OTktNHktMDQtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/99_4y/downloader.php?obj=OTktNHktMDQtMS1zdGFuZGFyZC5wZGY=) | 48（第 8 頁） |
 | 實習 9 | [107 年 04-2 原卷](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTItc3RhbmRhcmQucGRm) | 37（第 7 頁） |
 | 實習 11 | [110 年 04-2 原卷](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTItc3RhbmRhcmQucGRm) | 34（第 9 頁） |
+| 最新統測 1 | [111 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 47（第 12 頁） |
+| 最新統測 2 | [111 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 48（第 12 頁） |
+| 最新統測 3 | [112 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 33（第 7 頁） |
+| 最新統測 4 | [112 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 47（第 11 頁） |
+| 最新統測 5 | [112 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 35（第 8 頁） |
+| 最新統測 6 | [113 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 33（第 8 頁） |
+| 最新統測 7 | [113 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 35（第 9 頁） |
+| 最新統測 8 | [113 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 36（第 9 頁） |
+| 最新統測 9 | [114 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm) | 33（第 7 頁） |
+| 最新統測 10 | [114 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm) | 34（第 8 頁） |
+| 最新統測 11 | [114 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm) | 35（第 8 頁） |
 
 ## 第八章 金氧半場效電晶體多級放大電路
 
