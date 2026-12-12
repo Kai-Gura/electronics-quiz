@@ -305,6 +305,8 @@
 - 第五章餘題保留現有題幹、答案與題圖。下一批先查第五章剩餘題號的原始出處，並核對第六章可確認來源的題目。
 - 第三十三批已保存本機提交 `49ee1c8`。50 題的唯一 ID、原答案、ABCD 順序、圖片路徑及首頁與原題庫的同步比對均通過。Chromium 已驗證作答、兩種詳解、學習紀錄保留與既有題圖的放大功能。GitHub `main` 已提交 [`4e3f2f8`](https://github.com/Kai-Gura/electronics-quiz/commit/4e3f2f815db11d7cbeccf6a06561532dda6c260d)。GitHub Pages 的首頁、第三至五章相關題庫與 168 張 PNG 已核對，全部與提交一致。
 
+- 維護第五十二批核對第五章電子學第 30 題（108 年 04-1 原卷第 5 頁第 23 題，公告 C），補齊雙模式詳解、換用官圖並同步首頁。第五章累計 35／50 題。其餘待查題號沿用。
+
 | 第五章題號 | 官方來源 | 原試卷題號 |
 | --- | --- | --- |
 | 1、2 | [91 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-04-1.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-answer-new.pdf) | 15（第 4 頁）、8（第 3 頁） |
@@ -379,6 +381,10 @@
 | 25 | [109 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEtc3RhbmRhcmQucGRm) | 2（第 2 頁） |
 | 26 | [110 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 17（第 5 頁） |
 | 27 | [110 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 16（第 5 頁） |
+- 維護第五十二批核對第六章電子學第 19、20、23 題，分別對應 106 年 04-1 原卷第 4 頁第 15、16 題及 108 年 04-1 原卷第 5 頁第 25 題，公告依序 B、C、B，與課本一致。補齊雙模式詳解，第 20、23 題換用官圖。
+- 第六章累計 29／38 題，包含先前已核對的第 21 題。尚待核對電子學第 1、4、7、11、22 題及實習第 2、6–8 題。下一批續查有官方來源且可覆核課本的待補題。
+- 第五十二批在本機完成，GitHub 提交與 GitHub Pages 發布尚待核對。
+
 
 ## 第七章 金氧半場效電晶體放大電路
 
