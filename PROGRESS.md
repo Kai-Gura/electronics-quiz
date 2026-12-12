@@ -383,7 +383,7 @@
 | 27 | [110 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 16（第 5 頁） |
 - 維護第五十二批核對第六章電子學第 19、20、23 題，分別對應 106 年 04-1 原卷第 4 頁第 15、16 題及 108 年 04-1 原卷第 5 頁第 25 題，公告依序 B、C、B，與課本一致。補齊雙模式詳解，第 20、23 題換用官圖。
 - 第六章累計 29／38 題，包含先前已核對的第 21 題。尚待核對電子學第 1、4、7、11、22 題及實習第 2、6–8 題。下一批續查有官方來源且可覆核課本的待補題。
-- 第五十二批在本機完成，GitHub 提交與 GitHub Pages 發布尚待核對。
+- 第五十二批本機已完成（`f48ca02`），Chromium 已驗證第五及第六章作答、題圖放大、雙模式詳解及學習紀錄。GitHub `main` 題庫提交為 `79bdfdb0fa6dab522599794fc9b6e6d6efceeac7`，已核對 GitHub Pages 的 317 個檔案與本機版本一致。
 
 
 ## 第七章 金氧半場效電晶體放大電路
