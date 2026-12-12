@@ -490,7 +490,7 @@
 - 第四十四批已保存本機提交 `4823222`。第十章 73 題的 JSON、唯一 ID、答案、ABCD 順序、PNG 路徑及本批雙模式詳解均通過檢查。Chromium 已驗證作答、詳解、複數題圖依序展開放大及舊學習紀錄。GitHub `main` 已提交 [`3c20f5b`](https://github.com/Kai-Gura/electronics-quiz/commit/3c20f5be46375c3093cedf55c77237fe72c23cb5)，GitHub Pages 首頁、相關題庫及 278 張 PNG 共 288 個檔案均與提交一致。
 
 - 維護第四十五批完成第十章實習第 13–23 題的官方原卷、公告與課本答案覆核，補齊雙模式詳解並沿用既有官圖。第十章累計 55／73 題具雙模式詳解，實習第 24–31 題及最新統測第 1–10 題待補，下一批接續實習第 24 題。
-- 第四十五批在本機完成，GitHub 提交與 GitHub Pages 發布尚待核對。
+- 第四十五批已保存本機提交 `7fb2d90`。第十章 73 題的 JSON、唯一 ID、答案與 ABCD、PNG 路徑及本批雙模式詳解均通過檢查。Chromium 已驗證作答、詳解、題圖放大與舊學習紀錄。GitHub `main` 已提交 [`7952657`](https://github.com/Kai-Gura/electronics-quiz/commit/795265758b37b2ecf7668103fbe9e1d62dca69ae)，GitHub Pages 首頁、相關題庫及 278 張 PNG 共 288 個檔案均與提交一致。
 
 電子學試題的 [28 張獨立 PNG](data/ch10-figures/)取自下列官方試卷。第 13、14 題共用同一張電路圖，第 14 題補足共用圖與電阻條件，供隨機抽題時單獨作答。
 
