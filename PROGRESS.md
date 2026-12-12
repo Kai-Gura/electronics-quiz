@@ -407,6 +407,10 @@
 - 下一批續查第七章電子學第 1–5、10–12 題和實習第 1、3–8、10 題，保留待查圖片與答案。
 - 第三十八批已保存本機提交 `d03dbe6`。第七章 35 題的 JSON、唯一 ID、原有答案與 ABCD、圖片路徑及本批雙模式詳解均通過檢查。Chromium 已驗證作答、兩種詳解、題圖放大及舊學習紀錄。GitHub `main` 已提交 [`d947c12`](https://github.com/Kai-Gura/electronics-quiz/commit/d947c12b5ad5367d1c461b4d05d7bdfc8ae42186)，GitHub Pages 首頁、相關題庫及 201 張 PNG 共 209 個檔案均與提交一致。
 
+- 維護第三十九批核對電子學第 5 題及實習第 1、3–5 題的課本答案索引、原卷與公告答案，補齊雙模式詳解。電子學第 5 題、實習第 3 題採用 2 張官圖。實習第 1、5 題官圖被浮水印遮蓋，原圖按原像素轉為獨立 PNG，第 5 題保留 A–D 四個圖形選項。第七章累計 24／35 題。
+- 電子學第 4 題已找到 101 年 04-1 第 6 頁第 28 題，公告與課本皆為 A。圖 C 的閘極對地、正臨限電壓與所標 V_DS 設定難以同時符合直流偏壓，待複核詳解。電子學第 1–3、10–12 題與實習第 6–8、10 題仍待確切出處。下一批續查上述題目並接續第八章可核實的歷屆題。
+- 第三十九批在本機完成，GitHub 提交與 GitHub Pages 發布尚待核對。
+
 | 第七章題號 | 官方來源 | 原試卷題號 |
 | --- | --- | --- |
 | 電子學 6 | [103 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 44（第 9 頁） |
@@ -417,6 +421,11 @@
 | 實習 2 | [99 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/99_4y/downloader.php?obj=OTktNHktMDQtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/99_4y/downloader.php?obj=OTktNHktMDQtMS1zdGFuZGFyZC5wZGY=) | 48（第 8 頁） |
 | 實習 9 | [107 年 04-2 原卷](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTItc3RhbmRhcmQucGRm) | 37（第 7 頁） |
 | 實習 11 | [110 年 04-2 原卷](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTItc3RhbmRhcmQucGRm) | 34（第 9 頁） |
+| 電子學 5 | [101 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 29（第 7 頁） |
+| 實習 1 | [98 年 04-2 原卷](https://web1.tcte.edu.tw/EXAM/98_4y/downloader.php?obj=OTgtNHktMDQtMi5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/98_4y/downloader.php?obj=OTgtNHktMDQtMi1zdGFuZGFyZC5wZGY=) | 37（第 7 頁） |
+| 實習 3 | [100 年 04-2 原卷](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTItc3RhbmRhcmQucGRm) | 33（第 8 頁） |
+| 實習 4 | [100 年 04-2 原卷](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTItc3RhbmRhcmQucGRm) | 32（第 8 頁） |
+| 實習 5 | [100 年 03-2 原卷](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTAzLTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTAzLTItc3RhbmRhcmQucGRm) | 21（第 4 頁） |
 | 最新統測 1 | [111 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 47（第 12 頁） |
 | 最新統測 2 | [111 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 48（第 12 頁） |
 | 最新統測 3 | [112 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 33（第 7 頁） |
