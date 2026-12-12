@@ -326,10 +326,36 @@
     ],
     "answer": 3,
     "explanation": "",
-    "source": "課本第 7-36 頁，歷屆試題區，已核對課本印刷答案。",
+    "source": "課本第 7-36 頁，歷屆試題區，已核對課本印刷答案。已核對 106 年統測 04-1 原卷第 4 頁第 18 題及公告答案。",
     "images": [
-      "data/ch07-figures/theory-10.jpg"
-    ]
+      "data/ch07-figures/theory-10.png"
+    ],
+    "solution": {
+      "general": [
+        {
+          "title": "解題",
+          "text": "將 v_i 設為零，以測試電壓 v_x 驅動輸出。令進入電晶體汲極支路的電流為 i_d，則 v_s＝i_dR_S、v_gs＝−v_s。由 i_d＝(v_x−v_s)/r_d＋g_mv_gs 得 v_x/i_d＝r_d＋(1＋g_mr_d)R_S。並聯 R_D 後 Z_o＝R_D∥[r_d＋(1＋μ)R_S]，選 D。"
+        }
+      ],
+      "guided": [
+        {
+          "title": "關掉獨立訊號源",
+          "text": "要求由輸出端看入的阻抗，把輸入電壓源設成 0 V，保留受控電流源。此時閘極是交流地。從輸出端加測試電壓 v_x。"
+        },
+        {
+          "title": "先求電晶體支路的阻抗",
+          "text": "令 i_d 為流入汲極支路的測試電流，這支路電流最後經 R_S 到地，故 v_s＝i_dR_S，且 v_gs＝−v_s。汲極電流是經 r_d 的 (v_x−v_s)/r_d 加上受控源的 g_mv_gs。"
+        },
+        {
+          "title": "整理出測試電壓與電流比",
+          "text": "將 v_gs＝−v_s 代入，得到 v_x＝i_dr_d＋(1＋g_mr_d)v_s。再代入 v_s＝i_dR_S，得電晶體支路阻抗 r_d＋(1＋μ)R_S。"
+        },
+        {
+          "title": "把並聯的 R_D 算進來",
+          "text": "圖上 R_D 直接從輸出接到地，與剛算出的電晶體支路並聯。得到 Z_o＝R_D∥[r_d＋(1＋μ)R_S]，選 D。"
+        }
+      ]
+    }
   },
   {
     "id": "ch07-theory-11",
