@@ -110,7 +110,7 @@
   },
   {
     "id": "ch03-theory-03",
-    "year": 0,
+    "year": 93,
     "number": 3,
     "chapter": 3,
     "paper": "theory",
@@ -123,7 +123,7 @@
     ],
     "answer": 3,
     "explanation": "RB1、RB2 對電源分壓，配合 RE 建立偏壓。交流訊號從基極輸入，從集極輸出。CE 旁路射極電阻而提高交流增益，C1 隔離輸入的直流。錯項是 D。",
-    "source": "課本第 3-56 頁，第 3 題。統測年份、原始題號及官方來源待核實。",
+    "source": "課本第 3-56 頁，電子學第 3 題。對應 93 年統測 03-1 原卷第 6 頁第 36 題，已核對課本印刷答案及官方公告答案。",
     "images": [
       "data/ch03-figures/legacy/ch03-theory-03-01.png"
     ],
@@ -168,7 +168,7 @@
   },
   {
     "id": "ch03-theory-04",
-    "year": 0,
+    "year": 93,
     "number": 4,
     "chapter": 3,
     "paper": "theory",
@@ -181,7 +181,7 @@
     ],
     "answer": 1,
     "explanation": "β 很大，可忽略基極對分壓器的負載。VB = 22×5/50 = 2.2 V，VE = 1.5 V，IE = 1 mA，IC 約 1 mA。RC 壓降約 10 V，故 VCE = 22−10−1.5 = 10.5 V。",
-    "source": "課本第 3-56 頁，第 4 題。統測年份、原始題號及官方來源待核實。",
+    "source": "課本第 3-56 頁，電子學第 4 題。對應 93 年統測 03-1 原卷第 6 頁第 37 題，已核對課本印刷答案及官方公告答案。",
     "images": [
       "data/ch03-figures/legacy/ch03-theory-04-01.png"
     ],
@@ -222,7 +222,7 @@
   },
   {
     "id": "ch03-theory-05",
-    "year": 0,
+    "year": 93,
     "number": 5,
     "chapter": 3,
     "paper": "theory",
@@ -235,9 +235,9 @@
     ],
     "answer": 2,
     "explanation": "A、B 用主動區估算，分別得 IC = 4.5 mA 和 3 mA。C 的驅動使 BJT 飽和，RC 將電流限制為 (5−0.2)/1 kΩ = 4.8 mA。D 沒有基極驅動，截止時 RC 壓降近零。",
-    "source": "課本第 3-56 頁，第 5 題。統測年份、原始題號及官方來源待核實。",
+    "source": "課本第 3-56 頁，電子學第 5 題。對應 93 年統測 03-1 原卷第 6 頁第 35 題，已核對課本印刷答案及官方公告答案。",
     "images": [
-      "data/ch03-figures/legacy/ch03-theory-05-01.png"
+      "data/ch03-figures/theory-05.png"
     ],
     "solution": {
       "general": [
