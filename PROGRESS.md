@@ -440,9 +440,21 @@
 
 ## 第八章 金氧半場效電晶體多級放大電路
 
-課本歷屆試題區（第 8-24～8-25 頁）共 4 題，已收錄 4／4 題（民國 111～114 年）。網站載入 [ch08.json](ch08.json)，答案已與[課本印刷答案索引](data/ch08-answer-key.json)核對。第 8-26～8-29 頁屬模擬演練。詳細解析及官方來源查核待補。
+課本歷屆試題區（第 8-24～8-25 頁）共 4 題，已收錄 4／4 題（民國 111～114 年）。網站載入 [ch08.json](ch08.json)，答案已與[課本印刷答案索引](data/ch08-answer-key.json)核對。第 8-26～8-29 頁屬模擬演練。原卷、公告答案與雙模式詳解均已核對。
 
 第 4 題的課本題幹寫「圖（3）」，同頁附圖標為「圖（4）」。網站以「如附圖所示」指向題目內的電路圖。
+
+- 維護第四十批完成第八章課本第 1–4 題的官方原卷、ABCD、公告答案與課本印刷答案核對，補收 115 年統測專業科目（一）第 37 題。第 5 題來自官方新卷，課本答案索引仍涵蓋原有第 1–4 題。第八章現有 5 題，全部具雙模式詳解。
+- 第 2–5 題採用 4 張獨立官方 PNG。第七章待查題目沿用前批紀錄，本批未找到新的確切配對。下一批接續第十章已核對來源且缺少雙模式詳解的題目。
+- 第四十批在本機完成，GitHub 提交與 GitHub Pages 發布尚待核對。
+
+| 第八章題號 | 官方來源 | 原試卷題號 |
+| --- | --- | --- |
+| 1 | [111 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 46（第 12 頁） |
+| 2 | [112 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 36（第 8 頁） |
+| 3 | [113 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtc3RhbmRhcmQucGRm) | 34（第 8 頁） |
+| 4 | [114 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm) | 46（第 11 頁） |
+| 5 | [115 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEtc3RhbmRhcmQucGRm) | 37（第 9 頁） |
 
 ## 第九章 金氧半場效電晶體數位電路
 
