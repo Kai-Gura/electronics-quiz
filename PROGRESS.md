@@ -490,7 +490,7 @@
 
 - 第五十六批核對第七章實習第 6 題（101 年 04-2 原卷第 7 頁第 32 題，公告 D），補雙模式詳解並換用官圖。累計 32／35 題，電子學第 1–3 題仍待查。下一批續查早期原卷及其餘章節待核項目。
 - 第五十九批核對第七章電子學第 2 題，對應 91 年二技電子類、光電類專業科目一原卷第 4 頁第 16 題，圖（十一）在第 5 頁。公告與課本均為 A。補齊雙模式詳解和獨立 PNG 官圖，累計 33／35 題。下一批續查電子學第 1、3 題及第三到第六章的缺件。第五十九批本機完成（`d198179`）。Chromium 驗證 5 題的 ABCD 順序、作答、雙模式詳解、官圖放大及舊學習紀錄。GitHub `main` 題庫提交為 `4814aa5ff7b340a1aaab1d54c9ae5af8e929fc1a`，已核對 GitHub Pages 的 335 個檔案與本機版本一致。[91 年原卷](https://web1.tcte.edu.tw/EXAM/091_2y/91-2y-02-1.pdf)・[公告](https://web1.tcte.edu.tw/EXAM/091_2y/91-2y-answer-new-1.pdf)
-- 第六十一批新增 115 年 04-1 第 8 頁第 33–36 題作為第七章最新統測補充，公告 D、D、A、C。四題具雙模式詳解，採三張獨立 PNG 官圖。第 35、36 題各保留原卷共用前文與共用圖，可單題作答。網站現有 39 題，電子學第 1、3 題的官方來源與詳解仍待查。此批六題以 115 年官方原卷及公告為準，使用原卷題號。下一批續查第三、六、七章既有缺件。第六十一批本機完成，GitHub 提交與 GitHub Pages 發布待核對。[115 年原卷](https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEtc3RhbmRhcmQucGRm)
+- 第六十一批新增 115 年 04-1 第 8 頁第 33–36 題作為第七章最新統測補充，公告 D、D、A、C。四題具雙模式詳解，採三張獨立 PNG 官圖。第 35、36 題各保留原卷共用前文與共用圖，可單題作答。網站現有 39 題，電子學第 1、3 題的官方來源與詳解仍待查。此批六題以 115 年官方原卷及公告為準，使用原卷題號。下一批續查第三、六、七章既有缺件。第六十一批本機完成（`774265f`）。Chromium 逐題驗證六題載入、ABCD 順序、作答、雙模式詳解、圖檔放大及既有學習紀錄。GitHub `main` 題庫提交為 `a80e6a4cfcf0d8ef40eb6a7f92af68ba5ec79298`，已核對 GitHub Pages 的 341 個檔案與本機版本一致。[115 年原卷](https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEtc3RhbmRhcmQucGRm)
 - 第五十六批本機已完成（`3aca1b8`）。Chromium 逐題驗證六筆更新的選項、作答、雙模式詳解、題圖放大及各章學習紀錄。GitHub `main` 題庫提交為 `53a98463aa2598eed58a9179308d9d714f074479`，已核對 GitHub Pages 的 329 個檔案與本機版本一致。
 
 
