@@ -341,7 +341,7 @@
 
 - 第五十八批核對第五章電子學第 8 題，對應 95 年 03-1 原卷第 8 頁第 48 題，公告 D。補雙模式詳解、換官圖並同步首頁與原匯入檔。累計 48／50 題，實習第 2、11 題待查。
 - 第五十九批核對第五章實習第 2 題。對應 101 年 03-2 原卷第 5 頁第 28 題，公告與課本均為 A。首頁補齊雙模式詳解，累計 49／50 題。實習第 11 題待查。[101 年試卷](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTAzLTIucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTAzLTItc29sdmUucGRm)
-- 第六十批核對實習第 11 題。對應 107 年 04-2 原卷第 6 頁第 31 題，公告 C 與課本一致，首頁已補雙模式詳解。第五章電子學 34 題及實習 16 題均完成來源、答案、詳解與題圖核對。各批記載的浮水印或版本差異圖已保留清晰課本圖。下一批續查第三、六、七章餘題。第六十批本機完成，GitHub 提交與 GitHub Pages 發布待核對。[107 年原卷](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTIucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTItc3RhbmRhcmQucGRm)
+- 第六十批核對實習第 11 題。對應 107 年 04-2 原卷第 6 頁第 31 題，公告 C 與課本一致，首頁已補雙模式詳解。第五章電子學 34 題及實習 16 題均完成來源、答案、詳解與題圖核對。各批記載的浮水印或版本差異圖已保留清晰課本圖。下一批續查第三、六、七章餘題。第六十批本機完成（`f4d4dc8`），第四、五章 134 題通過 JSON、唯一 ID、來源年份、ABCD、雙模式詳解與 PNG 檢查。Chromium 驗證本批 5 題的作答、詳解切換、圖檔放大與舊學習紀錄。GitHub `main` 題庫提交為 `06de3407692ee82bd457c18e19e528524d4c2a00`，GitHub Pages 的 337 個檔案已核對一致。第四、五章完成里程碑均對應此發布。[107 年原卷](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTIucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTItc3RhbmRhcmQucGRm)
 
 
 
