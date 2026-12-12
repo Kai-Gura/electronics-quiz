@@ -261,6 +261,7 @@
 
 - 第五十八批核對第四章電子學第 6 題，對應 95 年 03-1 原卷第 6 頁第 33 題，公告 A。補雙模式詳解，累計 79／84 題，實習第 6–8、14、18 題待查。
 - 第五十九批核對第四章實習第 6 題。對應 101 年 03-2 原卷第 5 頁第 26 題，公告與課本均為 A。補齊雙模式詳解，累計 80／84 題。實習第 7、8、14、18 題待查。
+- 第六十批核對實習第 7、8、14、18 題。依序對應 101 年 04-2 第 9 頁第 37、38 題、104 年 04-2 第 6 頁第 34 題、106 年 03-2 第 4 頁第 26 題。公告 A、D、D、B 與課本一致，全數補齊雙模式詳解。第 7、14 題換用官圖，第 8 題保留課本圖以完整顯示左下阻抗標示。第四章電子學 55 題及實習 29 題均完成來源、答案、詳解與題圖核對。各批記載的浮水印或版本差異圖已保留清晰課本圖。[101 年原卷](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTIucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTItc29sdmUucGRm)・[104 年原卷](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTIucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTItc3RhbmRhcmQucGRm)・[106 年原卷](https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTAzLTIucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTAzLTItc3RhbmRhcmQucGRm)
 
 
 
@@ -340,6 +341,7 @@
 
 - 第五十八批核對第五章電子學第 8 題，對應 95 年 03-1 原卷第 8 頁第 48 題，公告 D。補雙模式詳解、換官圖並同步首頁與原匯入檔。累計 48／50 題，實習第 2、11 題待查。
 - 第五十九批核對第五章實習第 2 題。對應 101 年 03-2 原卷第 5 頁第 28 題，公告與課本均為 A。首頁補齊雙模式詳解，累計 49／50 題。實習第 11 題待查。[101 年試卷](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTAzLTIucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTAzLTItc29sdmUucGRm)
+- 第六十批核對實習第 11 題。對應 107 年 04-2 原卷第 6 頁第 31 題，公告 C 與課本一致，首頁已補雙模式詳解。第五章電子學 34 題及實習 16 題均完成來源、答案、詳解與題圖核對。各批記載的浮水印或版本差異圖已保留清晰課本圖。下一批續查第三、六、七章餘題。第六十批本機完成，GitHub 提交與 GitHub Pages 發布待核對。[107 年原卷](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTIucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTItc3RhbmRhcmQucGRm)
 
 
 
