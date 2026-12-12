@@ -550,7 +550,7 @@
   },
   {
     "id": "ch03-theory-11",
-    "year": 0,
+    "year": 95,
     "number": 11,
     "chapter": 3,
     "paper": "theory",
@@ -563,7 +563,7 @@
     ],
     "answer": 3,
     "explanation": "α = IC ÷ IE 對應共基極。β = IC ÷ IB 對應共射極，共集極的電晶體電流比 IE ÷ IB 則為 β + 1。",
-    "source": "課本第 3-57 頁，第 11 題。統測年份、原始題號及官方來源待核實。",
+    "source": "課本第 3-57 頁，電子學第 11 題。對應 95 年統測 03-1 原卷第 5 頁第 28 題，已核對課本印刷答案及官方公告答案。",
     "solution": {
       "general": [
         {
@@ -656,7 +656,7 @@
   },
   {
     "id": "ch03-theory-13",
-    "year": 0,
+    "year": 95,
     "number": 13,
     "chapter": 3,
     "paper": "theory",
@@ -669,9 +669,9 @@
     ],
     "answer": 0,
     "explanation": "輸入接射極，輸出從集極經電容接至負載。基極經電容接到交流地，因此是共基極。",
-    "source": "課本第 3-57 頁，第 13 題。統測年份、原始題號及官方來源待核實。",
+    "source": "課本第 3-57 頁，電子學第 13 題。對應 95 年統測 03-1 原卷第 6 頁第 41 題，已核對課本印刷答案及官方公告答案。",
     "images": [
-      "data/ch03-figures/legacy/ch03-theory-13-01.png"
+      "data/ch03-figures/theory-13.png"
     ],
     "solution": {
       "general": [
@@ -823,7 +823,7 @@
   },
   {
     "id": "ch03-theory-16",
-    "year": 0,
+    "year": 96,
     "number": 16,
     "chapter": 3,
     "paper": "theory",
@@ -836,7 +836,7 @@
     ],
     "answer": 3,
     "explanation": "開關導通時以充分的基極電流使 BJT 飽和，VCE 較低。",
-    "source": "課本第 3-58 頁，第 16 題。統測年份、原始題號及官方來源待核實。",
+    "source": "課本第 3-58 頁，電子學第 16 題。對應 96 年統測 03-1 原卷第 6 頁第 38 題，已核對課本印刷答案及官方公告答案。",
     "solution": {
       "general": [
         {
