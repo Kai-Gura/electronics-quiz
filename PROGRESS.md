@@ -147,6 +147,7 @@
 - 第六十一批新增 115 年 04-1 第 6 頁第 28 題作為第三章最新統測補充，公告 A。採獨立 PNG 官圖，並提供雙模式詳解。沿用 111 題既有資料，網站現有 112 題。電子學第 2、6、9 題、實習第 2 題的原卷來源，以及課本最新統測的 11 題原頁仍待查。
 - 第六十二批新增 115 年 04-1 第 10 頁第 45 題（公告 D），補雙模式詳解及官圖，第三章共 113 題。比對 110 年 04-1 第 10 題，該題雖同有 10 µA 與 1 mA，所求為射極交流電阻，第三章電子學第 6 題的原卷仍待核對。其餘第三章缺件沿用前批紀錄。
 - 第六十三批自 111–113 年統測 04-1 選錄第三章六題作為官方補充。111 年第 7 頁第 28 題（D），112 年第 7 頁第 29、30 題（B、D）與第 12 頁第 48 題（D），113 年第 7 頁第 27、29 題（B、A）。各題保留原卷題號，補齊雙模式詳解及四張官圖。第三章共 119 題，其中文本與版本已核實的官方補充共 8 題。課本最新統測 11 題的原頁仍待查。113 年第 28 題雖與課本電子學第 6 題同考工作區，但數值與選項有差異，沿用已記錄的課本版本及待查狀態。下一批續查第三、六、七章既有缺件。第六十三批本機完成（`a3f5a76`）。Chromium 逐題驗證六題載入、ABCD 順序、作答、雙模式詳解、題圖放大及既有學習紀錄。GitHub `main` 題庫提交為 `1a574dd32ee0f9686bdc457d9b4549d5c6cfa69e`，已核對 GitHub Pages 的 352 個檔案與本機版本一致。[111 年原卷](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm)・[112 年原卷](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm)・[113 年原卷](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtc3RhbmRhcmQucGRm)
+- 第六十四批比對第三章仍缺來源的電子學第 9 題與 112 年 04-1 第 7 頁第 29 題。兩者均考飽和區與導通開關，但題幹問法及選項不同，課本題維持未定出處。本批未改第三章既有題庫。
 
 
 
@@ -439,6 +440,7 @@
 - 第五十八批本機已完成（`f2683bb`）。Chromium 驗證六筆更新的年份、作答、雙模式詳解、題圖放大及舊學習紀錄。GitHub `main` 題庫提交為 `66dd534e1c9390f2babe89b2b5f83c21fbf7ae0b`，已核對 GitHub Pages 的 334 個檔案與本機版本一致。
 - 第五十九批依空乏型 MOSFET 平方律與課本印刷答案補齊電子學第 7 題（B）和實習第 2 題（C）詳解，累計 37／38 題。對照題是 98 年 04-1 原卷第 7 頁第 40 題及 101 年 03-2 原卷第 5 頁第 30 題，均用 JFET，數值及 ABCD 順序一致。保留課本元件及未定年份。兩題的課本版本正式來源仍待核對，電子學第 11 題繼續待查。[98 年試卷](https://web1.tcte.edu.tw/EXAM/098_4y/98-4y-04-1.pdf)・[公告](https://web1.tcte.edu.tw/EXAM/098_4y/98-4y-04-1-standard.pdf)
 - 第六十一批新增 115 年 04-1 第 7 頁第 32 題作為第六章最新統測補充，公告 B，提供雙模式詳解。網站現有 39 題，其餘課本題待查狀態沿用。
+- 第六十四批補收 112、113、114 年 04-1 第 32 題（依序在第 7、8、7 頁）（公告 A、A、A），補雙模式詳解及 114 年官圖。第六章共 42 題。電子學第 11 題的相似原卷為 101 年 04-1 第 41 題，使用 JFET，課本題使用 D-MOSFET，保留原題與詳解待補。[112 年原卷](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm)・[113 年原卷](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtc3RhbmRhcmQucGRm)・[114 年原卷](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm)
 
 
 
@@ -494,6 +496,7 @@
 - 第五十九批核對第七章電子學第 2 題，對應 91 年二技電子類、光電類專業科目一原卷第 4 頁第 16 題，圖（十一）在第 5 頁。公告與課本均為 A。補齊雙模式詳解和獨立 PNG 官圖，累計 33／35 題。下一批續查電子學第 1、3 題及第三到第六章的缺件。第五十九批本機完成（`d198179`）。Chromium 驗證 5 題的 ABCD 順序、作答、雙模式詳解、官圖放大及舊學習紀錄。GitHub `main` 題庫提交為 `4814aa5ff7b340a1aaab1d54c9ae5af8e929fc1a`，已核對 GitHub Pages 的 335 個檔案與本機版本一致。[91 年原卷](https://web1.tcte.edu.tw/EXAM/091_2y/91-2y-02-1.pdf)・[公告](https://web1.tcte.edu.tw/EXAM/091_2y/91-2y-answer-new-1.pdf)
 - 第六十一批新增 115 年 04-1 第 8 頁第 33–36 題作為第七章最新統測補充，公告 D、D、A、C。四題具雙模式詳解，採三張獨立 PNG 官圖。第 35、36 題各保留原卷共用前文與共用圖，可單題作答。網站現有 39 題，電子學第 1、3 題的官方來源與詳解仍待查。此批六題以 115 年官方原卷及公告為準，使用原卷題號。下一批續查第三、六、七章既有缺件。第六十一批本機完成（`774265f`）。Chromium 逐題驗證六題載入、ABCD 順序、作答、雙模式詳解、圖檔放大及既有學習紀錄。GitHub `main` 題庫提交為 `a80e6a4cfcf0d8ef40eb6a7f92af68ba5ec79298`，已核對 GitHub Pages 的 341 個檔案與本機版本一致。[115 年原卷](https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEtc3RhbmRhcmQucGRm)
 - 第六十二批新增 115 年 04-1 第 11 頁第 46 題（公告 C），含官方電路、輸入波形及 A–D 選項圖，補齊雙模式詳解，第七章共 40 題。電子學第 1、3 題仍待核對，91 年 03-1 第 24 題的 10 MΩ 題圖與第 1 題的電路數值及所求不同。
+- 第六十四批依課本印刷答案與原圖覆算第七章電子學第 1、3 題，均為 D，補齊雙模式詳解並將同一原圖轉存獨立 PNG。40 題均有雙模式詳解，其中這兩題的官圖及原卷仍待核。下一批續查第三、六、七章確切來源及第十一章課本頁。第六十四批本機完成，GitHub 提交與 GitHub Pages 發布待核對。
 - 第五十六批本機已完成（`3aca1b8`）。Chromium 逐題驗證六筆更新的選項、作答、雙模式詳解、題圖放大及各章學習紀錄。GitHub `main` 題庫提交為 `53a98463aa2598eed58a9179308d9d714f074479`，已核對 GitHub Pages 的 329 個檔案與本機版本一致。
 
 
