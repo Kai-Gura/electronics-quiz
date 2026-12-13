@@ -152,6 +152,7 @@
 - 第六十七批補收第三章 114 年 04-1 第 10 頁第 43 題及第 11 頁第 45 題（公告 D、B），提供偏壓驗算、雙模式詳解及兩張官圖。第 45 題的共用題幹和電路在第 10 頁，已完整附上。題庫共 122 題，課本最新統測原頁及舊題來源仍待核對。[114 年原卷](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm)
 - 第六十八批補收 111 年 04-1 第 12 頁第 44、45 題（公告 C、B），保留第 11 頁共用前文與官圖，補齊雙模式詳解。第三章共 124 題，課本最新統測原頁及既有待查題目沿用前批紀錄。[111 年原卷](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm)
 - 第七十二批增補第三章 113 年 04-1 第 7 頁第 28 題（公告 D），雙模式詳解說明飽和區判讀。此題與課本電子學第 6 題的數值及選項不同，分別保留。第三章共 125 題，課本最新統測原頁及既有待查項目沿用。
+- 第七十三批為第三章增補 109 年 04-1 第 6 頁第 17 題（公告 C），補雙模式詳解。第三章共 126 題，原本待核的課本題與原頁進度沿用。
 
 
 
@@ -222,6 +223,7 @@
 ## 第四章 雙極性接面電晶體放大電路
 
 - 第七十一批增補 114 年 04-1 原卷第 7 頁第 29、30 題，公告 A、C。兩題保留完整共用題幹及圖（十八），均有雙模式詳解。 [114 年原卷](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm)
+- 第七十三批為第四章增補 109 年 04-1 第 6 頁第 19 題（公告 C），附圖（十四）及雙模式詳解。第四章共 95 題。
 
 - 維護第十九批核對電子學試題第 7–11 題的官方原卷、公告答案與課本索引，並補齊兩種詳解。第四章載入時以題目 ID 更新舊快取，讓既有使用者也能看到詳解。該批完成 5 題。第三章仍待原卷、圖檔或課本原頁的題目列於上節。
 - 第十九批已保存本機提交 `37b6689`，JSON 及 Chromium 測試通過，含 92 年篩選、第四章快取更新及既有學習紀錄。GitHub `main` 已提交 [`5267758`](https://github.com/Kai-Gura/electronics-quiz/commit/5267758f0dc05f2848069db5740f4759739c39ab)。已逐檔核對 GitHub Pages 的首頁、第三章與第四章電子學題庫、第三章 72 張 PNG，全部與提交一致。
@@ -455,6 +457,7 @@
 - 第六十四批補收 112、113、114 年 04-1 第 32 題（依序在第 7、8、7 頁）（公告 A、A、A），補雙模式詳解及 114 年官圖。第六章共 42 題。電子學第 11 題的相似原卷為 101 年 04-1 第 41 題，使用 JFET，課本題使用 D-MOSFET，保留原題與詳解待補。[112 年原卷](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm)・[113 年原卷](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtc3RhbmRhcmQucGRm)・[114 年原卷](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm)
 - 第六十九批第六章補收 113 年 04-1 第 11 頁第 46、47 題（公告 C、B），附官圖及雙模式詳解，第六章共 44 題。原卷與課本版本仍有疑義的三題沿用現有待查紀錄。第三章仍待教材的最新統測原頁及電子學第 2、6、9 題、實習第 2 題的原卷證據。下一批續查第三、六、七章缺件及第十一章課本頁。第六十九批本機完成（`3a2e647`）。初次寫檔後才取得共用鎖。持鎖期間重新比對 Git 工作樹與原題資料，重跑 Chromium 七題作答、詳解切換、題圖放大及學習紀錄測試。GitHub `main` 題庫提交為 `9ec0c71eb42472c31feb67b0b5d6155b78417a67`，GitHub Pages 的 379 個檔案已核對一致。
 - 第七十批為第六章補收 111 年 04-1 第 9 頁第 35 題、112 年第 8 頁第 34 題、114 年第 7 頁第 31 題，公告 B、A、D。補雙模式詳解及 112 年官圖，第六章共 47 題。原有課本題的待查來源與答案沿用紀錄。下一批仍優先查第三、六、七章的既有缺件及第十一章課本頁。第七十批本機完成（`5d8902a`）。驗證 JSON、唯一 ID、既有答案與 ABCD、雙模式詳解與共用圖。Chromium 通過六題作答、題圖放大及學習紀錄測試。GitHub `main` 題庫提交為 `8a7ee12b04467d76e7f4e7e854153ee6b73992f1`，GitHub Pages 的 381 個檔案已核對一致。[112 年原卷](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm)・[114 年原卷](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm)
+- 第七十三批為第六章增補 109 年 04-1 第 2 頁第 3、5 題及 110 年 04-1 第 5 頁第 19 題（公告 B、D、B），附兩張官圖及雙模式詳解。第六章共 50 題，電子學第 7、11 題及實習第 2 題的課本版本原卷仍待核對。五道增補皆按原卷題號記錄，課本對照頁待取得。下一批續查第三、六、七章舊題原卷及第十一章課本頁，第一章題圖暫緩。第七十三批本機完成，GitHub 提交與 GitHub Pages 發布待核對。 [109 年原卷](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEtc3RhbmRhcmQucGRm)・[110 年原卷](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEtc3RhbmRhcmQucGRm)
 
 
 
