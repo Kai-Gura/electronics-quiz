@@ -149,6 +149,7 @@
 - 第六十三批自 111–113 年統測 04-1 選錄第三章六題作為官方補充。111 年第 7 頁第 28 題（D），112 年第 7 頁第 29、30 題（B、D）與第 12 頁第 48 題（D），113 年第 7 頁第 27、29 題（B、A）。各題保留原卷題號，補齊雙模式詳解及四張官圖。第三章共 119 題，其中文本與版本已核實的官方補充共 8 題。課本最新統測 11 題的原頁仍待查。113 年第 28 題雖與課本電子學第 6 題同考工作區，但數值與選項有差異，沿用已記錄的課本版本及待查狀態。下一批續查第三、六、七章既有缺件。第六十三批本機完成（`a3f5a76`）。Chromium 逐題驗證六題載入、ABCD 順序、作答、雙模式詳解、題圖放大及既有學習紀錄。GitHub `main` 題庫提交為 `1a574dd32ee0f9686bdc457d9b4549d5c6cfa69e`，已核對 GitHub Pages 的 352 個檔案與本機版本一致。[111 年原卷](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm)・[112 年原卷](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm)・[113 年原卷](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtc3RhbmRhcmQucGRm)
 - 第六十四批比對第三章仍缺來源的電子學第 9 題與 112 年 04-1 第 7 頁第 29 題。兩者均考飽和區與導通開關，但題幹問法及選項不同，課本題維持未定出處。本批未改第三章既有題庫。
 - 第六十六批自 114 年 04-1 補收第 9 頁第 41 題（公告 D），提供指針型電表判別 BJT 腳位的雙模式詳解。第三章共 120 題。新增題目使用官方題號，課本最新統測原頁及舊題待查項目沿用前批紀錄。
+- 第六十七批補收第三章 114 年 04-1 第 10 頁第 43 題及第 11 頁第 45 題（公告 D、B），提供偏壓驗算、雙模式詳解及兩張官圖。第 45 題的共用題幹和電路在第 10 頁，已完整附上。題庫共 122 題，課本最新統測原頁及舊題來源仍待核對。[114 年原卷](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm)
 
 
 
@@ -267,6 +268,7 @@
 - 第五十八批核對第四章電子學第 6 題，對應 95 年 03-1 原卷第 6 頁第 33 題，公告 A。補雙模式詳解，累計 79／84 題，實習第 6–8、14、18 題待查。
 - 第五十九批核對第四章實習第 6 題。對應 101 年 03-2 原卷第 5 頁第 26 題，公告與課本均為 A。補齊雙模式詳解，累計 80／84 題。實習第 7、8、14、18 題待查。
 - 第六十批核對實習第 7、8、14、18 題。依序對應 101 年 04-2 第 9 頁第 37、38 題、104 年 04-2 第 6 頁第 34 題、106 年 03-2 第 4 頁第 26 題。公告 A、D、D、B 與課本一致，全數補齊雙模式詳解。第 7、14 題換用官圖，第 8 題保留課本圖以完整顯示左下阻抗標示。第四章電子學 55 題及實習 29 題均完成來源、答案、詳解與題圖核對。各批記載的浮水印或版本差異圖已保留清晰課本圖。[101 年原卷](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTIucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTItc29sdmUucGRm)・[104 年原卷](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTIucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTItc3RhbmRhcmQucGRm)・[106 年原卷](https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTAzLTIucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTAzLTItc3RhbmRhcmQucGRm)
+- 第六十七批為第四章補收 115 年 04-1 第 7 頁第 29、30 題及第 10 頁第 43 題，公告 B、C、C。新增三張官圖與雙模式詳解，保留第 29、30 題共用條件及第 30 題的等效電路圖。既有 84 題沿用，網站共 87 題。下一批續查第三、六、七章既有缺件及第十一章課本頁。第六十七批本機完成，GitHub 提交與 GitHub Pages 發布待核對。[115 年原卷](https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEtc3RhbmRhcmQucGRm)
 
 
 
