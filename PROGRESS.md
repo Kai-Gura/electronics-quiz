@@ -447,7 +447,7 @@
 - 第五十九批依空乏型 MOSFET 平方律與課本印刷答案補齊電子學第 7 題（B）和實習第 2 題（C）詳解，累計 37／38 題。對照題是 98 年 04-1 原卷第 7 頁第 40 題及 101 年 03-2 原卷第 5 頁第 30 題，均用 JFET，數值及 ABCD 順序一致。保留課本元件及未定年份。兩題的課本版本正式來源仍待核對，電子學第 11 題繼續待查。[98 年試卷](https://web1.tcte.edu.tw/EXAM/098_4y/98-4y-04-1.pdf)・[公告](https://web1.tcte.edu.tw/EXAM/098_4y/98-4y-04-1-standard.pdf)
 - 第六十一批新增 115 年 04-1 第 7 頁第 32 題作為第六章最新統測補充，公告 B，提供雙模式詳解。網站現有 39 題，其餘課本題待查狀態沿用。
 - 第六十四批補收 112、113、114 年 04-1 第 32 題（依序在第 7、8、7 頁）（公告 A、A、A），補雙模式詳解及 114 年官圖。第六章共 42 題。電子學第 11 題的相似原卷為 101 年 04-1 第 41 題，使用 JFET，課本題使用 D-MOSFET，保留原題與詳解待補。[112 年原卷](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm)・[113 年原卷](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtc3RhbmRhcmQucGRm)・[114 年原卷](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm)
-- 第六十九批第六章補收 113 年 04-1 第 11 頁第 46、47 題（公告 C、B），附官圖及雙模式詳解，第六章共 44 題。原卷與課本版本仍有疑義的三題沿用現有待查紀錄。第三章仍待教材的最新統測原頁及電子學第 2、6、9 題、實習第 2 題的原卷證據。下一批續查第三、六、七章缺件及第十一章課本頁。第六十九批本機完成，GitHub 提交與 GitHub Pages 發布待核對。
+- 第六十九批第六章補收 113 年 04-1 第 11 頁第 46、47 題（公告 C、B），附官圖及雙模式詳解，第六章共 44 題。原卷與課本版本仍有疑義的三題沿用現有待查紀錄。第三章仍待教材的最新統測原頁及電子學第 2、6、9 題、實習第 2 題的原卷證據。下一批續查第三、六、七章缺件及第十一章課本頁。第六十九批本機完成（`3a2e647`）。初次寫檔後才取得共用鎖。持鎖期間重新比對 Git 工作樹與原題資料，重跑 Chromium 七題作答、詳解切換、題圖放大及學習紀錄測試。GitHub `main` 題庫提交為 `9ec0c71eb42472c31feb67b0b5d6155b78417a67`，GitHub Pages 的 379 個檔案已核對一致。
 
 
 
