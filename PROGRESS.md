@@ -150,6 +150,7 @@
 - 第六十四批比對第三章仍缺來源的電子學第 9 題與 112 年 04-1 第 7 頁第 29 題。兩者均考飽和區與導通開關，但題幹問法及選項不同，課本題維持未定出處。本批未改第三章既有題庫。
 - 第六十六批自 114 年 04-1 補收第 9 頁第 41 題（公告 D），提供指針型電表判別 BJT 腳位的雙模式詳解。第三章共 120 題。新增題目使用官方題號，課本最新統測原頁及舊題待查項目沿用前批紀錄。
 - 第六十七批補收第三章 114 年 04-1 第 10 頁第 43 題及第 11 頁第 45 題（公告 D、B），提供偏壓驗算、雙模式詳解及兩張官圖。第 45 題的共用題幹和電路在第 10 頁，已完整附上。題庫共 122 題，課本最新統測原頁及舊題來源仍待核對。[114 年原卷](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm)
+- 第六十八批補收 111 年 04-1 第 12 頁第 44、45 題（公告 C、B），保留第 11 頁共用前文與官圖，補齊雙模式詳解。第三章共 124 題，課本最新統測原頁及既有待查題目沿用前批紀錄。[111 年原卷](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm)
 
 
 
@@ -349,6 +350,7 @@
 - 第五十八批核對第五章電子學第 8 題，對應 95 年 03-1 原卷第 8 頁第 48 題，公告 D。補雙模式詳解、換官圖並同步首頁與原匯入檔。累計 48／50 題，實習第 2、11 題待查。
 - 第五十九批核對第五章實習第 2 題。對應 101 年 03-2 原卷第 5 頁第 28 題，公告與課本均為 A。首頁補齊雙模式詳解，累計 49／50 題。實習第 11 題待查。[101 年試卷](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTAzLTIucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTAzLTItc29sdmUucGRm)
 - 第六十批核對實習第 11 題。對應 107 年 04-2 原卷第 6 頁第 31 題，公告 C 與課本一致，首頁已補雙模式詳解。第五章電子學 34 題及實習 16 題均完成來源、答案、詳解與題圖核對。各批記載的浮水印或版本差異圖已保留清晰課本圖。下一批續查第三、六、七章餘題。第六十批本機完成（`f4d4dc8`），第四、五章 134 題通過 JSON、唯一 ID、來源年份、ABCD、雙模式詳解與 PNG 檢查。Chromium 驗證本批 5 題的作答、詳解切換、圖檔放大與舊學習紀錄。GitHub `main` 題庫提交為 `06de3407692ee82bd457c18e19e528524d4c2a00`，GitHub Pages 的 337 個檔案已核對一致。第四、五章完成里程碑均對應此發布。[107 年原卷](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTIucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTItc3RhbmRhcmQucGRm)
+- 第六十八批第五章補收 112 年 04-1 第 12 頁第 49、50 題（公告 C、B）及 115 年 04-1 第 7 頁第 31 題（公告 D）。前兩題保留完整共用前文與官圖，三題均提供雙模式詳解。既有題庫 50 題沿用，首頁共 53 題。[112 年原卷](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm)・[115 年原卷](https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEtc3RhbmRhcmQucGRm)
 
 
 
@@ -540,6 +542,7 @@
 - 維護第四十批完成第八章課本第 1–4 題的官方原卷、ABCD、公告答案與課本印刷答案核對，補收 115 年統測專業科目（一）第 37 題。第 5 題來自官方新卷，課本答案索引仍涵蓋原有第 1–4 題。第八章現有 5 題，全部具雙模式詳解。
 - 第 2–5 題採用 4 張獨立官方 PNG。第七章待查題目沿用前批紀錄，本批未找到新的確切配對。下一批接續第十章已核對來源且缺少雙模式詳解的題目。
 - 第四十批已保存本機提交 `5a2a900`。第八章 5 題的 JSON、唯一 ID、既有答案與 ABCD、PNG 路徑與雙模式詳解均通過檢查。Chromium 已驗證新增題目載入、作答、詳解、圖檔放大及舊學習紀錄。GitHub `main` 已提交 [`90fc71b`](https://github.com/Kai-Gura/electronics-quiz/commit/90fc71b2ea060f17fa9ff8e0150215eff4563b65)，GitHub Pages 首頁、相關題庫及 209 張 PNG 共 218 個檔案均與提交一致。
+- 第六十八批第八章補收 111 年 04-1 第 12 頁第 46 題（公告 D）及 114 年 04-1 第 11 頁第 46 題（公告 B），提供雙模式詳解及 114 年官圖。保留第八章既有五題，網站共七題。下一批續查第三、六、七章既有缺件及第十一章課本頁。第六十八批本機完成，GitHub 提交與 GitHub Pages 發布待核對。[111 年原卷](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm)・[114 年原卷](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm)
 
 | 第八章題號 | 官方來源 | 原試卷題號 |
 | --- | --- | --- |
