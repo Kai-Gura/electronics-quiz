@@ -157,6 +157,7 @@
 - 第七十五批為第三章增補 99 年 04-1 第 7 頁第 43 題（公告 D），補雙模式詳解。第三章共 129 題，既有課本題待查項目沿用。 [99 年原卷](https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMS1zdGFuZGFyZC5wZGY=)
 - 第七十六批為第三章增補 100 年 04-1 第 6 頁第 33 題、102 年 04-1 第 7 頁第 35 題（公告 A、A），附原卷固定偏壓圖及雙模式詳解。第三章共 131 題，電子學第 2、6、9 題、實習第 2 題與最新統測課本原頁仍待核對。 [100 年原卷](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTEtc3RhbmRhcmQucGRm)・[102 年原卷](https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEtc3RhbmRhcmQucGRm)
 - 第八十七批為第三章增補 106 年 04-1 第 3 頁第 9 題（D），附原卷集極回授偏壓圖及雙模式詳解。第三章共 132 題，舊課本題來源與最新統測原頁續查。 [106 年原卷](https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEtc3RhbmRhcmQucGRm)
+- 第八十九批為第三章增補 98 年 03-2 第 4 頁第 18 題及 98 年 04-2 第 6 頁第 32 題（A、A），補雙模式詳解，第三章共 134 題。98 年 03-2 第 4 頁第 19、20 題官圖線條與浮水印重疊，留待查找較清晰原圖。 [98 年原卷](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDMtMi5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDMtMi1zdGFuZGFyZC5wZGY=)・[98 年原卷](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMi5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMi1zdGFuZGFyZC5wZGY=)
 
 
 
@@ -356,6 +357,7 @@
 
 - 第五十六批核對第五章實習第 12 題（108 年 03-2 原卷第 5 頁第 29 題，公告 D）。補雙模式詳解並在首頁及原匯入檔同步換用官圖。累計 45／50 題，電子學第 4、5、8 題與實習第 2、11 題仍待查。
 - 第八十八批為第五章增補 105 年 04-1 第 3 頁第 14 題（B），核對原卷及公告，補雙模式詳解並同步首頁與匯入檔。 [105 年原卷](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm)
+- 第八十九批為第五章增補 98 年 03-2 第 4 頁第 21 題（C），附雙模式詳解並同步首頁與匯入檔。 [98 年原卷](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDMtMi5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDMtMi1zdGFuZGFyZC5wZGY=)
 
 - 第五十七批查到第五章電子學第 4、5 題，分別對應 93 年 03-1 原卷第 6 頁第 40、39 題。第 4 題原卷第二級 β 為 48，課本為 49，兩者驗算均符合 A。第 5 題公告接受 A 或 B，依課本圖上第二級帶負號的增益算得 A。補雙模式詳解並同步首頁、匯入檔。第 4 題換官圖，第 5 題因官圖浮水印保留課本圖。累計 47／50 題。
 
@@ -471,6 +473,7 @@
 - 第七十八批為第六章增補 99 年 04-1 第 7 頁第 40 題及 103 年第 8 頁第 42 題（公告 A、D），附一張官圖與雙模式詳解。第六章共 63 題。 [99 年原卷](https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMS1zdGFuZGFyZC5wZGY=)・[103 年原卷](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEtc3RhbmRhcmQucGRm)
 - 第八十七批為第六章增補 106 年 04-1 第 5 頁第 19 題（A）及 108 年 04-1 第 3 頁第 10 題（D）、第 5 頁第 24 題（A）。三題均附官圖及雙模式詳解，第六章共 66 題。增補以原卷題號登錄，課本對照待查。 [106 年原卷](https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEtc3RhbmRhcmQucGRm)・[108 年原卷](https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEtc3RhbmRhcmQucGRm)
 - 第八十八批為第六章增補 107 年 04-1 第 4 頁第 15、17 題（C、C），附第 15 題官圖與雙模式詳解，第六章共 68 題。同頁第 19 題的輸入端含未標阻值的 R_S，待釐清題設及公告所用近似。 [107 年原卷](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTEtc3RhbmRhcmQucGRm)
+- 第八十九批為第六章增補 109 年 03-2 第 7 頁第 33 題（A），附雙模式詳解，第六章共 69 題。 [109 年原卷](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTAzLTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTAzLTItc3RhbmRhcmQucGRm)
 
 
 
@@ -701,6 +704,7 @@
 - 第七十一批增補 111 年 04-1 第 11 頁第 41 題，公告 A，保留圖（二十九）及雙模式詳解。第十一章共 50 題。這批新增五題均為官方增補，課本對照頁仍待取得，未據此重編課本題號。下一批續查第三、六、七章的既有缺件與第十一章課本原頁，第一章題圖依序暫緩。第七十一批本機完成（`672a507`）。已驗證 JSON、唯一 ID、既有答案與 ABCD、原圖路徑及雙模式詳解。Chromium 通過五題作答、題圖展開放大與學習紀錄測試。GitHub `main` 題庫提交為 `cd37df6b1f69fae2ec35aa0cce50301da43256b8`，GitHub Pages 的 385 個檔案已核對與本機題庫版本一致。
 - 第七十二批增補第十一章 113 年 04-1 第 10 頁第 40、41 題（公告 C、C），兩題均保留共用前文與圖（二十七），補雙模式詳解。第十一章共 52 題，課本實習及最新統測原頁仍待核對。另增補第一章 115 年 04-1 第 10 頁第 42 題（公告 D），此為示波器文字題並附雙模式詳解，第一章共 53 題，題圖依序暫緩。下一批續查第三、六、七章既有缺件及第十一章課本頁。第七十二批本機完成（`4aa8a9f`）。已驗證 JSON、唯一 ID、既有答案與 ABCD、圖片及雙模式詳解。Chromium 通過五題作答、共用題圖展開放大及學習紀錄測試。GitHub `main` 題庫提交為 `54af2bc0ec9f72b54afc7869f384ac0e7386e025`，GitHub Pages 的 386 個檔案已核對與本機題庫版本一致。 [113 年原卷](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtc3RhbmRhcmQucGRm)・[115 年原卷](https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEtc3RhbmRhcmQucGRm)
 - 第七十七批為第十一章增補 98 年 04-1 第 8 頁第 47 題（公告 A），附原卷韋恩電橋及雙模式詳解。第十一章共 53 題。本批五道增補沿用原卷題號，課本對照頁仍待查。同頁第 48、49 題的浮水印與圖線重疊，先留待核對。下一批續查第三、六、七章既有缺件及第十一章課本頁。第七十七批本機完成（`a039180`）。已驗證 JSON、唯一 ID、既有答案與 ABCD、四張官圖及雙模式詳解。Chromium 通過五題作答、題圖展開放大及學習紀錄測試。GitHub `main` 題庫提交為 `7ac7198e651855522ee46337936c61d7e85d0d7b`，GitHub Pages 的 402 個檔案已核對與本機題庫版本一致。 [98 年原卷](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMS1zdGFuZGFyZC5wZGY=)
+- 第八十九批為第十一章增補 101 年 03-2 第 6 頁第 33 題（A），附雙模式詳解，第十一章共 54 題。此批五題按原卷題號及科目代碼登錄，課本對照仍待查。第一章題圖依序暫緩。下一批續查第三、六、七章既有缺件及第十一章課本原頁。第八十九批本機完成，GitHub 提交與 GitHub Pages 發布待核對。 [101 年原卷](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTAzLTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTAzLTItc3RhbmRhcmQucGRm)
 - 第五十一批亦完成第四章六題，見第四章本批紀錄。第五十一批本機已完成（`64dab89`），Chromium 已驗證第四及第十一章作答、題圖放大、雙模式詳解及學習紀錄。GitHub `main` 題庫提交為 `14f8c24efd5370ac09107b7a6f7ea2ed5c490a61`，已核對 GitHub Pages 的 314 個檔案與本機版本一致。
 
 [21 張獨立 PNG](data/ch11-figures/)取自官方試卷。第 2 題的 A–D 波形選項獨立存圖。第 3、12 題補足所需前文並附上共用圖，隨機抽出時可單獨作答。
