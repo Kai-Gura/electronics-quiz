@@ -309,6 +309,7 @@
 - 第九十三批為第四章增補 100 年 03-2 第 8 頁第 34 題（D），附原卷共射極電路及雙模式詳解。 [100 年原卷](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTAzLTIucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTAzLTItc3RhbmRhcmQucGRm)
 - 第九十九批為第四章增補 100 年 04-1 第 10 頁第 50 題（C），附射極隨耦器官圖及雙模式詳解。第 48 題的場效電晶體電路圖與浮水印重疊，先留在第六章待查。 [100 年原卷](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTEtc3RhbmRhcmQucGRm)
 - 第一百一十三批為第四章增補 98 年 03-2 第 4 頁第 20 題（C），附雙模式詳解。重查題圖浮水印，標示、接線及節點皆可辨，採原卷圖。第 19 題官圖待續查。 [98 年 03-2 原卷](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDMtMi5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDMtMi1zdGFuZGFyZC5wZGY=)
+- 第一百二十二批為第四章增補 92 年 03-1 第 6 頁第 34 題（C），與既有課本電子學第 3 題所對應的原卷第 35 題共用圖（十八）。已逐項比對官圖接線，重用既有官圖並補雙模式詳解。 [92 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1-solve.pdf)
 - 第一百批為第四章增補 95 年 04-2 第 2 頁第 1 題（B），附直流負載線雙模式詳解。 [95 年原卷](https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDQtMi5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDQtMi1zdGFuZGFyZC5wZGY=)
 - 第一百零四批為第四章增補 96 年 03-1 第 6 頁第 35 題（C），附共射極射極電阻與旁路電容的雙模式詳解。 [96 年原卷](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS1zdGFuZGFyZC5wZGY=)
 
@@ -399,6 +400,7 @@
 - 第一百一十六批為第五章增補 96 年 03-1 第 6 頁第 39 題（A），附達靈頓對原卷圖及雙模式詳解，首頁與匯入檔同步。重查後兩個電晶體的輸入端及標示仍可辨，保留原卷浮水印。 [96 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS1zdGFuZGFyZC5wZGY=)
 - 第一百一十七批為第五章增補 91 年 04-1 第 6 頁第 33 題（D）及 91 年 03-2 第 8 頁第 38 題（C），附雙模式詳解，首頁與匯入檔同步。 [91 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-04-1.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-answer-new.pdf)・[91 年 03-2 原卷](https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-03-2.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-answer-new.pdf)
 - 第一百一十八批為第五章增補 91 年 04-1 第 6 頁第 34 題（A）及第 7 頁第 35 題（B），附雙模式詳解與第 35 題差動對官圖，首頁與匯入檔同步。 [91 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-04-1.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-answer-new.pdf)
+- 第一百二十二批為第五章增補 92 年 03-1 第 7 頁第 38–41 題（C、D、D、A），附三張原卷圖與雙模式詳解，首頁與匯入檔同步。 [92 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1-solve.pdf)
 
 - 第五十七批查到第五章電子學第 4、5 題，分別對應 93 年 03-1 原卷第 6 頁第 40、39 題。第 4 題原卷第二級 β 為 48，課本為 49，兩者驗算均符合 A。第 5 題公告接受 A 或 B，依課本圖上第二級帶負號的增益算得 A。補雙模式詳解並同步首頁、匯入檔。第 4 題換官圖，第 5 題因官圖浮水印保留課本圖。累計 47／50 題。
 
@@ -527,6 +529,7 @@
 - 第一百一十五批為第六章增補 100 年 04-1 第 10 頁第 48 題（B）。先前因浮水印暫緩，重查圖中交點、電阻標號、供電與交流輸入端均可辨，採原卷圖並補雙模式詳解。 [100 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTEtc3RhbmRhcmQucGRm)
 - 第一百一十六批為第六章增補 101 年 04-1 第 10 頁第 41 題（B），附 JFET 特性雙模式詳解。此題元件與課本電子學第 11 題不同，維持原課本題的待查狀態。 [101 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTEtc3RhbmRhcmQucGRm)
 - 第一百一十八批為第六章增補 91 年 03-2 第 6 頁第 30 題（B），完整保留四個符號選項及原序，附雙模式詳解。 [91 年 03-2 原卷](https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-03-2.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-answer-new.pdf)
+- 第一百二十二批為第六章增補 92 年 03-1 第 6 頁第 33 題（D），附 JFET 飽和區雙模式詳解。六題依原卷題號登錄，增補題課本對照待查。第三章電子學第 2、6、9 題及最新統測 11 題課本原頁仍待查。下一批續查第三、四至六章待核原卷與題圖，第一章題圖依序暫緩。第一百二十二批本機完成，GitHub 提交與 GitHub Pages 發布待核對。 [92 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1-solve.pdf)
 
 
 
