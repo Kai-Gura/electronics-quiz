@@ -3168,7 +3168,7 @@
   },
   {
     "id": "ch03-lab-02",
-    "year": 0,
+    "year": 97,
     "number": 2,
     "chapter": 3,
     "paper": "lab",
@@ -3181,9 +3181,9 @@
     ],
     "answer": 0,
     "explanation": "Vi 為零時 BJT 截止。若以高輸入阻抗電表量測，支路電流近乎零，300 Ω 和 LED 的壓降可忽略，故輸出約為 12 V。",
-    "source": "課本第 3-65 頁，電子學實習第 2 題。統測年份、原始題號及官方來源待核實。",
+    "source": "課本第 3-65 頁，電子學實習第 2 題。對應 97 年統測 04-2 原卷第 2 頁第 2 題，圖中連接、阻值與電壓及 ABCD、課本答案與官方公告一致。",
     "images": [
-      "data/ch03-figures/legacy/ch03-lab-02-01.png"
+      "data/ch03-figures/latest-97-04-2-2.png"
     ],
     "solution": {
       "general": [
