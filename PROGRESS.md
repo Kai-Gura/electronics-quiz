@@ -529,7 +529,7 @@
 - 第一百一十五批為第六章增補 100 年 04-1 第 10 頁第 48 題（B）。先前因浮水印暫緩，重查圖中交點、電阻標號、供電與交流輸入端均可辨，採原卷圖並補雙模式詳解。 [100 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTEtc3RhbmRhcmQucGRm)
 - 第一百一十六批為第六章增補 101 年 04-1 第 10 頁第 41 題（B），附 JFET 特性雙模式詳解。此題元件與課本電子學第 11 題不同，維持原課本題的待查狀態。 [101 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTEtc3RhbmRhcmQucGRm)
 - 第一百一十八批為第六章增補 91 年 03-2 第 6 頁第 30 題（B），完整保留四個符號選項及原序，附雙模式詳解。 [91 年 03-2 原卷](https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-03-2.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-answer-new.pdf)
-- 第一百二十二批為第六章增補 92 年 03-1 第 6 頁第 33 題（D），附 JFET 飽和區雙模式詳解。六題依原卷題號登錄，增補題課本對照待查。第三章電子學第 2、6、9 題及最新統測 11 題課本原頁仍待查。下一批續查第三、四至六章待核原卷與題圖，第一章題圖依序暫緩。第一百二十二批本機完成，GitHub 提交與 GitHub Pages 發布待核對。 [92 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1-solve.pdf)
+- 第一百二十二批為第六章增補 92 年 03-1 第 6 頁第 33 題（D），附 JFET 飽和區雙模式詳解。六題依原卷題號登錄，增補題課本對照待查。第三章電子學第 2、6、9 題及最新統測 11 題課本原頁仍待查。下一批續查第三、四至六章待核原卷與題圖，第一章題圖依序暫緩。第一百二十二批本機完成（`f021d0b`）。本批初次編輯後才取得共用鎖，持鎖重新比對遠端基準與本機改動，並重跑驗證後提交。已驗證 JSON、唯一 ID、既有題文與答案、ABCD、PNG 路徑、雙模式詳解及第五章首頁與匯入檔同步。Chromium 通過六題作答、詳解切換、原卷圖放大及既有學習紀錄保留。GitHub `main` 題庫提交為 `e6e02b28e15de276d0cf4935ad62baa85bc7e722`，GitHub Pages 核對的 521 個檔案均與該版一致。 [92 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1-solve.pdf)
 
 
 
