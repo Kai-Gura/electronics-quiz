@@ -169,6 +169,7 @@
 - 第一百零五批為第三章增補 94 年 04-2 第 2 頁第 1–3 題（C、D、A），核對技專校院入學測驗中心的直接下載公告。第 2、3 題各保留完整作答條件並共用原卷圖，第 2 題的 1609.8 Ω 為取 7.33 mA 後的近似值。三題皆附雙模式詳解，共 147 題。 [94 年原卷](https://web1.tcte.edu.tw/EXAM/094_4y/downloader.php?obj=OTQtNHktMDQtMi5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-04-2-standard.pdf)
 - 第一百零七批為第三章增補 94 年 03-2 第 5 頁第 23、24 題（A、B），兩題共用 LED 開關原卷圖，附雙模式詳解，共 149 題。 [94 年原卷](https://web1.tcte.edu.tw/EXAM/094_4y/downloader.php?obj=OTQtNHktMDMtMi5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-2-standard.pdf)
 - 第一百零九批為第三章增補 95 年 03-2 第 5 頁第 23 題（D），附射極輸出開關原卷圖及雙模式詳解，共 150 題。 [95 年原卷](https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMi5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMi1zdGFuZGFyZC5wZGY=)
+- 第一百一十一批為第三章增補 97 年 03-1 第 5 頁第 32 題（A），附共射極 BJT 開關截止的雙模式詳解，共 151 題。既有電子學第 2、6、9 題、實習第 2 題及最新統測 11 題課本原頁待核。 [97 年原卷](https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS1zdGFuZGFyZC5wZGY=)
 
 
 
@@ -384,6 +385,7 @@
 - 第一百零二批為第五章增補 96 年 03-1 第 6 頁第 36 題（B），附 C 類放大器雙模式詳解，首頁與匯入檔同步。同頁第 39 題達靈頓對的輸入端與浮水印重疊，待清晰圖。 [96 年原卷](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS1zdGFuZGFyZC5wZGY=)
 - 第一百零三批為第五章增補 96 年 03-1 第 5 頁第 33 題（D），附功率放大器失真雙模式詳解，首頁與匯入檔同步。 [96 年原卷](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS1zdGFuZGFyZC5wZGY=)
 - 第一百一十批為第五章增補 96 年 03-1 第 7 頁第 42 題（A），附變壓器耦合功率級原卷圖及雙模式詳解，首頁與匯入檔同步。 [96 年原卷](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS1zdGFuZGFyZC5wZGY=)
+- 第一百一十一批為第五章增補 97 年 03-1 第 6 頁第 36 題及第 7 頁第 40 題（D、A），附雙模式詳解，第 40 題附原卷圖。首頁與匯入檔同步。 [97 年原卷](https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS1zdGFuZGFyZC5wZGY=)
 
 - 第五十七批查到第五章電子學第 4、5 題，分別對應 93 年 03-1 原卷第 6 頁第 40、39 題。第 4 題原卷第二級 β 為 48，課本為 49，兩者驗算均符合 A。第 5 題公告接受 A 或 B，依課本圖上第二級帶負號的增益算得 A。補雙模式詳解並同步首頁、匯入檔。第 4 題換官圖，第 5 題因官圖浮水印保留課本圖。累計 47／50 題。
 
@@ -770,6 +772,7 @@
 - 第一百零八批為第十一章增補 94 年 03-2 第 6 頁第 28、29 題（B、C）及第 8 頁第 37、40 題（D、D），附原卷圖及雙模式詳解，共 92 題。五題依原卷題號登錄，課本對照待查。下一批續查第三、六、七章既有缺件與第十一章課本原頁。第一章題圖依序暫緩。第一百零八批本機完成（`ca8cb40`）。已核對題庫 JSON、唯一 ID、既有題文及答案、ABCD、PNG 路徑與雙模式詳解。Chromium 通過五題作答、詳解切換、原卷圖展開與放大及學習紀錄保留。GitHub `main` 的題庫提交為 `f677485101c93aeee1aadfa097aab3f6fc35bc8c`，已核對 GitHub Pages 的 469 個檔案與該版一致。 [94 年原卷](https://web1.tcte.edu.tw/EXAM/094_4y/downloader.php?obj=OTQtNHktMDMtMi5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-2-standard.pdf)
 - 第一百零九批為第十一章增補 95 年 03-2 第 5 頁第 27 題（C）與第 6 頁第 30、35 題（D、B），附施密特觸發器和帶通濾波器原卷圖，三題均有雙模式詳解，共 95 題。五題依原卷題號登錄，課本對照待查。第三、六、七章既有缺件及第十一章課本原頁續查，第一章題圖依序暫緩。第一百零九批本機完成（`5a4e117`）。已核對題庫 JSON、唯一 ID、既有題文及答案、ABCD、PNG 路徑與雙模式詳解。Chromium 通過五題作答、詳解切換、原卷圖展開與放大及學習紀錄保留。GitHub `main` 的題庫提交為 `a045a822329a7a5e707586d54459ad0c124fd01a`，已核對 GitHub Pages 的 472 個檔案與該版一致。 [95 年原卷](https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMi5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMi1zdGFuZGFyZC5wZGY=)
 - 第一百一十批為第十一章增補 96 年 04-2 第 2 頁第 3 題（C），附雙模式詳解，共 96 題。本批五題以原卷題號登錄，課本對照待查。第三章電子學第 9 題曾比對 96 年 04-2 第 4 頁第 13 題，選項內容與順序不同，課本原卷對應仍待查。下一批續查第三、六、七章既有缺件與第十一章課本原頁，第一章題圖依序暫緩。第一百一十批本機完成（`6e4add2`）。已核對題庫 JSON、唯一 ID、既有題文與答案、ABCD、PNG 路徑、雙模式詳解和第五章首頁與匯入檔同步。Chromium 通過五題作答、詳解切換、共用題圖展開放大及學習紀錄保留。GitHub `main` 的題庫提交為 `564cf05ddc10b69987aa35d166c9d031886329db`，已核對 GitHub Pages 的 475 個檔案與該版一致。 [96 年原卷](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDQtMi5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDQtMi1zdGFuZGFyZC5wZGY=)
+- 第一百一十一批為第十一章增補 97 年 03-1 第 5 頁第 29 題及第 7 頁第 43 題（B、A），附原卷圖及雙模式詳解，共 98 題。第 29 題保留原卷浮水印，核對阻值、接地和回授節點可辨。五題依原卷題號登錄，課本對照待查。下一批續查第三、六、七章既有缺件及第十一章課本原頁，第一章題圖依序暫緩。第一百一十一批本機完成，GitHub 提交與 GitHub Pages 發布待核對。 [97 年原卷](https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS1zdGFuZGFyZC5wZGY=)
 - 第五十一批亦完成第四章六題，見第四章本批紀錄。第五十一批本機已完成（`64dab89`），Chromium 已驗證第四及第十一章作答、題圖放大、雙模式詳解及學習紀錄。GitHub `main` 題庫提交為 `14f8c24efd5370ac09107b7a6f7ea2ed5c490a61`，已核對 GitHub Pages 的 314 個檔案與本機版本一致。
 
 [21 張獨立 PNG](data/ch11-figures/)取自官方試卷。第 2 題的 A–D 波形選項獨立存圖。第 3、12 題補足所需前文並附上共用圖，隨機抽出時可單獨作答。
