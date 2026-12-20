@@ -185,6 +185,7 @@
 - 第一百二十九批為第三章增補 96 年 03-1 第 5 頁第 32 題（D），附電晶體與真空管比較的雙模式詳解，共 164 題。已複核同卷第 38、45、48 題均有既有對照，第 38 題對應課本第 16 題，與待查第 9 題的 ABCD 不同。電子學第 2、6、9 題的原卷與最新統測 11 題課本原頁仍待查。 [96 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS1zdGFuZGFyZC5wZGY=)
 - 第一百三十批複核 97 年 03-1 第 32、49 題已收錄，均與待查課本第 2、6、9 題的題文或參數不同。三題原卷與最新統測 11 題課本原頁仍待查。 [97 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS1zdGFuZGFyZC5wZGY=)
 - 第一百三十一批複核 98、99 年 04-1 的 BJT 題，98 年第 32 題與 99 年第 30、31、37、43、44 題均已有對照或收錄。課本電子學第 2、6、9 題的原卷與最新統測 11 題課本原頁仍待查。 [98 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMS1zdGFuZGFyZC5wZGY=)・[99 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMS1zdGFuZGFyZC5wZGY=)
+- 第一百三十二批更新第三章課本電子學第 3、4 題。核對 93 年 03-1 第 6 頁第 36、37 題，公告 D、B 與課本一致。原卷圖（十四）的偏壓電阻、耦合和旁路電容、節點與阻抗標示在浮水印下可辨，兩題重用同一官圖。待查電子學第 2、6、9 題原卷、實習第 42 題完整課本圖和最新統測 11 題課本原頁。 [93 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/093_4y/93-4y-03-1.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/093_4y/93-4y-03-1-finalsolve.pdf)
 
 
 
@@ -192,7 +193,7 @@
 
 以下題目目前保留原題圖，僅逐像素轉存為獨立 PNG，解析度與畫面不變。部分題目尚未確認原卷。實習第 42 題已確認原卷，仍待有完整電阻標示的課本圖。
 
-- 歷屆電子學試題第 2、3、4、5、13 題。
+- 歷屆電子學試題第 2 題仍保留課本圖。第 5、13 題的官圖已分別於第五十七、五十八批更換，第 3、4 題於第一百三十二批換用原卷共用圖。
 - 歷屆電子學實習試題第 42 題。
 
 發布時也將首頁直接內嵌的第一、五章舊圖原樣轉為獨立 PNG。本次僅變更兩章的存放位置，原圖像素及題目資訊均已比對。
@@ -318,6 +319,7 @@
 - 第一百一十三批為第四章增補 98 年 03-2 第 4 頁第 20 題（C），附雙模式詳解。重查題圖浮水印，標示、接線及節點皆可辨，採原卷圖。第 19 題官圖待續查。 [98 年 03-2 原卷](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDMtMi5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDMtMi1zdGFuZGFyZC5wZGY=)
 - 第一百二十二批為第四章增補 92 年 03-1 第 6 頁第 34 題（C），與既有課本電子學第 3 題所對應的原卷第 35 題共用圖（十八）。已逐項比對官圖接線，重用既有官圖並補雙模式詳解。 [92 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1-solve.pdf)
 - 第一百二十七批為第四章增補 94 年 03-1 第 6 頁第 35、36 題（A、B）及第 7 頁第 37 題（B），附雙模式詳解。第 36、37 題共用圖（十六），保留負載線、原卷電路與作答條件。 [94 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-1.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-1-standard.pdf)
+- 第一百三十二批更新第四章課本電子學第 5、19 題。第 5 題對應 93 年 03-1 第 6 頁第 38 題（C），重用第三章的官方共用圖。第 19 題對應 99 年 04-1 第 6 頁第 38 題（A），核對 10 V、10 kΩ、100 Ω、C₁、C₂ 和接腳後採用官圖。 [93 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/093_4y/93-4y-03-1.pdf)・[公告答案](https://web1.tcte.edu.tw/EXAM/093_4y/93-4y-03-1-finalsolve.pdf)・[99 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMS1zdGFuZGFyZC5wZGY=)
 - 第一百批為第四章增補 95 年 04-2 第 2 頁第 1 題（B），附直流負載線雙模式詳解。 [95 年原卷](https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDQtMi5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDQtMi1zdGFuZGFyZC5wZGY=)
 - 第一百零四批為第四章增補 96 年 03-1 第 6 頁第 35 題（C），附共射極射極電阻與旁路電容的雙模式詳解。 [96 年原卷](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS1zdGFuZGFyZC5wZGY=)
 
@@ -546,6 +548,7 @@
 - 第一百二十九批為第六章增補 96 年 03-1 第 5 頁第 26 題（C），附 JFET 夾止條件、歐姆區與飽和區的雙模式詳解。與待查課本 D-MOSFET 題的元件不同，既有題照原紀錄續查。 [96 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS1zdGFuZGFyZC5wZGY=)
 - 第一百三十批為第六章增補 97 年 03-1 第 6 頁第 34 題（B），附 JFET 偏壓原卷圖及雙模式詳解。原卷 JFET 與課本待核 D-MOSFET 題的元件不同，既有題維持待查。 [97 年 03-1 原卷](https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS1zdGFuZGFyZC5wZGY=)
 - 第一百三十一批為第六章增補 98 年 04-1 第 7 頁第 40 題（B）。原卷為 JFET，課本第 7 題改用 D-MOSFET，保留原題與原卷各自的元件名稱及詳解。課本版本原始出處仍待查。 [98 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMS1zdGFuZGFyZC5wZGY=)
+- 第一百三十二批更新第六章課本電子學第 9、10 題，對應 100 年 04-1 第 8 頁第 40 題（D）、第 9 頁第 44 題（B）。放大逐項確認轉移曲線座標、臨界電壓及 MOSFET 電路的數值、接線和極性後採用官圖。六題答案、ABCD、題文與雙模式詳解沿用。下一批續查第三章缺件及第四至六章其餘待查原卷與官圖。第一章題圖暫緩。第一百三十二批本機完成，GitHub 提交與 GitHub Pages 發布待核對。 [100 年 04-1 原卷](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTEtc3RhbmRhcmQucGRm)
 
 
 
