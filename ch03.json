@@ -8350,5 +8350,95 @@
         }
       ]
     }
+  },
+  {
+    "id": "ch03-latest-101-03-2-24",
+    "chapter": 3,
+    "paper": "latest",
+    "number": 24,
+    "year": 101,
+    "page": "5",
+    "stem": "如圖（四）所示之偏壓電路及其直流輸出負載線，當 VBB＝VCC 時，若要將工作點由 Q₁ 修正到 Q₂ 的位置，可採取下列何項措施？",
+    "options": [
+      "增加 RC",
+      "減少 RC",
+      "增加 RB",
+      "減少 RB"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "source": "101 年統測 03-2 原卷第 5 頁第 24 題。已核對官方原卷與公告答案。官方增補題使用原卷題號。",
+    "images": [
+      "data/ch03-figures/latest-101-03-2-24.png"
+    ],
+    "solution": {
+      "general": [
+        {
+          "title": "解題",
+          "text": "Q₂ 與 Q₁ 在同一直流負載線上，且 Q₂ 的 IC 較大。固定 VBB 時，減少 RB 使 IB ≈ (VBB − VBE)/RB 增加，作用區 IC ≈ βIB 隨之增加，選 D。"
+        }
+      ],
+      "guided": [
+        {
+          "title": "先看負載線",
+          "text": "縱軸是集極電流 IC，橫軸是集射極電壓 VCE。Q₂ 在 Q₁ 的左上方，需要增加 IC 並降低 VCE。"
+        },
+        {
+          "title": "分開兩條迴路",
+          "text": "輸出端滿足 VCE = VCC − ICRC。改 RC 會改變負載線斜率，因此 A、B 無法保持圖中的同一條負載線。"
+        },
+        {
+          "title": "調整基極電流",
+          "text": "VBB 固定時，基極迴路給出 IB ≈ (VBB − VBE)/RB。C 讓 IB 下降，D 讓 IB 上升。作用區 IC ≈ βIB，因此選 D。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ch03-latest-101-04-2-36",
+    "chapter": 3,
+    "paper": "latest",
+    "number": 36,
+    "year": 101,
+    "page": "8",
+    "stem": "圖（十七）所示射極回授偏壓電路中，假設 IC＝βIB，且 VCC 遠大於 VBE，則偏壓電流 IB 約為何？",
+    "options": [
+      "VCC/(RB＋βRE)",
+      "VCC/(RE＋βRB)",
+      "VCC/(RB＋RE/β)",
+      "VCC/(RE＋RB/β)"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "source": "101 年統測 04-2 原卷第 8 頁第 36 題。已核對官方原卷與公告答案。官方增補題使用原卷題號。",
+    "images": [
+      "data/ch03-figures/latest-101-04-2-36.png"
+    ],
+    "solution": {
+      "general": [
+        {
+          "title": "解題",
+          "text": "直流迴路 VCC = IBRB + VBE + IERE，且 IE = (β + 1)IB。完整式為 IB = (VCC − VBE)/[RB + (β + 1)RE]。忽略 VBE 並用常見的 β ≫ 1 近似，得 IB ≈ VCC/(RB + βRE)，選 A。"
+        }
+      ],
+      "guided": [
+        {
+          "title": "先找直流路徑",
+          "text": "耦合及旁路電容在直流穩態開路。從電源沿 RB 經基極－射極接面，再經 RE 回接地。"
+        },
+        {
+          "title": "列電壓式",
+          "text": "RB 流過 IB，RE 流過 IE。依克希荷夫電壓定律，VCC − VBE = IBRB + IERE。"
+        },
+        {
+          "title": "把電流換成 IB",
+          "text": "IE = IC + IB = (β + 1)IB，所以 IB = (VCC − VBE)/[RB + (β + 1)RE]。"
+        },
+        {
+          "title": "對照題目的近似",
+          "text": "VCC 遠大於 VBE，分子近似 VCC。在一般 β 遠大於 1 的近似下，分母為 RB + βRE。電壓除以電阻得到安培，選 A。"
+        }
+      ]
+    }
   }
 ]
