@@ -200,6 +200,7 @@
 - 第一百四十七批續查 96 年二技電機類、電子類專業科目一。第 2 頁第 3 題兩類公告均為 A 或 B，單選題庫暫緩。既有電子學第 2、6、9 題原卷、實習第 42 題完整課本圖及最新統測 11 題原頁仍待查。 [96 年二技電機類、電子類原卷](https://web1.tcte.edu.tw/EXAM/096_2y/96-2y-01-1.pdf)・[電機類公告答案](https://web1.tcte.edu.tw/EXAM/096_2y/96-2y-01-1-standard.pdf)・[電子類公告答案](https://web1.tcte.edu.tw/EXAM/096_2y/96-2y-02-1-standard.pdf)
 - 第一百四十八批沿用第三章待查清單。電子學第 2、6、9 題原卷、實習第 42 題完整課本圖及最新統測 11 題課本原頁仍待查，本批續查可核實的放大電路與 MOSFET 試題。
 - 第一百五十批為第三章補收 93 年二技電機類、電子類專業科目一第 4 頁第 18、19、20 題（B、A、B）及第 5 頁第 21 題（A），附工作區、基區寬度與偏壓雙模式詳解，第 20、21 題附圖（十一）、圖（十二）。既有電子學第 2、6、9 題原卷、實習第 42 題完整課本圖及最新統測 11 題原頁仍待查。 [93 年二技電機類、電子類原卷](https://web1.tcte.edu.tw/EXAM/093_2y/93-2y-01-1.pdf)・[電機類公告答案](https://web1.tcte.edu.tw/EXAM/093_2y/93-2y-01-1-finalsolve.pdf)・[電子類公告答案](https://web1.tcte.edu.tw/EXAM/093_2y/93-2y-02-1-finalsolve.pdf)
+- 第一百五十一批為第三章補收 93 年二技電機類、電子類專業科目一第 8 頁第 38 題（B），補 BJT 指數關係與熱電壓雙模式詳解。既有電子學第 2、6、9 題原卷、實習第 42 題完整課本圖及最新統測 11 題原頁仍待查。 [93 年二技電機類、電子類原卷](https://web1.tcte.edu.tw/EXAM/093_2y/93-2y-01-1.pdf)・[電機類公告答案](https://web1.tcte.edu.tw/EXAM/093_2y/93-2y-01-1-finalsolve.pdf)・[電子類公告答案](https://web1.tcte.edu.tw/EXAM/093_2y/93-2y-02-1-finalsolve.pdf)
 
 
 
@@ -343,6 +344,7 @@
 - 第一百四十七批查得同卷第 3 頁第 8 題公告 A（53 mA），以無負載分壓近似可得約 52.5 mA，計入分壓器的 2 kΩ 戴維寧電阻則約 43.8 mA，四個選項均偏高，留待查；承接的第 9 題本批一併暫緩。 [96 年二技電機類、電子類原卷](https://web1.tcte.edu.tw/EXAM/096_2y/96-2y-01-1.pdf)・[電機類公告答案](https://web1.tcte.edu.tw/EXAM/096_2y/96-2y-01-1-standard.pdf)・[電子類公告答案](https://web1.tcte.edu.tw/EXAM/096_2y/96-2y-02-1-standard.pdf)
 - 第一百四十八批為第四章補收 94 年二技電機類、電子類專業科目一第 3 頁第 8 題（B），附 PNP 共基極圖（三）及輸入阻抗雙模式詳解。96 年二技電機類、電子類第 8、9 題的偏壓題組仍待查。 [94 年二技電機類、電子類原卷](https://web1.tcte.edu.tw/EXAM/094_2y/94-2y-01-1.pdf)・[電機類公告答案](https://web1.tcte.edu.tw/EXAM/094_2y/94-2y-01-1-standard.pdf)・[電子類公告答案](https://web1.tcte.edu.tw/EXAM/094_2y/94-2y-02-1-standard.pdf)
 - 第一百四十九批為第四章補收 92 年二技電機類、電子類專業科目一第 5 頁第 21 題（B），附射極隨耦器的相位、增益及阻抗雙模式詳解。96 年二技電機類、電子類第 8、9 題的偏壓題組仍待查。 [92 年二技電機類、電子類原卷](https://web1.tcte.edu.tw/EXAM/092_2y/92-2y-01-1.pdf)・[電機類公告答案](https://web1.tcte.edu.tw/EXAM/092_2y/92-2y-01-1-solve.pdf)・[電子類公告答案](https://web1.tcte.edu.tw/EXAM/092_2y/92-2y-02-1-solve.pdf)
+- 第一百五十一批為第四章補收同卷第 6 頁第 30 題（C），附原卷圖（十八），雙模式詳解說明由射極向上看入、基極分壓器折算及爾利效應。 [93 年二技電機類、電子類原卷](https://web1.tcte.edu.tw/EXAM/093_2y/93-2y-01-1.pdf)・[電機類公告答案](https://web1.tcte.edu.tw/EXAM/093_2y/93-2y-01-1-finalsolve.pdf)・[電子類公告答案](https://web1.tcte.edu.tw/EXAM/093_2y/93-2y-02-1-finalsolve.pdf)
 - 第一百批為第四章增補 95 年 04-2 第 2 頁第 1 題（B），附直流負載線雙模式詳解。 [95 年原卷](https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDQtMi5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDQtMi1zdGFuZGFyZC5wZGY=)
 - 第一百零四批為第四章增補 96 年 03-1 第 6 頁第 35 題（C），附共射極射極電阻與旁路電容的雙模式詳解。 [96 年原卷](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS5wZGY=)・[公告答案](https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS1zdGFuZGFyZC5wZGY=)
 
@@ -454,6 +456,7 @@
 - 第一百四十七批為第五章補收同卷第 5 頁第 18 題（D），附圖（九）的官卷電路及雙模式串聯負回授詳解。首頁與匯入檔同步。 [96 年二技電機類、電子類原卷](https://web1.tcte.edu.tw/EXAM/096_2y/96-2y-01-1.pdf)・[電機類公告答案](https://web1.tcte.edu.tw/EXAM/096_2y/96-2y-01-1-standard.pdf)・[電子類公告答案](https://web1.tcte.edu.tw/EXAM/096_2y/96-2y-02-1-standard.pdf)
 - 第一百四十九批為第五章補收 92 年同卷第 6 頁第 28、29 題（A、C）、第 7 頁第 33、34 題（A、C），附 A 類輸出、串級高頻截止、電流串聯回授及熱降額雙模式詳解。第 28、33 題採官圖，首頁與匯入檔同步。 [92 年二技電機類、電子類原卷](https://web1.tcte.edu.tw/EXAM/092_2y/92-2y-01-1.pdf)・[電機類公告答案](https://web1.tcte.edu.tw/EXAM/092_2y/92-2y-01-1-solve.pdf)・[電子類公告答案](https://web1.tcte.edu.tw/EXAM/092_2y/92-2y-02-1-solve.pdf)
 - 第一百五十批為第五章補收 93 年同卷第 5 頁第 22 題（C），附功率散逸與接面溫度雙模式詳解，首頁與匯入檔同步。 [93 年二技電機類、電子類原卷](https://web1.tcte.edu.tw/EXAM/093_2y/93-2y-01-1.pdf)・[電機類公告答案](https://web1.tcte.edu.tw/EXAM/093_2y/93-2y-01-1-finalsolve.pdf)・[電子類公告答案](https://web1.tcte.edu.tw/EXAM/093_2y/93-2y-02-1-finalsolve.pdf)
+- 第一百五十一批為第五章補收同卷第 6 頁第 31 題（C）及第 7 頁第 32、34、35、36 題（D、A、C、D）。第 34、35 題共用原卷頻率響應圖（二十），第 36 題附回授圖（二十一），均有雙模式詳解。七題已核對原卷、頁碼及兩類公告答案，課本對照待查，首頁與匯入檔同步。下一批續查第三章缺件及第四至六章的既有來源、官圖，96 年二技電機類、電子類第 8、9 題偏壓題組與第一章題圖仍暫緩。第一百五十一批本機完成，GitHub 提交與 GitHub Pages 發布待核對。 [93 年二技電機類、電子類原卷](https://web1.tcte.edu.tw/EXAM/093_2y/93-2y-01-1.pdf)・[電機類公告答案](https://web1.tcte.edu.tw/EXAM/093_2y/93-2y-01-1-finalsolve.pdf)・[電子類公告答案](https://web1.tcte.edu.tw/EXAM/093_2y/93-2y-02-1-finalsolve.pdf)
 
 - 第五十八批核對第五章電子學第 8 題，對應 95 年 03-1 原卷第 8 頁第 48 題，公告 D。補雙模式詳解、換官圖並同步首頁與原匯入檔。累計 48／50 題，實習第 2、11 題待查。
 - 第五十九批核對第五章實習第 2 題。對應 101 年 03-2 原卷第 5 頁第 28 題，公告與課本均為 A。首頁補齊雙模式詳解，累計 49／50 題。實習第 11 題待查。[101 年試卷](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTAzLTIucGRm)・[公告](https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTAzLTItc29sdmUucGRm)
