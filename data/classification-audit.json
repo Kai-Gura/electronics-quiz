@@ -651,11 +651,91 @@
         ]
       },
       "chapterEvidence": "運算放大器 RC 相移振盪的回授條件及頻率"
+    },
+    {
+      "originalId": "ch11-latest-114-38",
+      "originalChapter": 11,
+      "year": 114,
+      "exam": "04-1",
+      "questionNumber": 38,
+      "page": "9",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm",
+        "printedPage": 9,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtZ3VpZGUucGRm#page=38",
+        "curriculumCodes": [
+          "電電-專-電子-K-a"
+        ]
+      },
+      "chapterEvidence": "運算放大器柯爾匹茲振盪器的增益條件"
+    },
+    {
+      "originalId": "ch11-latest-114-39",
+      "originalChapter": 11,
+      "year": 114,
+      "exam": "04-1",
+      "questionNumber": 39,
+      "page": "9",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm",
+        "printedPage": 9,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtZ3VpZGUucGRm#page=39",
+        "curriculumCodes": [
+          "電電-專-電子-K-a"
+        ]
+      },
+      "chapterEvidence": "運算放大器柯爾匹茲振盪器的頻率"
+    },
+    {
+      "originalId": "ch11-latest-114-48",
+      "originalChapter": 11,
+      "year": 114,
+      "exam": "04-1",
+      "questionNumber": 48,
+      "page": "11",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm",
+        "printedPage": 11,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtZ3VpZGUucGRm#page=49",
+        "curriculumCodes": [
+          "電電-專-電子-K-d"
+        ]
+      },
+      "chapterEvidence": "運算放大器方波產生電路的振盪頻率"
+    },
+    {
+      "originalId": "ch11-latest-114-49",
+      "originalChapter": 11,
+      "year": 114,
+      "exam": "04-1",
+      "questionNumber": 49,
+      "page": "12",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm",
+        "printedPage": 12,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtZ3VpZGUucGRm#page=50",
+        "curriculumCodes": [
+          "電電-專-電子-K-e"
+        ]
+      },
+      "chapterEvidence": "運算放大器一階濾波器的類型與截止頻率"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 280 道",
+      "scope": "第十一章其餘 259 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
     },
     {
