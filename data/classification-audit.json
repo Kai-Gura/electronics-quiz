@@ -551,11 +551,111 @@
       },
       "chapterEvidence": "基本波形的工作週期與平均電壓，課本原題已在第一章",
       "duplicateId": "ch11-latest-112-26"
+    },
+    {
+      "originalId": "ch11-latest-113-40",
+      "originalChapter": 11,
+      "year": 113,
+      "exam": "04-1",
+      "questionNumber": 40,
+      "page": "10",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm",
+        "printedPage": 10,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtZ3VpZGUucGRm#page=41",
+        "curriculumCodes": [
+          "電電-專-電子-K-b"
+        ]
+      },
+      "chapterEvidence": "施密特觸發器的上、下臨界電壓"
+    },
+    {
+      "originalId": "ch11-latest-113-41",
+      "originalChapter": 11,
+      "year": 113,
+      "exam": "04-1",
+      "questionNumber": 41,
+      "page": "10",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm",
+        "printedPage": 10,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtZ3VpZGUucGRm#page=42",
+        "curriculumCodes": [
+          "電電-專-電子-K-b"
+        ]
+      },
+      "chapterEvidence": "施密特觸發器的輸出波形"
+    },
+    {
+      "originalId": "ch11-latest-113-48",
+      "originalChapter": 11,
+      "year": 113,
+      "exam": "04-1",
+      "questionNumber": 48,
+      "page": "12",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm",
+        "printedPage": 12,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtZ3VpZGUucGRm#page=49",
+        "curriculumCodes": [
+          "電電-實-電子-K-e"
+        ]
+      },
+      "chapterEvidence": "運算放大器一階帶通濾波器的頻寬"
+    },
+    {
+      "originalId": "ch11-latest-113-49",
+      "originalChapter": 11,
+      "year": 113,
+      "exam": "04-1",
+      "questionNumber": 49,
+      "page": "12",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm",
+        "printedPage": 12,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtZ3VpZGUucGRm#page=50",
+        "curriculumCodes": [
+          "電電-實-電子-K-a"
+        ]
+      },
+      "chapterEvidence": "運算放大器 RC 振盪頻率"
+    },
+    {
+      "originalId": "ch11-latest-113-50",
+      "originalChapter": 11,
+      "year": 113,
+      "exam": "04-1",
+      "questionNumber": 50,
+      "page": "12",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm",
+        "printedPage": 12,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtZ3VpZGUucGRm#page=51",
+        "curriculumCodes": [
+          "電電-實-電子-L-a"
+        ]
+      },
+      "chapterEvidence": "運算放大器 RC 相移振盪的回授條件及頻率"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 303 道",
+      "scope": "第十一章其餘 280 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
     },
     {
