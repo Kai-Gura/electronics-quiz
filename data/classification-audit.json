@@ -47,11 +47,65 @@
         "section": "第二部分：電子學實習（第 21 至 35 題）"
       },
       "chapterEvidence": "施密特觸發器"
+    },
+    {
+      "originalId": "ch11-theory-24",
+      "originalChapter": 11,
+      "year": 108,
+      "exam": "04-1",
+      "questionNumber": 14,
+      "page": "11-63",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEucGRm",
+        "printedPage": 3,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "運算放大器與 RC 相移振盪條件"
+    },
+    {
+      "originalId": "ch11-theory-25",
+      "originalChapter": 11,
+      "year": 108,
+      "exam": "04-1",
+      "questionNumber": 15,
+      "page": "11-63",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEucGRm",
+        "printedPage": 3,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "正回授與週期訊號的產生"
+    },
+    {
+      "originalId": "ch11-theory-26",
+      "originalChapter": 11,
+      "year": 108,
+      "exam": "04-1",
+      "questionNumber": 16,
+      "page": "11-63",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEucGRm",
+        "printedPage": 3,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "運算放大器 RC 弛張振盪器的波形與頻率"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 468 道",
+      "scope": "第十一章其餘 440 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
     },
     {
