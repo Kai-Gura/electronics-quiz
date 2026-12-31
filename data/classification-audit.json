@@ -1,0 +1,66 @@
+{
+  "retained": [
+    {
+      "originalId": "ch11-latest-107-03-2-33",
+      "originalChapter": 11,
+      "year": 107,
+      "exam": "03-2",
+      "questionNumber": 33,
+      "page": "6",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTAzLTIucGRm",
+        "printedPage": 3,
+        "section": "第二部分：電子學實習（第 21 至 35 題）"
+      },
+      "chapterEvidence": "RC 相移振盪器"
+    },
+    {
+      "originalId": "ch11-latest-107-03-2-34",
+      "originalChapter": 11,
+      "year": 107,
+      "exam": "03-2",
+      "questionNumber": 34,
+      "page": "7",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTAzLTIucGRm",
+        "printedPage": 3,
+        "section": "第二部分：電子學實習（第 21 至 35 題）"
+      },
+      "chapterEvidence": "555 無穩態振盪器"
+    },
+    {
+      "originalId": "ch11-latest-107-03-2-35",
+      "originalChapter": 11,
+      "year": 107,
+      "exam": "03-2",
+      "questionNumber": 35,
+      "page": "7",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTAzLTIucGRm",
+        "printedPage": 3,
+        "section": "第二部分：電子學實習（第 21 至 35 題）"
+      },
+      "chapterEvidence": "施密特觸發器"
+    }
+  ],
+  "pending": [
+    {
+      "scope": "第十一章其餘 468 道",
+      "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
+    },
+    {
+      "scope": "第一至第十章",
+      "reason": "第十一章確認後依同一準則稽核。"
+    },
+    {
+      "scope": "106 年 04-1 第 33、34 題",
+      "reason": "圖上部分電阻標示遭遮擋，兩題尚未收錄，待清楚原卷。"
+    }
+  ]
+}
