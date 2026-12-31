@@ -15,7 +15,7 @@
 - 第 249 批覆核第十一章現有 113 年統測題。依原卷、公告答案及測驗中心逐題《試題學習指引》，04-1 第 9～18 題屬基本電學、第 19～24 題屬基本電學實習，04-2 第 29、32 題屬數位邏輯設計。18 題完整備存，保留原 ID、ABCD、答案、雙模式詳解與 PNG 路徑，排除正式練習及題數統計。第 17、18 題及第 22、23 題各自保留題組條件與共圖。[04-1 學習指引](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtZ3VpZGUucGRm)・[04-2 學習指引](https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTItZ3VpZGUucGRm)・[備存題庫](data/classification-archive.json)
 - 04-1 第 40、41 題屬電子學、第 48～50 題屬電子學實習，內容為施密特觸發、帶通濾波與振盪器，5 題保留在第十一章。這些官方增補題的課本對照仍待查。本批移章 0 題，新增答案或圖檔疑義 0 題。累計核實 35 道正式練習題，雙模式詳解 35/35。累計備存 186 筆，其中非電子學 185 題、電子學重複副本 1 筆。[分類清單](data/classification-audit.json)
 - 第十一章目前可練習 314 題，雙模式詳解 314/314，待稽核 280 題。全站目前可練習 1,327 題，雙模式詳解 1,195/1,327（90.1%），尚有 1,292 題待本輪科目與章節稽核。下一批核對第十一章的 114 年統測題。
-- 本機完成。已通過 JSON、唯一 ID、完整備存、ABCD、答案、PNG、雙模式詳解與 Chromium 實測，涵蓋五種練習模式、章節與年份篩選、判分、舊錯題紀錄及收藏查閱、備份匯入與續練。GitHub main 提交及 Pages 核對待完成。
+- 本機完成。已通過 JSON、唯一 ID、完整備存、ABCD、答案、PNG、雙模式詳解與 Chromium 實測，涵蓋五種練習模式、章節與年份篩選、判分、舊錯題紀錄及收藏查閱、備份匯入與續練。GitHub main 題庫提交 `7f3704bd01dd` 已核對。GitHub Pages 的第十一章題庫、備存題庫與分類清單均已比對一致。
 
 - 第 248 批覆核第十一章現有 112 年統測題。依原卷、公告答案及測驗中心逐題《試題學習指引》，04-1 第 7～17、22～25 題屬基本電學，第 18、19 題屬基本電學實習，第 20、21 題同時對應兩科。04-2 第 32 題屬數位邏輯設計。20 道非電子學題完整備存，保留原 ID、ABCD、答案、雙模式詳解與 PNG 路徑，排除正式練習及題數統計。兩組共圖題保留共同條件及圖路徑。[04-1 學習指引](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=)・[04-2 學習指引第 35 頁](https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTItTGVhcm5HdWlkZS5wZGY=#page=35)
 - 04-1 第 41～44 題的觸發器、波形產生及振盪器保留在第十一章，四題的課本頁次待查。第 26 題屬電子學基本波形，第十一章副本歸入第一章既有課本題 `ch01-recent-03` 的正式練習範圍，同題僅抽取課本版。第十一章副本 `ch11-latest-112-26` 保留原 ID、原資料及舊錯題與收藏查閱。此次合併跨章同題 1 題，未新增題目，新增答案及圖檔疑義 0 題。[分類清單](data/classification-audit.json)・[備存題庫](data/classification-archive.json)
