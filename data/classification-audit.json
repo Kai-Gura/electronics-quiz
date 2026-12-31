@@ -389,11 +389,71 @@
         "answerUrl": "https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTItc3RhbmRhcmQucGRm"
       },
       "chapterEvidence": "韋恩電橋振盪器的負回授網路"
+    },
+    {
+      "originalId": "ch11-latest-111-38",
+      "originalChapter": 11,
+      "year": 111,
+      "exam": "04-1",
+      "questionNumber": 38,
+      "page": "10",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+        "printedPage": 10,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=44",
+        "curriculumCodes": [
+          "電電-專-電子-K-e"
+        ]
+      },
+      "chapterEvidence": "主動式帶通濾波器的兩個截止頻率"
+    },
+    {
+      "originalId": "ch11-latest-111-41",
+      "originalChapter": 11,
+      "year": 111,
+      "exam": "04-1",
+      "questionNumber": 41,
+      "page": "11",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+        "printedPage": 11,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=47",
+        "curriculumCodes": [
+          "電電-專-電子-K-a"
+        ]
+      },
+      "chapterEvidence": "韋恩電橋正弦波產生電路"
+    },
+    {
+      "originalId": "ch11-latest-111-50",
+      "originalChapter": 11,
+      "year": 111,
+      "exam": "04-1",
+      "questionNumber": 50,
+      "page": "12",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+        "printedPage": 12,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=58",
+        "curriculumCodes": [
+          "電電-實-電子-L-d"
+        ]
+      },
+      "chapterEvidence": "施密特觸發器的下臨限電壓"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 352 道",
+      "scope": "第十一章其餘 328 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
     },
     {

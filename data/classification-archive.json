@@ -7584,5 +7584,1338 @@
         ]
       }
     }
+  },
+  {
+    "originalId": "ch11-latest-111-6",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 6,
+    "page": "3",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 3,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=6",
+      "curriculumCodes": [
+        "電電-專-基電-C-a",
+        "電電-專-基電-C-b",
+        "電電-專-基電-C-c",
+        "電電-專-基電-D-d"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-6",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 6,
+      "year": 111,
+      "page": "3",
+      "stem": "如圖（五）所示電路，電流 I 約為何？",
+      "options": [
+        "0.1 mA",
+        "0.9 mA",
+        "1.8 mA",
+        "3.6 mA"
+      ],
+      "answer": 2,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 3 頁第 6 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-111-04-1-6.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "右支路電流源把 3 mA 注入上方節點。依電流定律，中間 30 kΩ 流過 I＋3 mA，下方 10 kΩ 由右向左流過 I。沿包含 200 V 電源的迴路列式，以 kΩ、mA 代入，得 200＝20I＋30(I＋3)＋10I，故 I≈1.83 mA，選 C。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先找固定由右側送入的電流",
+            "text": "60 kΩ 與理想 3 mA 源串聯，整條右支路向上送出 3 mA。該電流與上方 20 kΩ 送來的 I 在右上匯合，匯合後通過中間 30 kΩ。"
+          },
+          {
+            "title": "沿底線確定回流大小並列式",
+            "text": "右下節點收到 30 kΩ 流下的 I＋3 mA，其中 3 mA 被右支路帶回上方，其餘 I 往左通過下方 10 kΩ。沿主迴路，200 V 等於 20I＋30(I＋3)＋10I。電阻用 kΩ、電流用 mA，乘積是 V。"
+          },
+          {
+            "title": "解式得到電流",
+            "text": "整理得 60I＝110，故 I≈1.83 mA，最接近 C。左側直立 10 kΩ 與理想 200 V 源並聯，會額外取電流，並不改變電源固定的 200 V。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-7",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 7,
+    "page": "3",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 3,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=7",
+      "curriculumCodes": [
+        "電電-專-基電-C-a",
+        "電電-專-基電-D-f"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-7",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 7,
+      "year": 111,
+      "page": "3",
+      "stem": "如圖（六）所示電路，由 a、b 兩端看入之諾頓等效電流源 I_N 及等效電阻 R_N 分別為何？",
+      "options": [
+        "I_N＝5 A，R_N＝3 Ω",
+        "I_N＝5 A，R_N＝6 Ω",
+        "I_N＝2 A，R_N＝3 Ω",
+        "I_N＝2 A，R_N＝6 Ω"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 3 頁第 7 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-111-04-1-7.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "將 a、b 短接後，6 Ω 電阻兩端為 0 V。18 V 電源使左側節點比 b 低 18 V，9 Ω、18 Ω 及電流源分別由 b 向左供應 2 A、1 A、2 A，再經電壓源流向 a。外部短路電流為 5 A。關閉獨立源後，6 Ω、9 Ω、18 Ω 並聯，R_N＝1/(1/6＋1/9＋1/18)＝3 Ω，選 A。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先短接輸出端求等效電流",
+            "text": "諾頓電流等於從 a 經外部短路流向 b 的電流。令 a、b 同為 0 V，6 Ω 支路沒有壓降。18 V 電源正端接 a，左側節點電位為 −18 V。"
+          },
+          {
+            "title": "追蹤短路時三股支路電流",
+            "text": "9 Ω 與 18 Ω 的電流由 b 流向左側，大小依次為 18/9＝2 A、18/18＝1 A。電流源箭頭也朝左、供應 2 A。三股合計 5 A，經電壓源流到 a，再由外部短路回 b，對應等效電流源的向上箭頭。"
+          },
+          {
+            "title": "再從端點看入求電阻",
+            "text": "求 R_N 時移除外部短線，將 18 V 源短路、2 A 源開路。此時三個電阻共用 a、b，並聯倒數和為 (3＋2＋1)/18＝1/3，故 R_N＝3 Ω。選 A。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-8",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 8,
+    "page": "3",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 3,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=8",
+      "curriculumCodes": [
+        "電電-專-基電-E-a"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-8",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 8,
+      "year": 111,
+      "page": "3",
+      "stem": "若將平板電容器極板面積減少為原來的一半，並將極板間的距離改變為原來的 2 倍，且介電係數不變，則改變後的電容器之電容值為原來的幾倍？",
+      "options": [
+        "4 倍",
+        "2 倍",
+        "0.5 倍",
+        "0.25 倍"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 3 頁第 8 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "平板電容 C＝εA/d。介電係數 ε 固定，令原面積和間距為 A、d，則 C新/C原＝(A/2)/A × d/(2d)＝1/4＝0.25，選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "找出改變的量",
+            "text": "A 是兩極板的有效重疊面積，單位 m²。d 是極板間距，單位 m。題目把 A 改成 A/2，把 d 改成 2d。介電係數 ε 保持原值。"
+          },
+          {
+            "title": "分開看兩個變化",
+            "text": "C＝εA/d 的單位是法拉（F）。面積在分子，減半使電容乘以 1/2。距離在分母，加倍也使電容乘以 1/2。"
+          },
+          {
+            "title": "把兩個比例相乘",
+            "text": "新電容是 (1/2)×(1/2)＝0.25 倍，選 D。A、B 都表示電容變大，與兩個變化的方向相反。C 的 0.5 倍只計入一個變化。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-9",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 9,
+    "page": "3",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 3,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=9",
+      "curriculumCodes": [
+        "電電-專-基電-F-a"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-9",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 9,
+      "year": 111,
+      "page": "3",
+      "stem": "圖（七）為電感器示意圖，互感量為 M，若以等效電路表示，則下列何者正確？",
+      "options": [
+        "如圖（A）",
+        "如圖（B）",
+        "如圖（C）",
+        "如圖（D）"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 3 頁第 9 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-111-04-1-9.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "原圖中 L₁ 的內側端只接 L₂ 的內側端，從 a 到 b 只有一條電流路徑。兩線圈的外側端 a、b 為同名端。把點放在 a、b 時，由 a 流入的電流從 L₁ 的點端進入、由 L₂ 的點端流出，兩互感作用相消。A、B 畫成並聯，C 為串聯互助，D 才是此圖的串聯互消接法。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "沿導線找串並聯",
+            "text": "從 a 進入 L₁，沿中間導線進入 L₂，再從 b 離開。中間連接處沒有分支，兩線圈串聯，先排除各有兩條支路的 A、B。"
+          },
+          {
+            "title": "找兩個同名端",
+            "text": "沿原圖兩線圈的繞線比較磁通方向。由兩個外側端 a、b 各自流入線圈時，兩線圈產生同向的磁通，因此在這兩端標點。點表示感應電壓的相對極性，兩端同時交換點的位置也表示同一組相對極性。"
+          },
+          {
+            "title": "檢查一股串聯電流怎麼穿過點端",
+            "text": "以電流由 a 流向 b 為例，它從 L₁ 的點端進入，從 L₂ 的點端離開，磁通方向相反。在 C 電流會依序流入兩個點端，屬於串聯互助。D 才符合圖（七）的串聯互消。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-10",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 10,
+    "page": "4",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 4,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=11",
+      "curriculumCodes": [
+        "電電-專-基電-H-b"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-10",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 10,
+      "year": 111,
+      "page": "4",
+      "stem": "如圖（八）所示週期性電流信號 i(t)，該信號之平均值 I_av 及有效值 I_rms 分別為何？",
+      "options": [
+        "I_av＝1 A，I_rms＝√7 A",
+        "I_av＝√7 A，I_rms＝1 A",
+        "I_av＝2 A，I_rms＝2√7 A",
+        "I_av＝2√7 A，I_rms＝2 A"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 4 頁第 10 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-111-04-1-10.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "由圖取 0 至 3 s 的一個週期，4 A、1 A、−2 A 各持續 1 s。平均值為 (4＋1−2)/3＝1 A，有效值為 √[(4²＋1²＋(−2)²)/3]＝√7 A，選 (A)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "找出一個完整週期",
+            "text": "圖中相同的上升跳變每隔 3 s 出現一次。從 t＝0 取到 3 s，依序為 4 A、1 A、−2 A，各持續一秒。"
+          },
+          {
+            "title": "用帶正負號的面積求平均值",
+            "text": "平均值等於一週期的總面積除以週期。負電流的面積要扣掉，故 (4×1＋1×1−2×1)/3＝1 A。"
+          },
+          {
+            "title": "先平方再平均，最後開根號",
+            "text": "有效值的計算先把每段電流平方，平方後負電流也有正的貢獻。平均平方值為 (16＋1＋4)/3＝7 A²，開根號得 √7 A，選 (A)。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-11",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 11,
+    "page": "4",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 4,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=12",
+      "curriculumCodes": [
+        "電電-專-基電-D-d",
+        "電電-專-基電-G-a"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-11",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 11,
+      "year": 111,
+      "page": "4",
+      "stem": "如圖（九）所示電路，t＝0 秒前電容器電壓為零，若 t＝0 秒時將開關 S 閉合，則電容器兩端電壓 v_c(t) 為何？",
+      "options": [
+        "60(1－exp(−0.5t)) V",
+        "20(1－exp(−0.5t)) V",
+        "60(1－exp(−0.05t)) V",
+        "20(1－exp(−0.05t)) V"
+      ],
+      "answer": 1,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 4 頁第 11 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-111-04-1-11.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "電容穩態開路，20 kΩ 沒有壓降，v_c(∞)＝60×30/(60＋30)＝20 V。電容端等效電阻為 20 kΩ＋(60 kΩ∥30 kΩ)＝40 kΩ，τ＝40000 Ω×50×10⁻⁶ F＝2 s。初值為 0 V，故 v_c(t)＝20(1－exp(−0.5t)) V，選 (B)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "讀圖並區分初值與終值",
+            "text": "電容起始電壓為 0 V。開關閉合並等到穩態後，20 kΩ 與電容串聯的支路無電流，因此電容上端與 30 kΩ 上端同電位。"
+          },
+          {
+            "title": "求穩態的分壓值",
+            "text": "60 kΩ 串聯 30 kΩ 對 60 V 分壓，30 kΩ 兩端為 60×30/(60＋30)＝20 V。這也是電容的終值，可先排除 (A)、(C)。"
+          },
+          {
+            "title": "求充電時間常數",
+            "text": "把 60 V 電壓源短路、移開電容並保持開關閉合。從電容端看進去，先經 20 kΩ，再經 60 kΩ 與 30 kΩ 的 20 kΩ 並聯值。總計 40 kΩ，乘 50 μF 得 τ＝2 s。"
+          },
+          {
+            "title": "確認指數係數",
+            "text": "電壓由 0 V 上升至 20 V，寫成 v_c(t)＝20(1－exp(−t/2)) V，選 (B)。(D) 的係數 0.05 s⁻¹ 代表 20 s，與本題的 2 s 不同。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-12",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 12,
+    "page": "4",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 4,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=13",
+      "curriculumCodes": [
+        "電電-專-基電-G-b"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-12",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 12,
+      "year": 111,
+      "page": "4",
+      "stem": "如圖（十）所示電路，t＝0 秒前電感器儲存能量為零，若 t＝0 秒時將開關 S 由位置 1 切至位置 2，則下列敘述何者正確？",
+      "options": [
+        "流經電感器的初始電流值為 1 A 且電路時間常數為 80 ms",
+        "流經電感器的初始電流值為 0 A 且電路時間常數為 80 ms",
+        "流經電感器的初始電流值為 1 A 且電路時間常數為 0.2 ms",
+        "流經電感器的初始電流值為 0 A 且電路時間常數為 0.2 ms"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 4 頁第 12 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-111-04-1-12.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "電感初始儲能為零，且電流連續，故 i_L(0⁺)＝0 A。切至位置 2 後，20 Ω 與 4 mH 串聯，時間常數 τ＝L/R＝0.004/20＝0.0002 s＝0.2 ms，選 (D)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "對照開關兩個位置",
+            "text": "位置 1 接至回路底端，電感支路未接上 20 V 供電。切至位置 2 才接上電源，形成 20 Ω 電阻與 4 mH 電感的串聯迴路。"
+          },
+          {
+            "title": "由儲能判定初始電流",
+            "text": "電感的儲能為 ½Li²，題目給初始能量為零，故初始電流是 0 A。電感電流連續，因此剛切換仍為 0 A。"
+          },
+          {
+            "title": "換算時間常數",
+            "text": "對串聯 RL，τ＝L/R＝4×10⁻³ H/20 Ω＝2×10⁻⁴ s＝0.2 ms。"
+          },
+          {
+            "title": "區分初值和終值",
+            "text": "切換久後的電流才會達 20 V/20 Ω＝1 A。(A)、(C) 把 1 A 當初值，(B) 的時間常數不符，所以選 (D)。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-13",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 13,
+    "page": "5",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 5,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=14",
+      "curriculumCodes": [
+        "電電-專-基電-I-a"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-13",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 13,
+      "year": 111,
+      "page": "5",
+      "stem": "如圖（十一）所示 RC 串聯交流電路，若電源電壓 v_s(t)＝200√2 sin(500t) V、電流 i_s(t)＝10 sin(500t＋45°) A，則電阻 R 及電容 C 為何？",
+      "options": [
+        "R＝20 Ω，C＝100 μF",
+        "R＝20√2 Ω，C＝100√2 μF",
+        "R＝10√2 Ω，C＝50√2 μF",
+        "R＝10 Ω，C＝50 μF"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 5 頁第 13 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-111-04-1-13.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "峰值相量相除，Z＝(200√2/10)∠−45°＝20−j20 Ω。因此 R＝20 Ω、X_C＝20 Ω，C＝1/(500×20) F＝100 μF，選 (A)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "認出串聯 RC 並統一相量基準",
+            "text": "圖中 R 與 C 流過同一電流。題給係數是峰值，可用 200√2 V 與 10 A 直接相除；若換有效值，兩邊都要除以 √2。"
+          },
+          {
+            "title": "由電壓除以電流求極座標",
+            "text": "阻抗大小為 20√2 Ω，相位為 0°−45°＝−45°。實部為 20 Ω，虛部為 −20 Ω，符號符合電容性。"
+          },
+          {
+            "title": "分別讀取電阻和電容量",
+            "text": "Z＝R−jX_C，所以 R＝20 Ω，X_C＝20 Ω。角頻率為 500 rad/s，C＝1/(ωX_C)＝0.0001 F＝100 μF，選 (A)。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-14",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 14,
+    "page": "5",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 5,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=15",
+      "curriculumCodes": [
+        "電電-專-基電-I-b"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-14",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 14,
+      "year": 111,
+      "page": "5",
+      "stem": "如圖（十二）所示 RL 並聯交流電路，若電源電壓 V_s＝240∠0° V，則電流 I_s 為何？",
+      "options": [
+        "(15－j20) A",
+        "(20－j15) A",
+        "(15＋j20) A",
+        "(20＋j15) A"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 5 頁第 14 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-111-04-1-14.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "電阻電流 I_R＝240/16＝15 A，電感電流 I_L＝240/(j12)＝−j20 A。兩支路電流相量相加，I_s＝(15－j20) A，選 (A)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "確認圖上的兩個支路",
+            "text": "16 Ω 電阻與 j12 Ω 電感都跨接在電壓源的兩端，各自承受 240∠0° V。圖上的 I_s 是流入這兩個支路的總電流。"
+          },
+          {
+            "title": "分別用歐姆定律求相量",
+            "text": "電阻支路電流為 240/16＝15 A，與電源電壓同相。電感支路電流為 240/(j12)＝−j20 A，負虛部代表落後電源電壓 90°。"
+          },
+          {
+            "title": "沿接點相加並核對選項",
+            "text": "節點電流定律給出 I_s＝I_R＋I_L。實部為 15 A，虛部為 −20 A，選 (A)。(B) 將兩支路的大小互換，(C)、(D) 的正虛部對應電流超前。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-15",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 15,
+    "page": "5",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 5,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=16",
+      "curriculumCodes": [
+        "電電-專-基電-I-c"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-15",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 15,
+      "year": 111,
+      "page": "5",
+      "stem": "如圖（十三）所示交流電路，其 a、b 兩端阻抗 Z_ab 為何？",
+      "options": [
+        "4 Ω",
+        "(4＋j4) Ω",
+        "(4－j4) Ω",
+        "(4－j8) Ω"
+      ],
+      "answer": 2,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 5 頁第 15 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-111-04-1-15.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "左支路阻抗為 4＋j4 Ω，右支路為 −j4 Ω。等效阻抗 Z_ab＝[(4＋j4)(−j4)]/[(4＋j4)−j4]＝(16−j16)/4 Ω＝(4−j4) Ω，選 (C)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "沿兩端點辨認串並聯",
+            "text": "a 到 b 有兩條路。左支路依序接 4 Ω 電阻與 j4 Ω 電感，因此阻抗相加。右支路只有 −j4 Ω 電容。兩條支路跨同一對端點，故屬並聯。"
+          },
+          {
+            "title": "列出兩個複數阻抗",
+            "text": "左支路 Z₁＝4＋j4 Ω，右支路 Z₂＝−j4 Ω。兩支路相加得 4 Ω，但這是並聯公式的分母。"
+          },
+          {
+            "title": "計算並聯阻抗",
+            "text": "用 Z_ab＝Z₁Z₂/(Z₁＋Z₂)。分子為 16−j16，其中 j4×(−j4)＝16，因為 j²＝−1。除以 4 得 4−j4 Ω，選 (C)。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-16",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 16,
+    "page": "5",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 5,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=17",
+      "curriculumCodes": [
+        "電電-專-基電-J-a",
+        "電電-專-基電-J-b",
+        "電電-專-基電-J-c",
+        "電電-專-基電-J-d",
+        "電電-專-基電-J-e"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-16",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 16,
+      "year": 111,
+      "page": "5",
+      "stem": "某單相負載端電壓 v_L(t)＝400 sin(377t) V，負載電流 i_L(t)＝40 sin(377t－60°) A，則下列敘述何者正確？",
+      "options": [
+        "負載的視在功率為 16 kVA",
+        "負載的實功率（平均功率）為 8 kW",
+        "負載的虛功率為 8√3 kVAR（電感性）",
+        "負載的最大瞬間功率為 12 kW"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 5 頁第 16 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "電壓、電流有效值分別為 400/√2 V、40/√2 A，故視在功率為 8 kVA，平均功率為 8 cos60°＝4 kW，虛功率為 8 sin60°＝4√3 kVAR。相乘得 p(t)＝4000－8000 cos(754t－60°) W，最大瞬間功率為 12000 W，選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "分清峰值、有效值與相角",
+            "text": "兩個正弦式前方的 400 V 和 40 A 都是峰值，除以 √2 才是有效值。電流相角為 −60°，相對於電壓落後 60°。"
+          },
+          {
+            "title": "先用有效值求三種功率",
+            "text": "S＝V有效I有效＝8 kVA。P＝S cos60°＝4 kW。Q＝S sin60°＝4√3 kVAR，且負載為電感性。這三個數值分別排除 A、B、C。"
+          },
+          {
+            "title": "相乘求瞬間功率的峰值",
+            "text": "令 x＝377t，用 2 sin x sin(x−60°)＝cos60°−cos(2x−60°)。瞬間功率為 4000 W 加上一個幅值 8000 W 的波動，最大為 12000 W，選 D。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-17",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 17,
+    "page": "5",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 5,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=18",
+      "curriculumCodes": [
+        "電電-專-基電-L-b"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-17",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 17,
+      "year": 111,
+      "page": "5",
+      "stem": "如圖（十四）所示三相平衡電路，若線電壓有效值為 400 V、三相負載的總實功率（總平均功率）為 4.8 kW、功率因數為 0.6 落後，則阻抗 Z_L 為何？（備註：cos53.1°＝0.6）",
+      "options": [
+        "(12＋j12√3) Ω",
+        "(12√3＋j12) Ω",
+        "(16＋j12) Ω",
+        "(12＋j16) Ω"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 5 頁第 17 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-111-04-1-17.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "圖中負載為 Y 接，V相＝400/√3 V。由 P＝3V相I相PF 得 I相＝4800/[3×(400/√3)×0.6]＝20/√3 A，因此 |Z_L|＝20 Ω。R＝20×0.6＝12 Ω，X＝20×√(1−0.6²)＝16 Ω。落後表示電感性，故 Z_L＝12＋j16 Ω，選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "看負載是否共用一個端點",
+            "text": "三個 Z_L 的右端接在同一節點，是 Y 接。每相的一端接相線，另一端接星形共點，故相電壓有效值是線電壓 400 V 除以 √3。"
+          },
+          {
+            "title": "用總功率求每一相的電流",
+            "text": "4.8 kW＝4800 W。三相平衡時，每相平均功率為 V相I相×0.6，三相合計 4800 W，所以相電流為 20/√3 A。用相電壓除相電流，得到阻抗大小 20 Ω。"
+          },
+          {
+            "title": "把阻抗拆成實部和虛部",
+            "text": "功率因數 0.6 是阻抗角的餘弦，因此電阻 20×0.6＝12 Ω，電抗大小 20×0.8＝16 Ω。題目說電流落後，表示電抗為正，選 D。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-18",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 18,
+    "page": "6",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 6,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=19",
+      "curriculumCodes": [
+        "電電-專-基電-J-b",
+        "電電-專-基電-J-c",
+        "電電-專-基電-J-d",
+        "電電-專-基電-J-e"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-18",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 18,
+      "year": 111,
+      "page": "6",
+      "stem": "如圖（十五）所示交流電路，電源電壓 v_s(t)＝200√2 sin(377t) V，負載 Z 為電感性負載，其視在功率為 5 kVA、實功率（平均功率）為 3 kW；若電源的功率因數為 1.0，則電容抗 X_c 為何？",
+      "options": [
+        "5 Ω",
+        "10 Ω",
+        "15 Ω",
+        "20 Ω"
+      ],
+      "answer": 1,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 6 頁第 18 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-111-04-1-18.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "負載的感性虛功率 Q_L＝√(5²－3²)＝4 kvar。功率因數為 1，故並聯電容需供應 Q_C＝−4 kvar。其兩端電壓有效值為 200 V，X_c＝V_rms²/|Q_C|＝200²/4000＝10 Ω，選 (B)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認並聯補償接法",
+            "text": "電容與負載 Z 接在同一對節點。負載會吸收正的感性虛功率，電容的虛功率為負，兩者可在電源端互相抵消。圖上標示的 −jX_c 中，X_c 是容抗的正值大小。"
+          },
+          {
+            "title": "先求負載的虛功率",
+            "text": "用功率三角形，視在功率 5 kVA 與實功率 3 kW 對應虛功率 √(5²－3²)＝4 kvar。負載為感性，所以這 4 kvar 要取正號。"
+          },
+          {
+            "title": "用功率因數找補償量",
+            "text": "電源端功率因數為 1，代表淨虛功率為零。電容的虛功率須為 −4 kvar，理想電容不改變負載的 3 kW 實功率。"
+          },
+          {
+            "title": "由有效值求容抗",
+            "text": "電源峰值 200√2 V 除以 √2 得 200 V，電容也承受這個有效值。由 |Q_C|＝V_rms²/X_c，得 X_c＝200²/4000＝10 Ω，選 (B)。使用峰值會得到 (D) 的兩倍結果。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-19",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 19,
+    "page": "6",
+    "subject": "基本電學實習",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 6,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=20",
+      "curriculumCodes": [
+        "電電-實-基電-B-b",
+        "電電-實-基電-B-c"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-19",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 19,
+      "year": 111,
+      "page": "6",
+      "stem": "如圖（十六）所示電路，五色碼電阻色環依序讀取為「棕棕黑橙綠」，安培計 A 的讀值約為何？",
+      "options": [
+        "1 A",
+        "100 mA",
+        "1 mA",
+        "0.01 mA"
+      ],
+      "answer": 2,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 6 頁第 19 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-111-04-1-19.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "棕棕黑為 110，橙色倍率為 10³，綠色容差為 ±0.5%，標稱 R＝110 kΩ。安培計與電阻串聯，讀值約 I＝110 V/(110×10³ Ω)＝0.001 A＝1 mA，選 C。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "前四環決定標稱阻值",
+            "text": "五環電阻的前三環作有效數字，棕、棕、黑依次是 1、1、0。第四環橙表示乘 10³，得到 110000 Ω，也就是 110 kΩ。"
+          },
+          {
+            "title": "末環表示容差",
+            "text": "第五環綠色代表 ±0.5%，阻值可能在標稱值附近變動。題目求近似讀值，可先用 110 kΩ。"
+          },
+          {
+            "title": "沿串聯路徑算安培計讀值",
+            "text": "圖中安培計與電阻串在同一迴路，其讀值就是電阻電流。用 110 V 除以 110000 Ω 得 0.001 A，換成 1 mA，選 C。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-20",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 20,
+    "page": "6",
+    "subject": "基本電學實習",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 6,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=21",
+      "curriculumCodes": [
+        "電電-實-基電-C-b"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-20",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 20,
+      "year": 111,
+      "page": "6",
+      "stem": "如圖（十七）所示為惠斯登電橋等效電路，R_x 為待測電阻，若檢流計 G 電流 I_G 為零，則下列何者正確？",
+      "options": [
+        "R_x＝20 kΩ",
+        "R_x＝200 kΩ",
+        "I₁＝I₂",
+        "I₁＝I₄"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 6 頁第 20 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-111-04-1-20.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "I_G＝0 時 b、c 等電位。左右分壓比例相等，R₁/R₃＝R₂/R_x，故 R_x＝100 kΩ×2 kΩ/(10 kΩ)＝20 kΩ，選 A。此時各直列支路電流各自相等，即 I₁＝I₃、I₂＝I₄。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先辨認電橋平衡",
+            "text": "檢流計跨 b、c，讀零表示兩中點同電位。中間沒有電流，左右兩邊可各看成一組串聯分壓。"
+          },
+          {
+            "title": "使用上下臂電阻之比",
+            "text": "左上 R₁＝10 kΩ，左下 R₃＝2 kΩ，比值為 5。右上 R₂＝100 kΩ，要讓兩中點等電位，右上與右下的比也要是 5。因此 R_x＝100 kΩ/5＝20 kΩ。"
+          },
+          {
+            "title": "檢查兩支路的電流",
+            "text": "左邊總阻值 12 kΩ，右邊 120 kΩ。相同電源下左支路電流是右支路十倍，因此 I₁ 既不等於 I₂，也不等於 I₄。B 的阻值也不符合平衡比，選 A。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-21",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 21,
+    "page": "6",
+    "subject": "基本電學實習",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 6,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=22",
+      "curriculumCodes": [
+        "電電-實-基電-D-a",
+        "電電-實-基電-D-b"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-21",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 21,
+      "year": 111,
+      "page": "6",
+      "stem": "某生在實驗課時用 LCR 表量測一標示為 203 K 之待測陶瓷電容，該生所量測的電容值可能為何？",
+      "options": [
+        "20.8 nF",
+        "20.8 μF",
+        "203 nF",
+        "203 μF"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 6 頁第 21 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "203 的前兩位是 20，第三位是 pF 的倍率指數 3，標稱電容為 20×10³ pF＝20 nF。K 表示 ±10%，可接受範圍為 18–22 nF。只有 A 的 20.8 nF 在範圍內。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "拆開三位數標碼",
+            "text": "前兩位 20 是有效數字，尾數 3 表示乘 10³，單位是 pF。把 20000 pF 除以 1000，得到 20 nF。"
+          },
+          {
+            "title": "讀末尾容差字母",
+            "text": "K 代表允許偏離標稱值 ±10%。20 nF 的 10% 是 2 nF，所以量測值可落在 18 到 22 nF。"
+          },
+          {
+            "title": "統一單位後逐項判斷",
+            "text": "A 是 20.8 nF，落在容許範圍。C 的 203 nF 已遠超上限。B、D 使用 μF，每 μF 等於 1000 nF，換算後也遠超上限，故選 A。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-22",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 22,
+    "page": "6",
+    "subject": "基本電學實習",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 6,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=23",
+      "curriculumCodes": [
+        "電電-實-基電-D-c"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-22",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 22,
+      "year": 111,
+      "page": "6",
+      "stem": "示波器操作面板上 LEVEL 鈕之功能為何？",
+      "options": [
+        "調整亮度",
+        "調整觸發準位",
+        "調整水平位置",
+        "調整垂直位置"
+      ],
+      "answer": 1,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 6 頁第 22 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "LEVEL 用來設定觸發準位。當觸發來源沿選定的上升或下降方向穿越該電壓，示波器觸發擷取或掃描。亮度由強度控制，水平與垂直位置由各自的 POSITION 控制，故選 B。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先想怎麼讓週期波形站穩",
+            "text": "示波器要讓各次擷取在波形的同一位置對齊。邊緣觸發會在信號穿越指定電壓且方向符合設定時，認定已到觸發時刻。"
+          },
+          {
+            "title": "看 LEVEL 所設定的量",
+            "text": "LEVEL 設定觸發所需跨過的電壓準位。把準位調到波形範圍之外，波形便可能失去穩定觸發，所以 B 正確。"
+          },
+          {
+            "title": "用控制目的排除其他選項",
+            "text": "亮度控制影像顯示強度，排除 A。水平位置改變波形在時間軸上的位置，垂直位置改變通道波形的上下位置，分別排除 C、D。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-23",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 23,
+    "page": "6",
+    "subject": "基本電學實習",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 6,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=24",
+      "curriculumCodes": [
+        "電電-實-基電-G-b"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-23",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 23,
+      "year": 111,
+      "page": "6",
+      "stem": "間接加熱型煮飯用電鍋，其單相電源電壓有效值為 110 V，煮飯用電熱線的功率為 800 W，保溫用電熱線的功率為 40 W，下列敘述何者正確？",
+      "options": [
+        "煮飯用電熱線的電阻值大於保溫用電熱線的電阻值",
+        "煮飯用電熱線的電阻值等於保溫用電熱線的電阻值",
+        "煮飯時量測電源電流有效值約為 3.6 A",
+        "保溫時量測電源電流有效值約為 0.36 A"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 6 頁第 23 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "按題意將電熱線視為接於 110 V 的電阻負載。由 R＝V²/P，煮飯與保溫的電阻分別約 15.1 Ω、302.5 Ω。由 I＝P/V，兩者電流有效值分別約 7.27 A、0.36 A，選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "用有效值計算電熱線功率",
+            "text": "電熱線以電阻負載分析，平均功率等於電壓有效值乘電流有效值。題給的 110 V 已是有效值，可直接使用。"
+          },
+          {
+            "title": "比較不同功率對應的阻值",
+            "text": "電壓相同時 R＝V²/P。煮飯用電熱線功率比保溫大，電阻因此較小，排除 A、B。代入分別得 110²/800≈15.1 Ω 與 110²/40＝302.5 Ω。"
+          },
+          {
+            "title": "將功率除以電壓求電流",
+            "text": "煮飯時 800/110≈7.27 A，排除 C。保溫時 40/110≈0.36 A，選 D。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-24",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 24,
+    "page": "7",
+    "subject": "基本電學實習",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 7,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=25",
+      "curriculumCodes": [
+        "電電-實-基電-F-a",
+        "電電-實-基電-F-c"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-24",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 24,
+      "year": 111,
+      "page": "7",
+      "stem": "某串聯諧振電路如圖（十八）所示，已知品質因數為 5，電路的諧振角頻率 ω₀＝2000 rad/s，R_s＝4 Ω，電源電壓 v_s(t)＝50√2 sin(2000t) V，可依品質因數、諧振角頻率及電源電壓，設計電感值、電容值及電容的耐壓。圖中串聯諧振電路之電感 L_s 及電容 C_s 值，下列何者正確？",
+      "options": [
+        "L_s＝5 mH，C_s＝50 μF",
+        "L_s＝10 mH，C_s＝25 μF",
+        "L_s＝25 mH，C_s＝10 μF",
+        "L_s＝50 mH，C_s＝5 μF"
+      ],
+      "answer": 1,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 7 頁第 24 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。 題組重用原卷圖（十八）。",
+      "images": [
+        "data/ch11-figures/latest-111-04-1-24-25.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "串聯諧振時 Q＝ω₀L_s／R_s，故 L_s＝5×4／2000＝0.01 H＝10 mH。由 ω₀²L_sC_s＝1，得 C_s＝1／(2000²×0.01)＝25 μF，選 (B)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認串聯與已知量",
+            "text": "圖中的 R_s、L_s、C_s 流過同一電流，是串聯電路。已知諧振角頻率 2000 rad/s、R_s＝4 Ω 與 Q＝5。"
+          },
+          {
+            "title": "用品質因數求電感",
+            "text": "在串聯諧振時，Q＝感抗／電阻＝ω₀L_s／R_s。代入 Q 與 R_s 可知感抗為 20 Ω，故 L_s＝20／2000＝0.01 H＝10 mH。"
+          },
+          {
+            "title": "用諧振條件求電容",
+            "text": "電容的容抗也必須等於 20 Ω。由 X_C＝1／(ω₀C_s)，得 C_s＝1／(2000×20) F＝25 μF。"
+          },
+          {
+            "title": "用兩個條件選答案",
+            "text": "四組選項的 LC 乘積相同，只核對諧振頻率無法選出答案。還要同時核對 Q，只有 (B) 為 L_s＝10 mH、C_s＝25 μF。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-25",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-1",
+    "questionNumber": 25,
+    "page": "7",
+    "subject": "基本電學實習",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+      "printedPage": 7,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=27",
+      "curriculumCodes": [
+        "電電-實-基電-F-a",
+        "電電-實-基電-F-c"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-25",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 25,
+      "year": 111,
+      "page": "7",
+      "stem": "某串聯諧振電路如圖（十八）所示，已知品質因數為 5，電路的諧振角頻率 ω₀＝2000 rad/s，R_s＝4 Ω，電源電壓 v_s(t)＝50√2 sin(2000t) V，可依品質因數、諧振角頻率及電源電壓，設計電感值、電容值及電容的耐壓。圖中串聯諧振電路穩態時電容 C_s 端電壓有效值為何？",
+      "options": [
+        "50 V",
+        "150 V",
+        "250 V",
+        "300 V"
+      ],
+      "answer": 2,
+      "explanation": "",
+      "source": "111 年統測 04-1 原卷第 7 頁第 25 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。 題組重用原卷圖（十八）。",
+      "images": [
+        "data/ch11-figures/latest-111-04-1-24-25.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "電源有效值為 50 V。串聯諧振時總阻抗為 R_s＝4 Ω，電流有效值為 12.5 A。容抗大小 X_C＝QR_s＝20 Ω，故電容電壓有效值為 12.5×20＝250 V，選 (C)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先把峰值換成有效值",
+            "text": "電源時間式的振幅是 50√2 V。正弦波的有效值是峰值除以 √2，因此得到 50 V。"
+          },
+          {
+            "title": "求諧振時的迴路電流",
+            "text": "電感、電容的電壓相量互相抵消，整個迴路只剩電阻 4 Ω 的壓降。電流有效值是 50／4＝12.5 A。"
+          },
+          {
+            "title": "求電容端的有效電壓",
+            "text": "串聯電路諧振時 Q＝X_C／R_s，因此 X_C＝5×4＝20 Ω。電容與電阻流過同一電流，故電容端有效值為 12.5×20＝250 V。"
+          },
+          {
+            "title": "驗算電壓放大倍率",
+            "text": "電容端電壓可直接看成電源電壓的 Q 倍，也就是 5×50＝250 V，選 (C)。電感與電容的端電壓可各自高於電源電壓。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-111-04-2-33",
+    "originalChapter": 11,
+    "year": 111,
+    "exam": "04-2",
+    "questionNumber": 33,
+    "page": "8",
+    "subject": "數位邏輯設計",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTIucGRm",
+      "printedPage": 8,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTItc3RhbmRhcmQucGRm",
+      "guideUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTItTGVhcm5HdWlkZS5wZGY=#page=36",
+      "curriculumCodes": [
+        "電電-專-數邏-G-b",
+        "電電-專-數邏-H-a"
+      ]
+    },
+    "question": {
+      "id": "ch11-latest-111-04-2-33",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 33,
+      "year": 111,
+      "page": "8",
+      "stem": "圖（十二）是使用 555 定時器及 D 型正反器設計一個脈波產生器，V_CC 為＋5 V～＋15 V，如果 T 的輸出脈波頻率為 1 kHz，當 C₁＝0.01 μF 時，下列何種電阻組合最適合？",
+      "options": [
+        "R₁＝10 kΩ，R₂＝30 kΩ",
+        "R₁＝15 kΩ，R₂＝45 kΩ",
+        "R₁＝20 kΩ，R₂＝60 kΩ",
+        "R₁＝30 kΩ，R₂＝90 kΩ"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "111 年統測 04-2 原卷第 8 頁第 33 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-111-04-2-33.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "D 接 Q̅，使正反器每個有效邊緣翻轉，故 555 頻率須約 2 kHz。無穩態 555 的週期約為 0.693(R₁＋2R₂)C₁。由 C₁＝10 nF、目標週期 0.5 ms，求得 R₁＋2R₂≈72.2 kΩ，最接近 (A) 的 70 kΩ。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "從 T 往前追到 555",
+            "text": "T 是正反器的 Q 端，D 接回反相輸出 Q̅，所以每個有效時脈邊緣 Q 會翻轉一次。T 要完成一個週期需兩個時脈週期，因此 555 必須產生約 2 kHz，週期約 0.5 ms。"
+          },
+          {
+            "title": "看 C₁ 分別經過哪些電阻",
+            "text": "接腳 2 與 6 共接 C₁，表示 555 為無穩態振盪。C₁ 充電經 R₁＋R₂，放電經 R₂，所以合計週期約為 0.693(R₁＋2R₂)C₁。"
+          },
+          {
+            "title": "代入並核對組合",
+            "text": "C₁＝0.01 μF＝10 nF，R₁＋2R₂≈0.5 ms／(0.693×10 nF)＝72.2 kΩ。四組等效值分別是 70、105、140、210 kΩ，最接近的是 (A)。"
+          },
+          {
+            "title": "回算一次輸出頻率",
+            "text": "用 70 kΩ 得 555 頻率約 2061 Hz，除以 2 後約 1031 Hz，符合題目 1 kHz 的最適組合。"
+          }
+        ]
+      }
+    }
   }
 ]
