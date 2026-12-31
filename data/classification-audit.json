@@ -449,11 +449,113 @@
         ]
       },
       "chapterEvidence": "施密特觸發器的下臨限電壓"
+    },
+    {
+      "originalId": "ch11-latest-112-41",
+      "originalChapter": 11,
+      "year": 112,
+      "exam": "04-1",
+      "questionNumber": 41,
+      "page": "10",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm",
+        "printedPage": 10,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=41",
+        "curriculumCodes": [
+          "電電-專-電子-K-b"
+        ]
+      },
+      "chapterEvidence": "施密特觸發器上臨界電壓與遲滯"
+    },
+    {
+      "originalId": "ch11-latest-112-42",
+      "originalChapter": 11,
+      "year": 112,
+      "exam": "04-1",
+      "questionNumber": 42,
+      "page": "10",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm",
+        "printedPage": 10,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=42",
+        "curriculumCodes": [
+          "電電-專-電子-K-a"
+        ]
+      },
+      "chapterEvidence": "RC 相移振盪器的振盪條件"
+    },
+    {
+      "originalId": "ch11-latest-112-43",
+      "originalChapter": 11,
+      "year": 112,
+      "exam": "04-1",
+      "questionNumber": 43,
+      "page": "10",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm",
+        "printedPage": 10,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=43",
+        "curriculumCodes": [
+          "電電-專-電子-K-c",
+          "電電-專-電子-K-d"
+        ]
+      },
+      "chapterEvidence": "運算放大器波形產生與波形轉換"
+    },
+    {
+      "originalId": "ch11-latest-112-44",
+      "originalChapter": 11,
+      "year": 112,
+      "exam": "04-1",
+      "questionNumber": 44,
+      "page": "10",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm",
+        "printedPage": 10,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=44",
+        "curriculumCodes": [
+          "電電-專-電子-K-a"
+        ]
+      },
+      "chapterEvidence": "不同振盪器的結構及用途"
+    },
+    {
+      "originalId": "ch01-recent-03",
+      "originalChapter": 1,
+      "year": 112,
+      "exam": "04-1",
+      "questionNumber": 26,
+      "page": null,
+      "subject": "電子學",
+      "decision": "保留第一章正式練習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtTGVhcm5HdWlkZS5wZGY=#page=26",
+        "curriculumCodes": [
+          "電電-專-電子-A-b"
+        ]
+      },
+      "chapterEvidence": "基本波形的工作週期與平均電壓，課本原題已在第一章",
+      "duplicateId": "ch11-latest-112-26"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 328 道",
+      "scope": "第十一章其餘 303 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
     },
     {
