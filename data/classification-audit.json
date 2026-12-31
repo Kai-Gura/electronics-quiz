@@ -173,11 +173,119 @@
         "answerUrl": "https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEtc3RhbmRhcmQucGRm"
       },
       "chapterEvidence": "555 無穩態方波電路的工作週期"
+    },
+    {
+      "originalId": "ch11-theory-27",
+      "originalChapter": 11,
+      "year": 109,
+      "exam": "04-1",
+      "questionNumber": 6,
+      "page": "11-63",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEucGRm",
+        "printedPage": 3,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "振盪器迴路增益與穩態振幅"
+    },
+    {
+      "originalId": "ch11-theory-28",
+      "originalChapter": 11,
+      "year": 109,
+      "exam": "04-1",
+      "questionNumber": 7,
+      "page": "11-64",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEucGRm",
+        "printedPage": 3,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "積分器與比較器組成的方波／三角波振盪器"
+    },
+    {
+      "originalId": "ch11-theory-29",
+      "originalChapter": 11,
+      "year": 109,
+      "exam": "04-1",
+      "questionNumber": 8,
+      "page": "11-64",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEucGRm",
+        "printedPage": 3,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "施密特觸發器的磁滯電壓"
+    },
+    {
+      "originalId": "ch11-latest-109-03-2-34",
+      "originalChapter": 11,
+      "year": 109,
+      "exam": "03-2",
+      "questionNumber": 34,
+      "page": "7",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTAzLTIucGRm",
+        "printedPage": 7,
+        "sectionPage": 4,
+        "section": "第二部份：電子學實習（第 21 至 35 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTAzLTItc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "石英晶體振盪器的串、並聯諧振及等效阻抗"
+    },
+    {
+      "originalId": "ch11-latest-109-03-2-35",
+      "originalChapter": 11,
+      "year": 109,
+      "exam": "03-2",
+      "questionNumber": 35,
+      "page": "7",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTAzLTIucGRm",
+        "printedPage": 7,
+        "sectionPage": 4,
+        "section": "第二部份：電子學實習（第 21 至 35 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTAzLTItc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "巴克豪生振盪條件與回授相位"
+    },
+    {
+      "originalId": "ch11-latest-109-04-2-37",
+      "originalChapter": 11,
+      "year": 109,
+      "exam": "04-2",
+      "questionNumber": 37,
+      "page": "8",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTIucGRm",
+        "printedPage": 8,
+        "sectionPage": 5,
+        "section": "第三部份：電子學實習（第 26 至 37 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTItc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "韋恩電橋振盪電路的正負回授"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 411 道",
+      "scope": "第十一章其餘 382 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
     },
     {
