@@ -101,20 +101,120 @@
         "answerUrl": "https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEtc3RhbmRhcmQucGRm"
       },
       "chapterEvidence": "運算放大器 RC 弛張振盪器的波形與頻率"
+    },
+    {
+      "originalId": "ch11-theory-17",
+      "originalChapter": 11,
+      "year": 106,
+      "exam": "04-1",
+      "questionNumber": 14,
+      "page": "11-62",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEucGRm",
+        "printedPage": 4,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "截止頻率的半功率點，課本列於第十一章"
+    },
+    {
+      "originalId": "ch11-theory-18",
+      "originalChapter": 11,
+      "year": 106,
+      "exam": "04-1",
+      "questionNumber": 23,
+      "page": "11-62",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEucGRm",
+        "printedPage": 5,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "RC、柯爾匹茲與石英晶體弦波振盪器"
+    },
+    {
+      "originalId": "ch11-theory-19",
+      "originalChapter": 11,
+      "year": 106,
+      "exam": "04-1",
+      "questionNumber": 24,
+      "page": "11-62",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEucGRm",
+        "printedPage": 5,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "運算放大器韋恩電橋振盪頻率"
+    },
+    {
+      "originalId": "ch11-theory-20",
+      "originalChapter": 11,
+      "year": 106,
+      "exam": "04-1",
+      "questionNumber": 25,
+      "page": "11-62",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEucGRm",
+        "printedPage": 6,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "555 無穩態方波電路的工作週期"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 440 道",
+      "scope": "第十一章其餘 411 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
     },
     {
       "scope": "第一至第十章",
       "reason": "第十一章確認後依同一準則稽核。"
+    }
+  ],
+  "outOfScopeNotInBank": [
+    {
+      "year": 106,
+      "exam": "04-1",
+      "questionNumber": 33,
+      "scope": "106 年 04-1 第 33 題",
+      "subject": "基本電學",
+      "decision": "原本未收錄，無須補題或補圖",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEucGRm",
+        "printedPage": 7,
+        "sectionPage": 6,
+        "section": "第二部份：基本電學（第 26 至 50 題）"
+      },
+      "previousReason": "官圖部分電阻標示受遮擋"
     },
     {
-      "scope": "106 年 04-1 第 33、34 題",
-      "reason": "圖上部分電阻標示遭遮擋，兩題尚未收錄，待清楚原卷。"
+      "year": 106,
+      "exam": "04-1",
+      "questionNumber": 34,
+      "scope": "106 年 04-1 第 34 題",
+      "subject": "基本電學",
+      "decision": "原本未收錄，無須補題或補圖",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEucGRm",
+        "printedPage": 7,
+        "sectionPage": 6,
+        "section": "第二部份：基本電學（第 26 至 50 題）"
+      },
+      "previousReason": "官圖部分電阻標示受遮擋"
     }
   ]
 }
