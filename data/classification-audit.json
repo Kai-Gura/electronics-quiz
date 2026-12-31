@@ -281,11 +281,119 @@
         "answerUrl": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTItc3RhbmRhcmQucGRm"
       },
       "chapterEvidence": "韋恩電橋振盪電路的正負回授"
+    },
+    {
+      "originalId": "ch11-theory-30",
+      "originalChapter": 11,
+      "year": 110,
+      "exam": "04-1",
+      "questionNumber": 23,
+      "page": "11-64",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEucGRm",
+        "printedPage": 6,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "施密特觸發器的輸入臨界與遲滯"
+    },
+    {
+      "originalId": "ch11-theory-31",
+      "originalChapter": 11,
+      "year": 110,
+      "exam": "04-1",
+      "questionNumber": 24,
+      "page": "11-64",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEucGRm",
+        "printedPage": 6,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "施密特觸發器的上臨界電壓與遲滯電壓"
+    },
+    {
+      "originalId": "ch11-theory-32",
+      "originalChapter": 11,
+      "year": 110,
+      "exam": "04-1",
+      "questionNumber": 25,
+      "page": "11-64",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEucGRm",
+        "printedPage": 6,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "無穩態、單穩態及雙穩態多諧振盪器"
+    },
+    {
+      "originalId": "ch11-latest-110-03-2-26",
+      "originalChapter": 11,
+      "year": 110,
+      "exam": "03-2",
+      "questionNumber": 26,
+      "page": "7",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTAzLTIucGRm",
+        "printedPage": 7,
+        "sectionPage": 5,
+        "section": "第二部份：電子學實習（第 21 至 35 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTAzLTItc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "石英晶體等效電路與振盪頻率"
+    },
+    {
+      "originalId": "ch11-latest-110-03-2-27",
+      "originalChapter": 11,
+      "year": 110,
+      "exam": "03-2",
+      "questionNumber": 27,
+      "page": "7",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTAzLTIucGRm",
+        "printedPage": 7,
+        "sectionPage": 5,
+        "section": "第二部份：電子學實習（第 21 至 35 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTAzLTItc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "μA741 反相施密特觸發器的正回授接腳"
+    },
+    {
+      "originalId": "ch11-latest-110-04-2-30",
+      "originalChapter": 11,
+      "year": 110,
+      "exam": "04-2",
+      "questionNumber": 30,
+      "page": "9",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTIucGRm",
+        "printedPage": 9,
+        "sectionPage": 8,
+        "section": "第三部份：電子學實習（第 26 至 37 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTItc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "韋恩電橋振盪器的負回授網路"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 382 道",
+      "scope": "第十一章其餘 352 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
     },
     {
