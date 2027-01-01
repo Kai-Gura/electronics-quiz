@@ -1597,11 +1597,83 @@
         "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/099_2y/downloader.php?obj=OTktMnktMDEtMS1zdGFuZGFyZC5wZGY="
       },
       "chapterEvidence": "與第 19 題共用圖（七），依輸入跨越門檻判斷穩態輸出"
+    },
+    {
+      "originalId": "ch11-latest-98-47",
+      "originalChapter": 11,
+      "year": 98,
+      "exam": "04-1",
+      "questionNumber": 47,
+      "page": "8",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMS5wZGY=",
+        "printedPage": 8,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMS1zdGFuZGFyZC5wZGY=",
+        "section": "卷首列有電子學，依題型核對",
+        "note": "卷首及公告答案列有電子學，原卷未逐科標出分段。第 25 題為三相負載，第 26 題起進入二極體、電晶體、運算放大器等題。依第 8 頁的電路及相鄰題型核對。"
+      },
+      "chapterEvidence": "韋恩電橋振盪器的頻率與等幅條件"
+    },
+    {
+      "originalId": "ch11-latest-98-04-1-49",
+      "originalChapter": 11,
+      "year": 98,
+      "exam": "04-1",
+      "questionNumber": 49,
+      "page": "8",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMS5wZGY=",
+        "printedPage": 8,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMS1zdGFuZGFyZC5wZGY=",
+        "section": "卷首列有電子學，依題型核對",
+        "note": "卷首及公告答案列有電子學，原卷未逐科標出分段。第 25 題為三相負載，第 26 題起進入二極體、電晶體、運算放大器等題。依第 8 頁的電路及相鄰題型核對。"
+      },
+      "chapterEvidence": "555 無穩態電路的二極體充放電路徑與工作週期"
+    },
+    {
+      "originalId": "ch11-latest-98-04-1-50",
+      "originalChapter": 11,
+      "year": 98,
+      "exam": "04-1",
+      "questionNumber": 50,
+      "page": "8",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMS5wZGY=",
+        "printedPage": 8,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMS1zdGFuZGFyZC5wZGY=",
+        "section": "卷首列有電子學，依題型核對",
+        "note": "卷首及公告答案列有電子學，原卷未逐科標出分段。第 25 題為三相負載，第 26 題起進入二極體、電晶體、運算放大器等題。依第 8 頁的電路及相鄰題型核對。"
+      },
+      "chapterEvidence": "施密特觸發器的遲滯寬度與飽和電壓"
+    },
+    {
+      "originalId": "ch11-latest-98-03-2-27",
+      "originalChapter": 11,
+      "year": 98,
+      "exam": "03-2",
+      "questionNumber": 27,
+      "page": "7",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDMtMi5wZGY=",
+        "printedPage": 7,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDMtMi1zdGFuZGFyZC5wZGY=",
+        "section": "卷首列有電子學實習，依題型核對",
+        "note": "卷首及公告答案列有電子學實習，原卷未逐科標出分段。第 24 至 27 題考運算放大器應用，第 28 題起轉為電容標示、電阻串並聯及 RL 暫態等基本電學實習內容。"
+      },
+      "chapterEvidence": "比較四個原卷電路選項，辨識韋恩電橋回授網路"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 102 道",
+      "scope": "第十一章其餘 98 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
     },
     {
