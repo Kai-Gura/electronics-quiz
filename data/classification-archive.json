@@ -19464,5 +19464,186 @@
         ]
       }
     }
+  },
+  {
+    "originalId": "ch11-latest-96-2y-01-1-35",
+    "originalChapter": 11,
+    "year": 96,
+    "exam": "2y-01-1",
+    "questionNumber": 35,
+    "page": "8",
+    "subject": "電路學",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/096_2y/96-2y-01-1.pdf",
+      "printedPage": 8,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/096_2y/96-2y-01-1-standard.pdf",
+      "section": "依卷首考科與實際題型核對",
+      "note": "卷首及兩類公告答案列電子學與電路學，原卷未逐科標示分段。第 35 題僅給定轉移函數，要求拉普拉斯反轉換得到脈衝響應，與第 36、37、40 題的交流電路及雙埠網路分析同頁。",
+      "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/096_2y/96-2y-02-1-standard.pdf"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch11-latest-96-2y-01-1-35",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 35,
+      "year": 96,
+      "page": "8",
+      "stem": "已知一電路的轉移函數 H(s) = V_out(s)/V_in(s) = (s − 1)/(s² + 2s + 5)。試問此電路的脈衝響應（impulse response）為何？",
+      "options": [
+        "√2e⁻ᵗ cos(2t + 45°)u(t)",
+        "e⁻ᵗ sin(2t + 45°)u(t)",
+        "√2e⁻²ᵗ cos(t − 45°)u(t)",
+        "e⁻²ᵗ sin(t + 45°)u(t)"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "96 年二技電機類、電子類專業科目一原卷第 8 頁第 35 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "單位脈衝的拉普拉斯轉換為 1，故脈衝響應是 H(s) 的反轉換。將分母配方為 (s + 1)² + 4，分子寫成 (s + 1) − 2，反轉換得 e⁻ᵗ[cos(2t) − sin(2t)]u(t) = √2e⁻ᵗ cos(2t + 45°)u(t)，選 A。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先把分母配平方",
+            "text": "s² + 2s + 5 = (s + 1)² + 2²，代表因果響應有衰減 e⁻ᵗ 和角頻率 2 rad/s。"
+          },
+          {
+            "title": "分開餘弦項和正弦項",
+            "text": "s − 1 = (s + 1) − 2。以相同分母分成兩項，分子 s + 1 對應 e⁻ᵗ cos(2t)，分子 2 對應 e⁻ᵗ sin(2t)。正弦項前有負號。"
+          },
+          {
+            "title": "合併成選項中的寫法",
+            "text": "cos(2t) − sin(2t) = √2cos(2t + 45°)。再乘 e⁻ᵗu(t) 表示從 t = 0 開始的因果響應，選 A。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-96-2y-01-1-38",
+    "originalChapter": 11,
+    "year": 96,
+    "exam": "2y-01-1",
+    "questionNumber": 38,
+    "page": "8",
+    "subject": "待查",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/096_2y/96-2y-01-1.pdf",
+      "printedPage": 8,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/096_2y/96-2y-01-1-standard.pdf",
+      "section": "依卷首考科與實際題型核對",
+      "note": "卷首及兩類公告答案列電子學與電路學，原卷未逐科標示分段。原卷第 8 頁第 38、39 題共用圖（二十二），考主動全通濾波器，前後為脈衝響應、功率因數及雙埠網路等電路分析。原卷未逐科劃界，待查逐題命題資料或可靠課本對照。整組暫停正式練習並完整備存。",
+      "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/096_2y/96-2y-02-1-standard.pdf"
+    },
+    "decision": "科目待查，暫停正式練習並備存",
+    "question": {
+      "id": "ch11-latest-96-2y-01-1-38",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 38,
+      "year": 96,
+      "page": "8",
+      "stem": "如圖（二十二）所示之理想運算放大器電路，求其轉移函數 H(s) = V_out(s)/V_in(s) =？",
+      "options": [
+        "(1 − RCs)/(1 + RCs)",
+        "(1 + RCs)/(1 − RCs)",
+        "1/(1 + RCs)",
+        "s/(1 + RCs)"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "96 年二技電機類、電子類專業科目一原卷第 8 頁第 38 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-96-2y-01-1-38.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "同相端由 RC 分壓得到 v_+ = V_in/(1 + sRC)。反相端兩顆 R 相等且無輸入電流，故 v_- = (V_in + V_out)/2。由理想負回授 v_- = v_+，得 V_out/V_in = 2/(1 + sRC) − 1 = (1 − sRC)/(1 + sRC)，選 A。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先看同相端的 RC 支路",
+            "text": "圖（二十二）的輸入經 R 接同相端，再由 C 接地。理想運放同相端不取電流，故以電容阻抗 1/(sC) 分壓，得到 v_+ = V_in/(1 + sRC)。"
+          },
+          {
+            "title": "在反相端寫電流式",
+            "text": "反相端透過兩顆等值電阻 R 分別接輸入與輸出。因運放不取電流，(V_in − v_-)/R + (V_out − v_-)/R = 0。"
+          },
+          {
+            "title": "使用虛短並整理",
+            "text": "由 v_- = v_+ 及 V_out = 2v_- − V_in，先除以 V_in，再通分，得 H(s) = (1 − sRC)/(1 + sRC)。選 A。只取同相端的 RC 分壓會誤選 C。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-96-2y-01-1-39",
+    "originalChapter": 11,
+    "year": 96,
+    "exam": "2y-01-1",
+    "questionNumber": 39,
+    "page": "8",
+    "subject": "待查",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/096_2y/96-2y-01-1.pdf",
+      "printedPage": 8,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/096_2y/96-2y-01-1-standard.pdf",
+      "section": "依卷首考科與實際題型核對",
+      "note": "卷首及兩類公告答案列電子學與電路學，原卷未逐科標示分段。原卷第 8 頁第 38、39 題共用圖（二十二），考主動全通濾波器，前後為脈衝響應、功率因數及雙埠網路等電路分析。原卷未逐科劃界，待查逐題命題資料或可靠課本對照。整組暫停正式練習並完整備存。",
+      "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/096_2y/96-2y-02-1-standard.pdf"
+    },
+    "decision": "科目待查，暫停正式練習並備存",
+    "question": {
+      "id": "ch11-latest-96-2y-01-1-39",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 39,
+      "year": 96,
+      "page": "8",
+      "stem": "承第 38 題，此濾波器之特性為何？沿用圖（二十二）的理想運算放大器電路。",
+      "options": [
+        "低通濾波器（low-pass filter）",
+        "帶通濾波器（band-pass filter）",
+        "高通濾波器（high-pass filter）",
+        "全通濾波器（all-pass filter）"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "96 年二技電機類、電子類專業科目一原卷第 8 頁第 39 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-96-2y-01-1-38.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "同相端由 RC 分壓，兩顆等值反相端電阻使 V_out = 2v_+ − V_in，所以 H(jω) = (1 − jωRC)/(1 + jωRC)。分子、分母互為共軛，幅值比恆為 1，相位隨頻率改變，選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "由接線得到整體傳遞式",
+            "text": "圖（二十二）同相端電壓是 V_in/(1 + sRC)。反相端為輸入與輸出的平均，與同相端等電位，所以 H(s) = 2/(1 + sRC) − 1。"
+          },
+          {
+            "title": "把頻率代入並比較幅值",
+            "text": "令 s = jω，分子為 1 − jωRC，分母為 1 + jωRC。兩者幅值都是 √[1 + (ωRC)²]，因此任何頻率的增益大小都是 1。"
+          },
+          {
+            "title": "依幅值判斷種類",
+            "text": "A 低通會衰減高頻，B 帶通會衰減兩端，C 高通會衰減低頻。電路的幅值固定，相位為 −2tan⁻¹(ωRC)，符合 D 全通。"
+          }
+        ]
+      }
+    }
   }
 ]
