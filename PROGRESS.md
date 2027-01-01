@@ -12,6 +12,10 @@
 
 ## 正式題庫科目與章節稽核
 
+- 第 255 批核對第十一章 104 年 04-1 第 23～37 題。原卷第 5 頁將第 26～50 題列為基本電學，先完整備存第 26～37 題共 12 題，排除正式練習與題數統計，保留原 ID、ABCD、答案、雙模式詳解及 PNG 路徑。第 32、33 題共用圖（十一）。第 23～25 題對照課本第 11-61 頁，考施密特觸發器與 555 的控制電壓，屬電子學，保留原章。本批移章 0 題，無新增答案或題圖疑義。官方增補題對應課本頁次仍待查。[原卷](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm)・[公告答案](https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm)
+- 累計備存 262 筆，其中非電子學 261 題、電子學重複副本 1 筆。已核實 53 道正式練習題，雙模式詳解 53/53。第十一章目前可練習 237 題，雙模式詳解 237/237，尚待稽核 186 題。全站目前可練習 1,251 題，雙模式詳解 1,119/1,251（89.4%），尚有 1,198 題待本輪核實。第十一章其餘 18 道 104 年題已按 ID 登記待查，下一批續核 04-1 第 38～50 題，再查 03-2 與 04-2 現有題目。[分類清單](data/classification-audit.json)・[備存題庫](data/classification-archive.json)
+- 本機完成。已通過 JSON、唯一 ID、ABCD、答案、PNG、雙模式詳解與 Chromium 實測，涵蓋五種練習模式、章節與年份篩選、判分、舊錯題與收藏查閱、備份匯入及續練。GitHub main 待提交，GitHub Pages 待核對。
+
 - 第 254 批覆核第十一章其餘 9 道 105 年統測題。03-2 原卷第 6 頁標明第 36～50 題屬基本電學實習，本批將第 7、8 頁第 43～48 題完整備存，保留原 ID、ABCD、答案、雙模式詳解與 PNG 路徑，並排除正式練習及題數統計。03-2 第 34、35 題及 04-2 第 37 題屬電子學實習，涵蓋 555 多諧振盪器、施密特觸發器及振盪原理，保留原章。逐題核對原卷、頁次與公告答案。本批移章 0 題，無新增答案或題圖疑義。官方增補題對應的課本頁次仍待查。[03-2 原卷](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTAzLTIucGRm)・[03-2 公告答案](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTAzLTItc3RhbmRhcmQucGRm)・[04-2 原卷](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTIucGRm)・[04-2 公告答案](https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTItc3RhbmRhcmQucGRm)
 - 累計備存 250 筆，其中非電子學 249 題、電子學重複副本 1 筆。已核實 50 道正式練習題，雙模式詳解 50/50。第十一章目前可練習 249 題，雙模式詳解 249/249，尚待稽核 201 題。全站目前可練習 1,263 題，雙模式詳解 1,131/1,263（89.5%），尚有 1,213 題待本輪核實。下一批核對第十一章 104 年統測題。[分類清單](data/classification-audit.json)・[備存題庫](data/classification-archive.json)
 - 本機完成。已通過 JSON、唯一 ID、ABCD、答案、PNG、雙模式詳解與 Chromium 實測，涵蓋五種練習模式、章節及年份篩選、判分、舊錯題與收藏查閱、備份匯入及續練。GitHub main 題庫提交 `23f2d197e8ff` 已核對。GitHub Pages 的第十一章題庫、備存題庫與分類清單均已比對一致。

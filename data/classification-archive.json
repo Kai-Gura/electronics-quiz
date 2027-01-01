@@ -15407,5 +15407,727 @@
         ]
       }
     }
+  },
+  {
+    "originalId": "ch11-latest-104-26",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 26,
+    "page": "5",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 5,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-26",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 26,
+      "year": 104,
+      "page": "5",
+      "stem": "在 3 秒內將 10 庫侖的電荷由電位 10 V 處移動到 50 V 處，再從 50 V 處移動到 30 V 處，則總共作功多少焦耳？",
+      "options": [
+        "200",
+        "400",
+        "500",
+        "600"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 5 頁第 26 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "對 10 C 正電荷移動所需的淨功等於電位能增量 q(V_終−V_初)。兩段作功為 10×(50−10)＝400 J、10×(30−50)＝−200 J，合計 200 J，選 A。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先辨認所求物理量",
+            "text": "題目問作功，單位是 J。利用電位差乘電荷，C×V＝J。3 秒可用來求平均功率，此題只需電荷與電位差。"
+          },
+          {
+            "title": "用終點減起點保留符號",
+            "text": "第一段升高 40 V，所需作功為 400 J。第二段降低 20 V，所需作功為 −200 J，表示這段的電位能下降。"
+          },
+          {
+            "title": "加總並對照選項",
+            "text": "總功 400−200＝200 J，選 A。中間的 50 V 在兩段電位差相加時抵消，也可直接算 10×(30−10)。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-27",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 27,
+    "page": "5",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 5,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-27",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 27,
+      "year": 104,
+      "page": "5",
+      "stem": "某裝置的電源電池為 1.5 V，可使用能量為 5400 J。該裝置之工作與待機模式所需電流分別為 19 mA 與 200 μA，若設定每小時工作 10 分鐘，待機 50 分鐘，則該裝置約可使用多少小時？",
+      "options": [
+        "150",
+        "200",
+        "300",
+        "375"
+      ],
+      "answer": 2,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 5 頁第 27 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "每小時消耗能量為 1.5[0.019×600＋0.0002×3000]＝18 J。以可用能量 5400 J 除以每小時 18 J，得 300 小時，選 C。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "統一電流和時間的單位",
+            "text": "工作電流 19 mA＝0.019 A，待機電流 200 μA＝0.0002 A。每小時工作 600 秒、待機 3000 秒。"
+          },
+          {
+            "title": "算一小時的耗能",
+            "text": "用 E＝VIt 分別計算。工作時耗 1.5×0.019×600＝17.1 J，待機時耗 1.5×0.0002×3000＝0.9 J，合計 18 J。"
+          },
+          {
+            "title": "用總能量除以每小時耗能",
+            "text": "5400 J÷18 J/小時＝300 小時，選 C。待機電流雖小，仍應計入 50 分鐘的耗能。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-28",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 28,
+    "page": "5",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 5,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-28",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 28,
+      "year": 104,
+      "page": "5",
+      "stem": "將長度為 100 公尺且電阻為 1 Ω 的某金屬導體，在維持體積不變情況下，均勻拉長後的電阻變為 9 Ω，則拉長後該金屬導體長度為多少公尺？",
+      "options": [
+        "200",
+        "300",
+        "600",
+        "900"
+      ],
+      "answer": 1,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 5 頁第 28 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "同材料電阻率 ρ 不變。體積 AL 固定，截面積與長度成反比，故 R＝ρL/A 與 L² 成正比。R₂/R₁＝9，所以 L₂/L₁＝3，L₂＝300 m，選 B。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "寫出電阻與尺寸的關係",
+            "text": "均勻導體的電阻 R＝ρL/A，其中 L 是長度，A 是截面積，ρ 是材料的電阻率。題中只改變尺寸，按 ρ 固定計算。"
+          },
+          {
+            "title": "使用體積不變的條件",
+            "text": "導體體積是 AL。若長度變為 k 倍，截面積就變為原來的 1/k。這兩項都使電阻增加，合起來成為原來的 k² 倍。"
+          },
+          {
+            "title": "由阻值求長度倍數",
+            "text": "電阻從 1 Ω 增為 9 Ω，故 k²＝9，正倍數 k＝3。長度從 100 m 變為 300 m，選 B。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-29",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 29,
+    "page": "5",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 5,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-29",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 29,
+      "year": 104,
+      "page": "5",
+      "stem": "將電阻值分別為 2 Ω、3 Ω 及 4 Ω 的三個電阻串聯後，接於 E 伏特的直流電源，若 2 Ω 電阻消耗功率為 18 W，則 E 值為何？",
+      "options": [
+        "18",
+        "27",
+        "32",
+        "36"
+      ],
+      "answer": 1,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 5 頁第 29 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "由 2 Ω 電阻的功率 P＝I²R，得 I＝√(18/2)＝3 A。三電阻串聯總阻值為 2＋3＋4＝9 Ω，電源 E＝3×9＝27 V，選 B。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "用已知的支路功率找電流",
+            "text": "2 Ω 元件的功率是 18 W，使用 P＝I²R，可由這一顆的功率反求電流大小。I＝√(18 W/2 Ω)＝3 A。"
+          },
+          {
+            "title": "找出電源所見的總阻值",
+            "text": "三顆串聯只形成一條電流路徑，因此每顆都流過 3 A。串聯阻值直接相加，得到 9 Ω。"
+          },
+          {
+            "title": "算總電壓",
+            "text": "用 E＝IR_total 得 3×9＝27 V，選 B。若分別算各顆壓降，也會得到 6＋9＋12＝27 V。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-30",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 30,
+    "page": "5",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 5,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-30",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 30,
+      "year": 104,
+      "page": "5",
+      "stem": "如圖（九）所示之電路，當電壓 V₁＝10 V 時，則電流 I 約為多少安培？",
+      "options": [
+        "1",
+        "5",
+        "8",
+        "10"
+      ],
+      "answer": 1,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 5 頁第 30 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-104-04-1-30.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "上方 2 Ω 的右端比左端高 10 V，故 5 A 從右流入左上節點。左上節點滿足 I₁＋5＝4＋2，得 I₁＝1 A。對四個節點整體列電流守恆，1＋7＋3＋I＝4＋1＋6＋5，得 I＝5 A，選 B。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "從標示極性決定支路方向",
+            "text": "V₁ 標成右正左負，因此上方 2 Ω 的電流從右往左。依歐姆定律，其大小是 10 V÷2 Ω＝5 A。"
+          },
+          {
+            "title": "在左上節點求 I₁",
+            "text": "箭頭 I₁ 和來自右方的 5 A 流入，左方 4 A 和下方 2 A 流出。因此 I₁＋5＝4＋2，得到 I₁＝1 A。"
+          },
+          {
+            "title": "把四個節點一起看",
+            "text": "框住題圖的四角節點，所有內部電阻支路的電流在加總時互相抵消。外部流入為 I₁、7 A、3 A 和 I，外部流出為 4 A、1 A、6 A、5 A。"
+          },
+          {
+            "title": "計算所求的箭頭電流",
+            "text": "外部流入與流出相等，故 1＋7＋3＋I＝16 A，得 I＝5 A，方向與圖示相同，選 B。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-31",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 31,
+    "page": "5",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 5,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-31",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 31,
+      "year": 104,
+      "page": "5",
+      "stem": "如圖（十）所示之電路，若 I₂＝0 A，則 R 與 I₁ 分別為何？",
+      "options": [
+        "R＝3 Ω，I₁＝5 A",
+        "R＝3 Ω，I₁＝4 A",
+        "R＝6 Ω，I₁＝3 A",
+        "R＝6 Ω，I₁＝2 A"
+      ],
+      "answer": 2,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 5 頁第 31 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-104-04-1-31.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "中間 3 Ω 無電流，故上下兩中點等電位。電橋平衡時 4/R＝6/9，得 R＝6 Ω。兩路電阻為 4＋6＝10 Ω 和 6＋9＝15 Ω，並聯為 6 Ω，再串聯右側 4 Ω，I₁＝30/10＝3 A，選 C。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "由 I₂＝0 判斷分壓",
+            "text": "3 Ω 兩端壓差為 I₂×3＝0 V，上、下兩中點等電位。先暫略這條無電流的支路，上下兩路各自構成分壓。"
+          },
+          {
+            "title": "利用電橋平衡求 R",
+            "text": "上路左右電阻是 4 Ω 與 R，下路是 6 Ω 與 9 Ω。中點相同表示左、右分壓比例相同，所以 4/R＝6/9，解得 R＝6 Ω。"
+          },
+          {
+            "title": "化簡整個回路",
+            "text": "電橋上路為 10 Ω、下路為 15 Ω，並聯得 10×15/(10＋15)＝6 Ω。右側 4 Ω 是回到電源的共同支路，須與電橋等效串聯。"
+          },
+          {
+            "title": "求電源電流",
+            "text": "總阻值為 10 Ω，電源為 30 V，所以 I₁＝3 A，選 C。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-32",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 32,
+    "page": "6",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 6,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-32",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 32,
+      "year": 104,
+      "page": "6",
+      "stem": "如圖（十一）所示之電路，由 a、b 兩端往左看入之諾頓等效電流約為多少安培？",
+      "options": [
+        "0.8",
+        "1.2",
+        "2.4",
+        "3.2"
+      ],
+      "answer": 2,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 6 頁第 32 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-104-04-1-32.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "把 R_L 取下，將 a、b 短接。從 V_c 向外列電流式 (V_c−18)/6＋V_c/3＋V_c/3＝3，解得 V_c＝7.2 V。右側 3 Ω 電流為 7.2/3＝2.4 A，等於端點短路電流，選 C。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "把所求換成短路電流",
+            "text": "諾頓電流是負載端的短路電流。移開 R_L 並短接 a、b，以底線為 0 V，右側 3 Ω 的下游就接到 0 V。"
+          },
+          {
+            "title": "從 V_c 節點列方程",
+            "text": "3 A 電流源向 V_c 注入。流出的三路分別是通往 18 V 節點的 (V_c−18)/6、中央 3 Ω 的 V_c/3、右側 3 Ω 的 V_c/3。"
+          },
+          {
+            "title": "解出 V_c 並取右支路",
+            "text": "移項得 (1/6＋1/3＋1/3)V_c＝6 A，所以 V_c＝7.2 V。右側 3 Ω 的 2.4 A 從 a 經短路流到 b，選 C。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-33",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 33,
+    "page": "6",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 6,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-33",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 33,
+      "year": 104,
+      "page": "6",
+      "stem": "承接上題，若 V_c＝9 V，則 R_L 約為多少歐姆？（與第 32 題共用圖（十一）。）",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 6 頁第 33 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-104-04-1-32.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "接回 R_L 時，左支路由 18 V 經 6 Ω 注入 (18−9)/6＝1.5 A，另有 3 A 電流源注入，中央 3 Ω 向下流 9/3＝3 A。右側串聯支路得 1.5 A，總阻值為 9/1.5＝6 Ω，所以 R_L＝6−3＝3 Ω，選 C。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認本題的負載接法",
+            "text": "本題用共用圖的原接線，右側 3 Ω 與 R_L 串聯。題目給 V_c＝9 V，直接以此電壓算各支路電流。"
+          },
+          {
+            "title": "求流入與向下分流的電流",
+            "text": "左側從 18 V 流向 9 V 的電流是 (18−9)/6＝1.5 A，加上電流源 3 A 共 4.5 A。中央 3 Ω 向下流 9/3＝3 A。"
+          },
+          {
+            "title": "用剩餘電流求負載",
+            "text": "右路電流為 4.5−3＝1.5 A。右路跨 9 V，串聯總阻值 9/1.5＝6 Ω，扣掉已知的 3 Ω，得 R_L＝3 Ω，選 C。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-34",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 34,
+    "page": "6",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 6,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-34",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 34,
+      "year": 104,
+      "page": "6",
+      "stem": "如圖（十二）所示之電路，若 b 為參考節點，則下列節點方程式組何者正確？",
+      "options": [
+        "0.7V₁−0.25V₂＝15；−0.25V₁＋0.95V₂＝17",
+        "0.7V₁＋0.25V₂＝15；0.25V₁＋0.95V₂＝17",
+        "0.25V₁−0.7V₂＝15；−0.95V₁＋0.25V₂＝17",
+        "0.7V₁−0.25V₂＝17；−0.25V₁＋0.95V₂＝15"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 6 頁第 34 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-104-04-1-34.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "取 b 為 0 V，兩電源上端各為 60 V、10 V。V₁ 點有 (V₁−60)/4＋(V₁−V₂)/4＋V₁/5＝0。V₂ 點有 (V₂−60)/5＋(V₂−V₁)/4＋(V₂−10)/2＝0。整理為 0.7V₁−0.25V₂＝15、−0.25V₁＋0.95V₂＝17，選 A。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "標出參考點與已知電位",
+            "text": "把 b 當作 0 V。兩個理想電壓源均是上端為正，因此左側已知節點是 60 V，右下 2 Ω 接到 10 V。"
+          },
+          {
+            "title": "在 V₁ 點逐一列電流",
+            "text": "以從節點流出為正，左方 4 Ω、右方 4 Ω、下方 5 Ω 的電流分別為 (V₁−60)/4、(V₁−V₂)/4、V₁/5。相加為零，整理得 0.7V₁−0.25V₂＝15。"
+          },
+          {
+            "title": "在 V₂ 點逐一列電流",
+            "text": "三路是上方 (V₂−60)/5、左方 (V₂−V₁)/4、下方 (V₂−10)/2。相加為零後，得 −0.25V₁＋0.95V₂＝17。"
+          },
+          {
+            "title": "檢查係數與常數",
+            "text": "同一方程中本節點係數為各支路電導之和，相鄰未知電位係數為 −1/4＝−0.25 S。右側常數依序為 60/4 和 60/5＋10/2，選 A。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-35",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 35,
+    "page": "6",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 6,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-35",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 35,
+      "year": 104,
+      "page": "6",
+      "stem": "電容器 X 的電容值為 60 μF，耐壓 250 V。若電容器 X 和另一電容器 Y 串聯後，其總電容值為 20 μF，總耐壓為 300 V，則電容器 Y 的電容值和耐壓分別為何？",
+      "options": [
+        "（60 μF，150 V）",
+        "（60 μF，200 V）",
+        "（30 μF，150 V）",
+        "（30 μF，200 V）"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 6 頁第 35 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "串聯 1/20＝1/60＋1/C_Y，得 C_Y＝30 μF。串聯電荷相同，總電壓 300 V 時 Q＝20 μF×300 V＝6000 μC。因此 V_X＝100 V，低於 250 V，V_Y＝200 V，總耐壓由 Y 的 200 V 額定值決定，選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先由串聯等效求未知電容",
+            "text": "以 μF 為單位寫 1/C_Y＝1/20−1/60＝1/30，故 Y 的電容量為 30 μF。"
+          },
+          {
+            "title": "用串聯電荷求分壓",
+            "text": "按題目的理想串聯模型，兩顆電荷量相同。總電壓 300 V 時，Q＝C_eq V＝6000 μC。由 V＝Q/C，X 分到 100 V，Y 分到 200 V。"
+          },
+          {
+            "title": "判斷哪一顆先達耐壓",
+            "text": "總壓 300 V 時，X 的 100 V 仍低於其額定 250 V，因此此時達到限制的是 Y，耐壓為 200 V。答案為 30 μF、200 V，選 D。各顆的額定耐壓不能直接相加來推得實際總耐壓。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-36",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 36,
+    "page": "6",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 6,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-36",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 36,
+      "year": 104,
+      "page": "6",
+      "stem": "某電感值為 0.5 H 的線圈，若通過 4 A 電流可產生 0.01 韋柏（Wb）磁通，則該線圈的匝數與儲存磁能分別為何？",
+      "options": [
+        "200 匝，4 焦耳",
+        "200 匝，2 焦耳",
+        "100 匝，4 焦耳",
+        "100 匝，2 焦耳"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 6 頁第 36 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "由 L＝NΦ/I，N＝LI/Φ＝0.5×4/0.01＝200 匝。磁能 W＝½LI²＝½×0.5×4²＝4 J，選 (A)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先從磁通鏈換算匝數",
+            "text": "0.01 Wb 是每匝鏈結的磁通 Φ，N 匝的磁通鏈為 NΦ。自感 L 等於磁通鏈除以電流，所以 NΦ＝LI。"
+          },
+          {
+            "title": "代入三個已知量",
+            "text": "以 0.5 H×4 A 得磁通鏈 2 Wb·匝，再除以 0.01 Wb，求得匝數 200。"
+          },
+          {
+            "title": "獨立算出磁能並核對",
+            "text": "磁能公式的電流項是 I²。代入 ½×0.5×16 得 4 J，搭配 200 匝選 (A)。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-37",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 37,
+    "page": "6",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 6,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-37",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 37,
+      "year": 104,
+      "page": "6",
+      "stem": "匝數分別為 500 匝和 1000 匝的 X 線圈與 Y 線圈，若 X 線圈通過 5 A 電流時，產生 4×10⁻⁴ Wb 磁通量，其中 90% 交鏈至 Y 線圈，則 X 線圈自感 L 及兩線圈互感 M 分別為何？",
+      "options": [
+        "L＝72 mH，M＝40 mH",
+        "L＝70 mH，M＝40 mH",
+        "L＝40 mH，M＝70 mH",
+        "L＝40 mH，M＝72 mH"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 6 頁第 37 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "X 自感 L＝500×4×10⁻⁴/5＝0.04 H＝40 mH。交鏈 Y 的磁通為 0.9×4×10⁻⁴＝3.6×10⁻⁴ Wb，因此 M＝1000×3.6×10⁻⁴/5＝0.072 H＝72 mH，選 (D)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認產生磁通的線圈",
+            "text": "電流流經 X 線圈，分母都用 5 A。求自感時，分子使用 X 的匝數和自身產生的全部磁通。"
+          },
+          {
+            "title": "先求 X 的自感",
+            "text": "X 的磁通鏈為 500×4×10⁻⁴＝0.2 Wb·匝，除以 5 A 得 0.04 H＝40 mH。"
+          },
+          {
+            "title": "用實際交鏈磁通求互感",
+            "text": "Y 的每匝只鏈結 X 所生磁通的 90%，即 3.6×10⁻⁴ Wb。Y 有 1000 匝，故互感為 1000×3.6×10⁻⁴/5＝0.072 H。"
+          },
+          {
+            "title": "換成毫亨利比對",
+            "text": "0.072 H＝72 mH。自感與互感分別為 40、72 mH，選 (D)。"
+          }
+        ]
+      }
+    }
   }
 ]
