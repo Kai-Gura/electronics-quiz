@@ -18603,5 +18603,483 @@
         ]
       }
     }
+  },
+  {
+    "originalId": "ch11-latest-102-1",
+    "originalChapter": 11,
+    "year": 102,
+    "exam": "04-1",
+    "questionNumber": 1,
+    "page": "2",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEucGRm",
+      "printedPage": 2,
+      "sectionPage": 2,
+      "section": "第一部份：基本電學（第 1 至 25 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-102-1",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 1,
+      "year": 102,
+      "page": "2",
+      "stem": "將 2 庫倫的正電荷從電位 20 V 處移至 100 V 處，需花費 10 秒的時間，則其平均功率大小為何？",
+      "options": [
+        "32 W",
+        "20 W",
+        "18 W",
+        "16 W"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "102 年統測 04-1 原卷第 2 頁第 1 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "正電荷的電位能增加 qΔV＝2×(100−20)＝160 J。花費 10 秒，平均功率大小為 160/10＝16 W，選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "算出端點電位差",
+            "text": "終點 100 V 減起點 20 V，得 80 V。移動的是正電荷，所以升高電位代表電位能增加。"
+          },
+          {
+            "title": "把電位差換成作功",
+            "text": "電位差是每庫倫的能量差。對 2 C，W＝qΔV＝2×80＝160 J。"
+          },
+          {
+            "title": "求平均功率",
+            "text": "用總作功除以時間，P_avg＝160 J/10 s＝16 W，選 D。使用終點的 100 V 直接計算會漏掉起點電位。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-102-2",
+    "originalChapter": 11,
+    "year": 102,
+    "exam": "04-1",
+    "questionNumber": 2,
+    "page": "2",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEucGRm",
+      "printedPage": 2,
+      "sectionPage": 2,
+      "section": "第一部份：基本電學（第 1 至 25 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-102-2",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 2,
+      "year": 102,
+      "page": "2",
+      "stem": "某蓄電池內部電量原蓄有 200 庫倫，以 5 分鐘的時間將其充電至 800 庫倫，則其平均充電電流大小為何？",
+      "options": [
+        "8 A",
+        "6 A",
+        "4 A",
+        "2 A"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "102 年統測 04-1 原卷第 2 頁第 2 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "淨充入電荷為 ΔQ＝800−200＝600 C。5 分鐘＝300 s，平均充電電流 I_avg＝ΔQ/Δt＝600/300＝2 A，選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先扣除原有電荷",
+            "text": "起初已有 200 C，充完總量是 800 C。充電過程增加的電荷為 600 C。"
+          },
+          {
+            "title": "用秒作為時間單位",
+            "text": "安培等於庫倫每秒，故把 5 分鐘換成 5×60＝300 秒。"
+          },
+          {
+            "title": "求平均電流",
+            "text": "600 C÷300 s＝2 A，選 D。平均電流只需總增量和總時間。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-102-11",
+    "originalChapter": 11,
+    "year": 102,
+    "exam": "04-1",
+    "questionNumber": 11,
+    "page": "3",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEucGRm",
+      "printedPage": 3,
+      "sectionPage": 2,
+      "section": "第一部份：基本電學（第 1 至 25 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-102-11",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 11,
+      "year": 102,
+      "page": "3",
+      "stem": "有一 10 Ω 電阻串聯一個 100 μF 電容後接上 100 V 直流電壓，求電路穩態時，電容儲存的電量與能量分別為何？",
+      "options": [
+        "0.01 C，0.5 J",
+        "0.01 C，1 J",
+        "0.1 C，0.5 J",
+        "0.1 C，1 J"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "102 年統測 04-1 原卷第 3 頁第 11 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "直流穩態時電容電流為 0，電阻壓降為 0，因此電容兩端電壓為 100 V。C＝100 μF＝10⁻⁴ F，電量 Q＝CV＝10⁻² C，能量 W＝½CV²＝0.5 J，選 (A)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "判斷穩態電壓",
+            "text": "題目問接上直流電源很久後的狀態。電容電壓固定時，充電電流降到零，串聯的 10 Ω 電阻也就沒有壓降。由迴路電壓定律，100 V 全部落在電容兩端。"
+          },
+          {
+            "title": "換算電容並求電量",
+            "text": "μ 代表 10⁻⁶，電容量 100 μF＝100×10⁻⁶ F＝10⁻⁴ F。使用 Q＝CV，代入得到 10⁻⁴×100＝0.01 C。式中的 C 表電容量，結果的單位 C 表庫倫。"
+          },
+          {
+            "title": "求充電後的能量",
+            "text": "電壓隨充電由零升高，儲能公式是 W＝½CV²。代入 ½×10⁻⁴×100²＝0.5 J。"
+          },
+          {
+            "title": "依兩項結果選答案",
+            "text": "電量 0.01 C 先排除 (C)、(D)，能量 0.5 J 確認選 (A)。若把能量算成 QV，會漏掉 ½ 而得到 (B)。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-102-12",
+    "originalChapter": 11,
+    "year": 102,
+    "exam": "04-1",
+    "questionNumber": 12,
+    "page": "3",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEucGRm",
+      "printedPage": 3,
+      "sectionPage": 2,
+      "section": "第一部份：基本電學（第 1 至 25 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-102-12",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 12,
+      "year": 102,
+      "page": "3",
+      "stem": "有耦合的兩線圈，線圈 1 與線圈 2 之匝數分別是 100 匝及 200 匝，線圈 1 加入 5 安培電流產生 5 毫韋伯磁通，其中有 4 毫韋伯磁通與線圈 2 交鏈，請問此兩線圈的耦合係數及線圈 2 的自感量分別為何？",
+      "options": [
+        "0.4，0.8 H",
+        "0.8，0.4 H",
+        "0.6，0.5 H",
+        "0.5，0.6 H"
+      ],
+      "answer": 1,
+      "explanation": "",
+      "source": "102 年統測 04-1 原卷第 3 頁第 12 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "依題設的耦合磁通比例，K＝4/5＝0.8。L₁＝100×5×10⁻³/5＝0.1 H，M＝200×4×10⁻³/5＝0.16 H。由 M＝K√(L₁L₂) 得 L₂＝(0.16/0.8)²/0.1＝0.4 H，選 (B)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "區分總磁通與交鏈磁通",
+            "text": "線圈 1 產生 5 mWb，其中 4 mWb 鏈結線圈 2。依題設用交鏈比例得 K＝4/5＝0.8，K 無單位。"
+          },
+          {
+            "title": "分別算自感與互感",
+            "text": "自感用線圈 1 自己的匝數與總磁通，相除得 L₁＝100×0.005/5＝0.1 H。互感用接收線圈的 200 匝及交鏈磁通，得 M＝200×0.004/5＝0.16 H。"
+          },
+          {
+            "title": "由耦合關係反推 L₂",
+            "text": "M/K＝√(L₁L₂)＝0.2 H。先平方再除以 L₁，得 0.04/0.1＝0.4 H，搭配 K＝0.8 選 (B)。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-102-13",
+    "originalChapter": 11,
+    "year": 102,
+    "exam": "04-1",
+    "questionNumber": 13,
+    "page": "3",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEucGRm",
+      "printedPage": 3,
+      "sectionPage": 2,
+      "section": "第一部份：基本電學（第 1 至 25 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-102-13",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 13,
+      "year": 102,
+      "page": "3",
+      "stem": "有一磁路之導磁係數 μ＝5×10⁻³ H／m，磁路的截面積為 0.08 m²，磁路的長度為 1 m，請問此磁路之磁阻為何？",
+      "options": [
+        "12500 安匝／韋伯",
+        "2500 安匝／韋伯",
+        "1250 安匝／韋伯",
+        "250 安匝／韋伯"
+      ],
+      "answer": 1,
+      "explanation": "",
+      "source": "102 年統測 04-1 原卷第 3 頁第 13 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "均勻磁路的磁阻 ℛ＝ℓ/(μA)＝1/[(5×10⁻³)×0.08]＝1/(4×10⁻⁴)＝2500 安匝／韋伯，選 (B)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "判斷哪個量在分子",
+            "text": "磁路愈長，磁阻愈大。截面愈寬或導磁係數愈高，磁阻愈小，所以長度 ℓ 在分子，導磁係數 μ 和面積 A 在分母。"
+          },
+          {
+            "title": "用公尺制直接代入",
+            "text": "題給長度 1 m、面積 0.08 m²、導磁係數 0.005 H/m。分母為 0.005×0.08＝0.0004 H·m。"
+          },
+          {
+            "title": "計算並核對單位",
+            "text": "1/0.0004＝2500。m 除以 H·m 得 H⁻¹，也就是安匝／韋伯，選 (B)。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-102-14",
+    "originalChapter": 11,
+    "year": 102,
+    "exam": "04-1",
+    "questionNumber": 14,
+    "page": "3",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEucGRm",
+      "printedPage": 3,
+      "sectionPage": 2,
+      "section": "第一部份：基本電學（第 1 至 25 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-102-14",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 14,
+      "year": 102,
+      "page": "3",
+      "stem": "如圖（八）所示，若電感在開關 S 閉合前已無儲能，且開關 S 在時間 t＝0 時閉合，請問在 t＝0⁺ 時電感兩端的電壓及穩態時流過電感的電流大小為何？",
+      "options": [
+        "0 V，2 A",
+        "50 V，2 A",
+        "0 V，1 A",
+        "50 V，1 A"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "102 年統測 04-1 原卷第 3 頁第 14 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-102-04-1-14.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "閉合瞬間 i_L 維持 0 A，電感支路等效開路。兩個 100 Ω 電阻分壓，電感端電壓為 100×100/(100＋100)＝50 V。穩態時電感等效短路，並聯的 100 Ω 無電流，電感電流為 100 V/100 Ω＝1 A，選 (D)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "找出兩個要計算的時刻",
+            "text": "題目先問閉合瞬間的電感電壓，再問直流穩態的電感電流。圖中電感和右側的 100 Ω 電阻接在同一對節點。"
+          },
+          {
+            "title": "由初始電流求初始電壓",
+            "text": "電感無儲能，閉合瞬間電流仍為 0 A。此時沿電阻回路流動的電流為 100 V/(100＋100) Ω＝0.5 A。並聯電阻的電壓是 0.5 A×100 Ω＝50 V，也就是電感的電壓。"
+          },
+          {
+            "title": "重新畫出穩態通路",
+            "text": "電流恆定時電感電壓為 0，電感相當於導線。右側的 100 Ω 被這條導線旁路，電源電流經上方 100 Ω 及電感返回，大小為 1 A。"
+          },
+          {
+            "title": "核對選項",
+            "text": "初值 50 V 排除 (A)、(C)，終值 1 A 排除 (B)，選 (D)。電感電流不能突然改變，電感端電壓可以在切換後立刻改變。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-102-23",
+    "originalChapter": 11,
+    "year": 102,
+    "exam": "04-1",
+    "questionNumber": 23,
+    "page": "5",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEucGRm",
+      "printedPage": 5,
+      "sectionPage": 2,
+      "section": "第一部份：基本電學（第 1 至 25 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-102-23",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 23,
+      "year": 102,
+      "page": "5",
+      "stem": "有一 RLC 串聯電路，若電源電壓有效值 V＝110 V、R＝5 Ω、L＝40 mH、C＝100 μF，試求電路諧振時，電容器兩端的電壓為多少？",
+      "options": [
+        "440 V",
+        "220 V",
+        "110 V",
+        "55 V"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "102 年統測 04-1 原卷第 5 頁第 23 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "串聯諧振時總阻抗只剩 5 Ω，電流有效值為 22 A。諧振容抗 X_C＝√(L／C)＝√(0.04／0.0001)＝20 Ω，故電容端電壓為 22×20＝440 V，選 (A)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先辨認諧振時的總阻抗",
+            "text": "R、L、C 串聯且處於諧振，X_L＝X_C，兩項阻抗的虛部互相抵消，只剩電阻 5 Ω。用電源的有效值算電流，110／5＝22 A。"
+          },
+          {
+            "title": "求元件本身的容抗",
+            "text": "在 ω₀＝1／√(LC) 時，X_C＝1／(ω₀C)＝√(L／C)。把 40 mH 及 100 μF 換成 0.04 H、0.0001 F，得 20 Ω。"
+          },
+          {
+            "title": "計算電容端電壓",
+            "text": "電容也流過 22 A，有效電壓為 22×20＝440 V，選 (A)。電感與電容各有壓降，兩者相位相反，所以個別壓降可以大於電源電壓。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-102-24",
+    "originalChapter": 11,
+    "year": 102,
+    "exam": "04-1",
+    "questionNumber": 24,
+    "page": "5",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEucGRm",
+      "printedPage": 5,
+      "sectionPage": 2,
+      "section": "第一部份：基本電學（第 1 至 25 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-102-24",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 24,
+      "year": 102,
+      "page": "5",
+      "stem": "有一 RLC 並聯電路，若電源電壓有效值 V＝110 V、R＝100 Ω、L＝40 mH、C＝1 μF，當電路諧振時，請問下列敘述何者錯誤？",
+      "options": [
+        "諧振角頻率 ω₀＝5000 rad/s，功率因數 PF＝1",
+        "電源電流 I₀＝1.1 A，平均功率 P₀＝121 W",
+        "流經電感器的電流 I_L0＝0.55 A，流經電容器的電流 I_C0＝0.55 A",
+        "品質因數 Q＝5，頻帶寬度 BW＝159.2 Hz"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "102 年統測 04-1 原卷第 5 頁第 24 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "ω₀＝1／√(LC)＝5000 rad/s。兩無功支路在諧振時相消，故 PF＝1、I₀＝1.1 A、P₀＝121 W。感抗與容抗皆為 200 Ω，兩支路電流皆為 0.55 A。Q＝R／X_L＝0.5，BW＝1／(2πRC)≈1592 Hz，錯誤的是 (D)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先驗算諧振角頻率與功率因數",
+            "text": "代入 L＝0.04 H、C＝10⁻⁶ F 求 ω₀＝5000 rad/s。並聯的電感、電容電納在諧振點抵消，總電流與電壓同相，故 (A) 正確。"
+          },
+          {
+            "title": "求電源電流與平均功率",
+            "text": "相消之後，電源只需供應電阻支路的 110／100＝1.1 A。平均功率為 110²／100＝121 W，(B) 正確。"
+          },
+          {
+            "title": "算兩個無功支路",
+            "text": "X_L＝5000×0.04＝200 Ω，X_C＝1／(5000×10⁻⁶)＝200 Ω。同一端電壓下，各支路的電流都是 110／200＝0.55 A，(C) 正確。"
+          },
+          {
+            "title": "檢查 Q 與頻寬",
+            "text": "並聯品質因數為 Q＝R／X_L＝0.5。頻寬 BW＝f₀／Q＝(5000／2π)／0.5≈1592 Hz，因此 (D) 錯。"
+          }
+        ]
+      }
+    }
   }
 ]

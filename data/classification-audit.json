@@ -1160,12 +1160,77 @@
         "answerUrl": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTItc3RhbmRhcmQucGRm"
       },
       "chapterEvidence": "施密特觸發器與積分器構成的方波及三角波振盪器"
+    },
+    {
+      "originalId": "ch11-theory-05",
+      "originalChapter": 11,
+      "year": 102,
+      "exam": "04-1",
+      "questionNumber": 48,
+      "page": "11-59",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEucGRm",
+        "printedPage": 10,
+        "sectionPage": 5,
+        "section": "第二部份：電子學（第 26 至 50 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "哈特萊與考畢子 LC 振盪器辨識"
+    },
+    {
+      "originalId": "ch11-theory-06",
+      "originalChapter": 11,
+      "year": 102,
+      "exam": "04-1",
+      "questionNumber": 49,
+      "page": "11-59",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEucGRm",
+        "printedPage": 10,
+        "sectionPage": 5,
+        "section": "第二部份：電子學（第 26 至 50 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "施密特觸發器的正負飽和與切換電壓"
+    },
+    {
+      "originalId": "ch11-theory-07",
+      "originalChapter": 11,
+      "year": 102,
+      "exam": "04-1",
+      "questionNumber": 50,
+      "page": "11-60",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEucGRm",
+        "printedPage": 10,
+        "sectionPage": 5,
+        "section": "第二部份：電子學（第 26 至 50 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "555 單穩態多諧振盪器的觸發與輸出"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 137 道",
+      "scope": "第十一章其餘 126 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
+    },
+    {
+      "scope": "第十一章其餘 5 道 102 年統測題",
+      "reason": "納入第十一章待稽核總數。續核 03-2 第 22、23、36 題及 04-2 第 31、37 題。",
+      "originalIds": [
+        "ch11-latest-102-04-2-31",
+        "ch11-latest-102-03-2-22",
+        "ch11-latest-102-03-2-23",
+        "ch11-latest-102-04-2-37",
+        "ch11-latest-102-03-2-36"
+      ]
     },
     {
       "scope": "第一至第十章",
