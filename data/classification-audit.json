@@ -1469,11 +1469,139 @@
         "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/100_2y/downloader.php?obj=MTAwLTJ5LTAxLTEtc3RhbmRhcmQucGRm"
       },
       "chapterEvidence": "電容分壓式考畢子振盪器"
+    },
+    {
+      "originalId": "ch11-latest-99-04-1-34",
+      "originalChapter": 11,
+      "year": 99,
+      "exam": "04-1",
+      "questionNumber": 34,
+      "page": "6",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMS5wZGY=",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMS1zdGFuZGFyZC5wZGY=",
+        "sectionPage": 5,
+        "section": "第二部份：電子學（第 26 至 50 題）"
+      },
+      "chapterEvidence": "JFET 共源級與三節 RC 移相振盪器的迴路增益"
+    },
+    {
+      "originalId": "ch11-latest-99-04-1-42",
+      "originalChapter": 11,
+      "year": 99,
+      "exam": "04-1",
+      "questionNumber": 42,
+      "page": "7",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMS5wZGY=",
+        "printedPage": 7,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMS1zdGFuZGFyZC5wZGY=",
+        "sectionPage": 5,
+        "section": "第二部份：電子學（第 26 至 50 題）"
+      },
+      "chapterEvidence": "正回授比較器的飽和狀態判斷"
+    },
+    {
+      "originalId": "ch11-latest-99-04-1-50",
+      "originalChapter": 11,
+      "year": 99,
+      "exam": "04-1",
+      "questionNumber": 50,
+      "page": "8",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMS5wZGY=",
+        "printedPage": 8,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMS1zdGFuZGFyZC5wZGY=",
+        "sectionPage": 5,
+        "section": "第二部份：電子學（第 26 至 50 題）"
+      },
+      "chapterEvidence": "運算放大器鬆弛振盪器的門檻及電容波形"
+    },
+    {
+      "originalId": "ch11-latest-99-03-2-27",
+      "originalChapter": 11,
+      "year": 99,
+      "exam": "03-2",
+      "questionNumber": 27,
+      "page": "5",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDMtMi5wZGY=",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDMtMi1zdGFuZGFyZC5wZGY=",
+        "section": "卷首列有電子學實習，依題型核對",
+        "note": "卷首與公告答案列有電子學實習，原卷無逐科分段標題。第 26、27 題考運算放大器，第 28 題起轉為電阻額定值、RL 暫態實驗及配線等基本電學實習內容。"
+      },
+      "chapterEvidence": "施密特觸發器的遲滯寬度"
+    },
+    {
+      "originalId": "ch11-latest-99-04-2-28",
+      "originalChapter": 11,
+      "year": 99,
+      "exam": "04-2",
+      "questionNumber": 28,
+      "page": "6",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMi5wZGY=",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMi1zdGFuZGFyZC5wZGY=",
+        "section": "卷首列有電子學實習，依題型核對",
+        "note": "卷首與公告答案列有電子學實習，原卷無逐科分段標題。第 21 至 30 題涵蓋二極體、電晶體放大器及振盪電路，第 28 題依無穩態多諧振盪器及前後題型判定。"
+      },
+      "chapterEvidence": "無穩態多諧振盪器的自行起振條件"
+    },
+    {
+      "originalId": "ch11-latest-99-2y-02-1-19",
+      "originalChapter": 11,
+      "year": 99,
+      "exam": "2y-02-1",
+      "questionNumber": 19,
+      "page": "4",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/099_2y/downloader.php?obj=OTktMnktMDItMS5wZGY=",
+        "printedPage": 4,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/099_2y/downloader.php?obj=OTktMnktMDItMS1zdGFuZGFyZC5wZGY=",
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 20 題）",
+        "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/099_2y/downloader.php?obj=OTktMnktMDEtMS1zdGFuZGFyZC5wZGY="
+      },
+      "chapterEvidence": "反相施密特觸發器的遲滯區與輸出"
+    },
+    {
+      "originalId": "ch11-latest-99-2y-02-1-20",
+      "originalChapter": 11,
+      "year": 99,
+      "exam": "2y-02-1",
+      "questionNumber": 20,
+      "page": "4",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/099_2y/downloader.php?obj=OTktMnktMDItMS5wZGY=",
+        "printedPage": 4,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/099_2y/downloader.php?obj=OTktMnktMDItMS1zdGFuZGFyZC5wZGY=",
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 20 題）",
+        "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/099_2y/downloader.php?obj=OTktMnktMDEtMS1zdGFuZGFyZC5wZGY="
+      },
+      "chapterEvidence": "與第 19 題共用圖（七），依輸入跨越門檻判斷穩態輸出"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 109 道",
+      "scope": "第十一章其餘 102 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
     },
     {
