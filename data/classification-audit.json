@@ -1669,12 +1669,155 @@
         "note": "卷首及公告答案列有電子學實習，原卷未逐科標出分段。第 24 至 27 題考運算放大器應用，第 28 題起轉為電容標示、電阻串並聯及 RL 暫態等基本電學實習內容。"
       },
       "chapterEvidence": "比較四個原卷電路選項，辨識韋恩電橋回授網路"
+    },
+    {
+      "originalId": "ch11-latest-97-03-1-29",
+      "originalChapter": 11,
+      "year": 97,
+      "exam": "03-1",
+      "questionNumber": 29,
+      "page": "5",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS5wZGY=",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS1zdGFuZGFyZC5wZGY=",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首及公告答案列有電子學。原卷未逐科標出分段，第 25 題考供電線制，第 26 題起為半導體、放大及電子電路題。依實際內容與相鄰題型核對。"
+      },
+      "chapterEvidence": "施密特觸發器的遲滯寬度"
+    },
+    {
+      "originalId": "ch11-latest-97-03-1-30",
+      "originalChapter": 11,
+      "year": 97,
+      "exam": "03-1",
+      "questionNumber": 30,
+      "page": "5",
+      "subject": "電子學",
+      "decision": "移至第二章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS5wZGY=",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS1zdGFuZGFyZC5wZGY=",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首及公告答案列有電子學。原卷未逐科標出分段，第 25 題考供電線制，第 26 題起為半導體、放大及電子電路題。依實際內容與相鄰題型核對。"
+      },
+      "chapterEvidence": "LM317 直流穩壓器的輸出，對應第二章直流電源與穩壓",
+      "targetChapter": 2
+    },
+    {
+      "originalId": "ch11-latest-97-03-1-43",
+      "originalChapter": 11,
+      "year": 97,
+      "exam": "03-1",
+      "questionNumber": 43,
+      "page": "7",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS5wZGY=",
+        "printedPage": 7,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS1zdGFuZGFyZC5wZGY=",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首及公告答案列有電子學。原卷未逐科標出分段，第 25 題考供電線制，第 26 題起為半導體、放大及電子電路題。依實際內容與相鄰題型核對。"
+      },
+      "chapterEvidence": "運算放大器頻率選擇性回授與高頻增益"
+    },
+    {
+      "originalId": "ch11-latest-97-03-1-50",
+      "originalChapter": 11,
+      "year": 97,
+      "exam": "03-1",
+      "questionNumber": 50,
+      "page": "8",
+      "subject": "電子學",
+      "decision": "移至第二章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS5wZGY=",
+        "printedPage": 8,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMS1zdGFuZGFyZC5wZGY=",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首及公告答案列有電子學。原卷未逐科標出分段，第 25 題考供電線制，第 26 題起為半導體、放大及電子電路題。依實際內容與相鄰題型核對。"
+      },
+      "chapterEvidence": "直流電源無載與滿載電壓調整率，對應第二章課本第 2-59 頁第 13 題的同一觀念",
+      "targetChapter": 2
+    },
+    {
+      "originalId": "ch11-latest-97-03-2-29",
+      "originalChapter": 11,
+      "year": 97,
+      "exam": "03-2",
+      "questionNumber": 29,
+      "page": "5",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMi5wZGY=",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMi1zdGFuZGFyZC5wZGY=",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首及公告答案使用「電子電路實習」名稱。原卷未逐科標出分段，第 20 題考並聯分激發電機，第 21 題起為二極體、電晶體、運算放大器及 IC 實驗等題。依實際電子電路內容核對。"
+      },
+      "chapterEvidence": "反相施密特觸發器的正回授結構"
+    },
+    {
+      "originalId": "ch11-latest-97-03-2-30",
+      "originalChapter": 11,
+      "year": 97,
+      "exam": "03-2",
+      "questionNumber": 30,
+      "page": "5",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMi5wZGY=",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMi1zdGFuZGFyZC5wZGY=",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首及公告答案使用「電子電路實習」名稱。原卷未逐科標出分段，第 20 題考並聯分激發電機，第 21 題起為二極體、電晶體、運算放大器及 IC 實驗等題。依實際電子電路內容核對。"
+      },
+      "chapterEvidence": "晶體振盪器的頻率穩定度"
+    },
+    {
+      "originalId": "ch11-latest-97-03-2-33",
+      "originalChapter": 11,
+      "year": 97,
+      "exam": "03-2",
+      "questionNumber": 33,
+      "page": "5",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMi5wZGY=",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDMtMi1zdGFuZGFyZC5wZGY=",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首及公告答案使用「電子電路實習」名稱。原卷未逐科標出分段，第 20 題考並聯分激發電機，第 21 題起為二極體、電晶體、運算放大器及 IC 實驗等題。依實際電子電路內容核對。"
+      },
+      "chapterEvidence": "555 單穩態電路的脈衝寬度"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 98 道",
+      "scope": "第十一章其餘 91 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
+    },
+    {
+      "scope": "第十一章其餘 9 道 97 年題",
+      "reason": "已納入第十一章待稽核總數。續核四技 04-2 第 6 至 9、16 題及二技第 14、36、37、39 題。",
+      "originalIds": [
+        "ch11-latest-97-04-2-9",
+        "ch11-latest-97-04-2-6",
+        "ch11-latest-97-04-2-16",
+        "ch11-latest-97-04-2-7",
+        "ch11-latest-97-04-2-8",
+        "ch11-latest-97-2y-01-1-14",
+        "ch11-latest-97-2y-01-1-37",
+        "ch11-latest-97-2y-01-1-39",
+        "ch11-latest-97-2y-01-1-36"
+      ]
     },
     {
       "scope": "第一至第十章",
