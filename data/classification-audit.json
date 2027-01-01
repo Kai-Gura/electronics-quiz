@@ -1106,22 +1106,66 @@
       },
       "chapterEvidence": "直流位準加上正弦振幅求最大瞬時電壓，課本原題位於第一章",
       "duplicateId": "ch11-latest-103-26"
+    },
+    {
+      "originalId": "ch11-latest-103-03-2-31",
+      "originalChapter": 11,
+      "year": 103,
+      "exam": "03-2",
+      "questionNumber": 31,
+      "page": "7",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTAzLTIucGRm",
+        "printedPage": 7,
+        "sectionPage": 4,
+        "section": "第二部份：電子學實習（第 21 至 35 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTAzLTItc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "韋恩電橋振盪器的起振增益與回授電阻"
+    },
+    {
+      "originalId": "ch11-latest-103-03-2-32",
+      "originalChapter": 11,
+      "year": 103,
+      "exam": "03-2",
+      "questionNumber": 32,
+      "page": "7",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTAzLTIucGRm",
+        "printedPage": 7,
+        "sectionPage": 4,
+        "section": "第二部份：電子學實習（第 21 至 35 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTAzLTItc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "運算放大器無穩態多諧振盪器的切換門檻與週期"
+    },
+    {
+      "originalId": "ch11-latest-103-04-2-37",
+      "originalChapter": 11,
+      "year": 103,
+      "exam": "04-2",
+      "questionNumber": 37,
+      "page": "10",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTIucGRm",
+        "printedPage": 10,
+        "sectionPage": 7,
+        "section": "第三部份：電子學實習（第 26 至 37 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTItc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "施密特觸發器與積分器構成的方波及三角波振盪器"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 141 道",
+      "scope": "第十一章其餘 137 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
-    },
-    {
-      "scope": "第十一章其餘 4 道 103 年統測題",
-      "reason": "納入第十一章待稽核總數。續核 03-2 第 31、32 題及 04-2 第 6、37 題。",
-      "originalIds": [
-        "ch11-latest-103-04-2-37",
-        "ch11-latest-103-03-2-31",
-        "ch11-latest-103-03-2-32",
-        "ch11-latest-103-04-2-6"
-      ]
     },
     {
       "scope": "第一至第十章",
