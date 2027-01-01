@@ -2033,12 +2033,206 @@
       },
       "decision": "保留第十一章",
       "chapterEvidence": "雙電晶體交叉耦合多諧振盪器週期"
+    },
+    {
+      "originalId": "ch11-latest-95-03-1-37",
+      "originalChapter": 11,
+      "year": 95,
+      "exam": "03-1",
+      "questionNumber": 37,
+      "page": "6",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMS5wZGY=",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMS1zdGFuZGFyZC5wZGY=",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首及公告答案列有電子學。原卷未逐科標示分段，第 25 題考三相負載，第 26 題起進入半導體及電子電路，第 38 題後緊接稽納二極體題。依本題及相鄰題型核對。"
+      },
+      "chapterEvidence": "一階高通濾波器的增益及相位"
+    },
+    {
+      "originalId": "ch11-latest-95-03-1-38",
+      "originalChapter": 11,
+      "year": 95,
+      "exam": "03-1",
+      "questionNumber": 38,
+      "page": "6",
+      "subject": "電子學",
+      "decision": "移至第二章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMS5wZGY=",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMS1zdGFuZGFyZC5wZGY=",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首及公告答案列有電子學。原卷未逐科標示分段，第 25 題考三相負載，第 26 題起進入半導體及電子電路，第 38 題後緊接稽納二極體題。依本題及相鄰題型核對。"
+      },
+      "chapterEvidence": "交換式穩壓電源的 LC 輸出濾波，對應第二章直流電源與穩壓內容",
+      "targetChapter": 2
+    },
+    {
+      "originalId": "ch11-latest-95-03-1-44",
+      "originalChapter": 11,
+      "year": 95,
+      "exam": "03-1",
+      "questionNumber": 44,
+      "page": "7",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMS5wZGY=",
+        "printedPage": 7,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMS1zdGFuZGFyZC5wZGY=",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首及公告答案列有電子學。原卷未逐科標示分段，第 25 題考三相負載，第 26 題起進入半導體及電子電路，第 38 題後緊接稽納二極體題。依本題及相鄰題型核對。"
+      },
+      "chapterEvidence": "施密特觸發器與積分器組成的三角波振盪器"
+    },
+    {
+      "originalId": "ch11-latest-95-03-2-27",
+      "originalChapter": 11,
+      "year": 95,
+      "exam": "03-2",
+      "questionNumber": 27,
+      "page": "5",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMi5wZGY=",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMi1zdGFuZGFyZC5wZGY=",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首及公告答案稱電子電路實習。原卷未逐科標示分段，第 20 題考直流發電機，第 21 題起為二極體、電晶體、運算放大器及 IC 實驗。"
+      },
+      "chapterEvidence": "NE555 構成單穩態多諧振盪器"
+    },
+    {
+      "originalId": "ch11-latest-95-03-2-29",
+      "originalChapter": 11,
+      "year": 95,
+      "exam": "03-2",
+      "questionNumber": 29,
+      "page": "6",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMi5wZGY=",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMi1zdGFuZGFyZC5wZGY=",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首及公告答案稱電子電路實習。原卷未逐科標示分段，第 20 題考直流發電機，第 21 題起為二極體、電晶體、運算放大器及 IC 實驗。"
+      },
+      "chapterEvidence": "μA741 構成施密特振盪電路"
+    },
+    {
+      "originalId": "ch11-latest-95-03-2-30",
+      "originalChapter": 11,
+      "year": 95,
+      "exam": "03-2",
+      "questionNumber": 30,
+      "page": "6",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMi5wZGY=",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMi1zdGFuZGFyZC5wZGY=",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首及公告答案稱電子電路實習。原卷未逐科標示分段，第 20 題考直流發電機，第 21 題起為二極體、電晶體、運算放大器及 IC 實驗。"
+      },
+      "chapterEvidence": "運算放大器正回授及施密特觸發器辨識"
+    },
+    {
+      "originalId": "ch11-latest-95-03-2-35",
+      "originalChapter": 11,
+      "year": 95,
+      "exam": "03-2",
+      "questionNumber": 35,
+      "page": "6",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMi5wZGY=",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDMtMi1zdGFuZGFyZC5wZGY=",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首及公告答案稱電子電路實習。原卷未逐科標示分段，第 20 題考直流發電機，第 21 題起為二極體、電晶體、運算放大器及 IC 實驗。"
+      },
+      "chapterEvidence": "高通與低通組成的帶通濾波器"
+    },
+    {
+      "originalId": "ch11-latest-95-04-2-12",
+      "originalChapter": 11,
+      "year": 95,
+      "exam": "04-2",
+      "questionNumber": 12,
+      "page": "3",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDQtMi5wZGY=",
+        "printedPage": 3,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDQtMi1zdGFuZGFyZC5wZGY=",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首及公告答案稱電子電路實習。原卷未逐科標示分段，第 12、14、16 題考類比濾波和振盪電路，第 21 題起轉為電腦相關題。"
+      },
+      "chapterEvidence": "由轉移函數辨識一階低通濾波器"
+    },
+    {
+      "originalId": "ch11-latest-95-04-2-14",
+      "originalChapter": 11,
+      "year": 95,
+      "exam": "04-2",
+      "questionNumber": 14,
+      "page": "4",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDQtMi5wZGY=",
+        "printedPage": 4,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDQtMi1zdGFuZGFyZC5wZGY=",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首及公告答案稱電子電路實習。原卷未逐科標示分段，第 12、14、16 題考類比濾波和振盪電路，第 21 題起轉為電腦相關題。"
+      },
+      "chapterEvidence": "555 的比較器、輸出級及單穩態應用"
+    },
+    {
+      "originalId": "ch11-latest-95-04-2-16",
+      "originalChapter": 11,
+      "year": 95,
+      "exam": "04-2",
+      "questionNumber": 16,
+      "page": "4",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDQtMi5wZGY=",
+        "printedPage": 4,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/095_4y/downloader.php?obj=OTUtNHktMDQtMi1zdGFuZGFyZC5wZGY=",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首及公告答案稱電子電路實習。原卷未逐科標示分段，第 12、14、16 題考類比濾波和振盪電路，第 21 題起轉為電腦相關題。"
+      },
+      "chapterEvidence": "三節 RC 移相電路的振盪頻率與增益條件"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 72 道可練習題",
+      "scope": "第十一章其餘 62 道可練習題",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
+    },
+    {
+      "scope": "第十一章其餘 7 道 95 年二技題",
+      "reason": "已納入第十一章待稽核總數。續核二技共卷第 18、19、20、30、37、39、40 題。",
+      "originalIds": [
+        "ch11-latest-95-2y-01-1-18",
+        "ch11-latest-95-2y-01-1-19",
+        "ch11-latest-95-2y-01-1-20",
+        "ch11-latest-95-2y-01-1-37",
+        "ch11-latest-95-2y-01-1-39",
+        "ch11-latest-95-2y-01-1-40",
+        "ch11-latest-95-2y-01-1-30"
+      ]
     },
     {
       "scope": "97 年二技電機類、電子類共卷第 37 題",
