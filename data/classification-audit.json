@@ -1033,12 +1033,88 @@
         "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTItc3RhbmRhcmQucGRm"
       },
       "chapterEvidence": "運算放大器無穩態振盪器、輸出波形及 RC 週期"
+    },
+    {
+      "originalId": "ch11-theory-08",
+      "originalChapter": 11,
+      "year": 103,
+      "exam": "04-1",
+      "questionNumber": 48,
+      "page": "11-60",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEucGRm",
+        "printedPage": 9,
+        "sectionPage": 5,
+        "section": "第二部份：電子學（第 26 至 50 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "韋恩電橋的零相移頻率"
+    },
+    {
+      "originalId": "ch11-theory-09",
+      "originalChapter": 11,
+      "year": 103,
+      "exam": "04-1",
+      "questionNumber": 49,
+      "page": "11-60",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEucGRm",
+        "printedPage": 10,
+        "sectionPage": 5,
+        "section": "第二部份：電子學（第 26 至 50 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "RC 移相振盪器的迴路增益及最小回授電阻"
+    },
+    {
+      "originalId": "ch11-theory-10",
+      "originalChapter": 11,
+      "year": 103,
+      "exam": "04-1",
+      "questionNumber": 50,
+      "page": "11-61",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEucGRm",
+        "printedPage": 10,
+        "sectionPage": 5,
+        "section": "第二部份：電子學（第 26 至 50 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "施密特觸發器的上下門檻及遲滯電壓"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 168 道",
+      "scope": "第十一章其餘 153 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
+    },
+    {
+      "scope": "第十一章其餘 16 道 103 年統測題",
+      "reason": "納入第十一章待稽核總數。先核 04-1 第 15 至 26 題，再查 03-2 與 04-2 的四道題。",
+      "originalIds": [
+        "ch11-latest-103-04-2-37",
+        "ch11-latest-103-03-2-31",
+        "ch11-latest-103-03-2-32",
+        "ch11-latest-103-04-2-6",
+        "ch11-latest-103-23",
+        "ch11-latest-103-22",
+        "ch11-latest-103-19",
+        "ch11-latest-103-16",
+        "ch11-latest-103-15",
+        "ch11-latest-103-17",
+        "ch11-latest-103-18",
+        "ch11-latest-103-20",
+        "ch11-latest-103-25",
+        "ch11-latest-103-21",
+        "ch11-latest-103-24",
+        "ch11-latest-103-26"
+      ]
     },
     {
       "scope": "第一至第十章",
