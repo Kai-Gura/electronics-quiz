@@ -1376,11 +1376,104 @@
         "note": "原卷未標出科目分段頁。卷首及公告答案均列電子學實習；原卷第 7～9 頁第 26～38 題涵蓋半導體、放大、振盪電路及實習安全。第 34 題依實際考查運算放大器振盪電路及相鄰題組判定。"
       },
       "chapterEvidence": "串聯及並聯 RL 回授臂的零相移振盪頻率"
+    },
+    {
+      "originalId": "ch11-theory-01",
+      "originalChapter": 11,
+      "year": 100,
+      "exam": "04-1",
+      "questionNumber": 43,
+      "page": "11-58",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTEucGRm",
+        "printedPage": 9,
+        "sectionPage": 5,
+        "section": "第二部份：電子學（第 26 至 50 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "考畢子 LC 振盪器，對照課本第 11-58 頁"
+    },
+    {
+      "originalId": "ch11-latest-100-03-2-26",
+      "originalChapter": 11,
+      "year": 100,
+      "exam": "03-2",
+      "questionNumber": 26,
+      "page": "6",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTAzLTIucGRm",
+        "printedPage": 6,
+        "sectionPage": 4,
+        "section": "第二部份：電子學實習（第 19 至 34 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTAzLTItc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "比較四種振盪器，辨識高頻石英晶體振盪器"
+    },
+    {
+      "originalId": "ch11-latest-100-2y-02-1-8",
+      "originalChapter": 11,
+      "year": 100,
+      "exam": "2y-02-1",
+      "questionNumber": 8,
+      "page": "2",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/100_2y/downloader.php?obj=MTAwLTJ5LTAyLTEucGRm",
+        "printedPage": 2,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 20 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/100_2y/downloader.php?obj=MTAwLTJ5LTAyLTEtc3RhbmRhcmQucGRm",
+        "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/100_2y/downloader.php?obj=MTAwLTJ5LTAxLTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "電晶體振盪器的正回授條件"
+    },
+    {
+      "originalId": "ch11-latest-100-2y-02-1-15",
+      "originalChapter": 11,
+      "year": 100,
+      "exam": "2y-02-1",
+      "questionNumber": 15,
+      "page": "3",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/100_2y/downloader.php?obj=MTAwLTJ5LTAyLTEucGRm",
+        "printedPage": 3,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 20 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/100_2y/downloader.php?obj=MTAwLTJ5LTAyLTEtc3RhbmRhcmQucGRm",
+        "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/100_2y/downloader.php?obj=MTAwLTJ5LTAxLTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "施密特觸發器與 RC 充放電產生方波"
+    },
+    {
+      "originalId": "ch11-latest-100-2y-02-1-16",
+      "originalChapter": 11,
+      "year": 100,
+      "exam": "2y-02-1",
+      "questionNumber": 16,
+      "page": "4",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/100_2y/downloader.php?obj=MTAwLTJ5LTAyLTEucGRm",
+        "printedPage": 4,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 20 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/100_2y/downloader.php?obj=MTAwLTJ5LTAyLTEtc3RhbmRhcmQucGRm",
+        "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/100_2y/downloader.php?obj=MTAwLTJ5LTAxLTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "電容分壓式考畢子振盪器"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 116 道",
+      "scope": "第十一章其餘 109 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
     },
     {
