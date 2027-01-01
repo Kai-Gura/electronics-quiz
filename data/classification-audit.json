@@ -997,23 +997,48 @@
         "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
       },
       "chapterEvidence": "555 計時器第 5 腳控制電壓及比較器門檻"
+    },
+    {
+      "originalId": "ch11-latest-104-03-2-35",
+      "originalChapter": 11,
+      "year": 104,
+      "exam": "03-2",
+      "questionNumber": 35,
+      "page": "7",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTAzLTIucGRm",
+        "printedPage": 7,
+        "sectionPage": 4,
+        "section": "第二部份：電子學實習（第 21 至 35 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTAzLTItc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "運算放大器無穩態振盪器的方波輸出及飽和電壓"
+    },
+    {
+      "originalId": "ch11-latest-104-04-2-36",
+      "originalChapter": 11,
+      "year": 104,
+      "exam": "04-2",
+      "questionNumber": 36,
+      "page": "7",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTIucGRm",
+        "printedPage": 7,
+        "sectionPage": 5,
+        "section": "第三部份：電子學實習（第 26 至 37 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTItc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "運算放大器無穩態振盪器、輸出波形及 RC 週期"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 173 道",
+      "scope": "第十一章其餘 168 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
-    },
-    {
-      "scope": "第十一章其餘 5 道 104 年統測題",
-      "reason": "已納入第十一章待稽核總數。續核 03-2 第 19、35、44 題及 04-2 第 15、36 題的原卷科目、答案及章別。",
-      "originalIds": [
-        "ch11-latest-104-03-2-35",
-        "ch11-latest-104-04-2-15",
-        "ch11-latest-104-04-2-36",
-        "ch11-latest-104-03-2-44",
-        "ch11-latest-104-03-2-19"
-      ]
     },
     {
       "scope": "第一至第十章",
