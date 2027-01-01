@@ -1087,33 +1087,40 @@
         "answerUrl": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEtc3RhbmRhcmQucGRm"
       },
       "chapterEvidence": "施密特觸發器的上下門檻及遲滯電壓"
+    },
+    {
+      "originalId": "ch01-theory-09",
+      "originalChapter": 1,
+      "year": 103,
+      "exam": "04-1",
+      "questionNumber": 26,
+      "page": null,
+      "subject": "電子學",
+      "decision": "保留第一章正式練習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEucGRm",
+        "printedPage": 5,
+        "sectionPage": 5,
+        "section": "第二部份：電子學（第 26 至 50 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "直流位準加上正弦振幅求最大瞬時電壓，課本原題位於第一章",
+      "duplicateId": "ch11-latest-103-26"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 153 道",
+      "scope": "第十一章其餘 141 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
     },
     {
-      "scope": "第十一章其餘 16 道 103 年統測題",
-      "reason": "納入第十一章待稽核總數。先核 04-1 第 15 至 26 題，再查 03-2 與 04-2 的四道題。",
+      "scope": "第十一章其餘 4 道 103 年統測題",
+      "reason": "納入第十一章待稽核總數。續核 03-2 第 31、32 題及 04-2 第 6、37 題。",
       "originalIds": [
         "ch11-latest-103-04-2-37",
         "ch11-latest-103-03-2-31",
         "ch11-latest-103-03-2-32",
-        "ch11-latest-103-04-2-6",
-        "ch11-latest-103-23",
-        "ch11-latest-103-22",
-        "ch11-latest-103-19",
-        "ch11-latest-103-16",
-        "ch11-latest-103-15",
-        "ch11-latest-103-17",
-        "ch11-latest-103-18",
-        "ch11-latest-103-20",
-        "ch11-latest-103-25",
-        "ch11-latest-103-21",
-        "ch11-latest-103-24",
-        "ch11-latest-103-26"
+        "ch11-latest-103-04-2-6"
       ]
     },
     {
