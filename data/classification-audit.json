@@ -2271,12 +2271,57 @@
       },
       "decision": "保留第十一章",
       "chapterEvidence": "圖（十三）為運算放大器正回授史密特觸發器，依圖（十四）的遲滯特性求上臨界電壓。"
+    },
+    {
+      "originalId": "ch11-latest-94-2y-01-1-19",
+      "originalChapter": 11,
+      "year": 94,
+      "exam": "2y-01-1",
+      "questionNumber": 19,
+      "page": "5",
+      "subject": "電子學",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/094_2y/94-2y-01-1.pdf",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/094_2y/94-2y-01-1-standard.pdf",
+        "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/094_2y/94-2y-02-1-standard.pdf",
+        "section": "依卷首考科、相鄰題及實際題型核對",
+        "note": "卷首及兩類公告答案均列電子學與電路學，未逐科標示分段。第 17～20 題依次考運算放大器、數位／類比轉換及振盪器，同頁第 21、22 題轉為電荷轉移量及電感特性。圖（十）為運算放大器韋恩電橋振盪器，依串並聯 RC 正回授網路求振盪頻率。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "圖（十）為運算放大器韋恩電橋振盪器，依串並聯 RC 正回授網路求振盪頻率。"
+    },
+    {
+      "originalId": "ch11-latest-94-2y-01-1-20",
+      "originalChapter": 11,
+      "year": 94,
+      "exam": "2y-01-1",
+      "questionNumber": 20,
+      "page": "5",
+      "subject": "電子學",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/094_2y/94-2y-01-1.pdf",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/094_2y/94-2y-01-1-standard.pdf",
+        "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/094_2y/94-2y-02-1-standard.pdf",
+        "section": "依卷首考科、相鄰題及實際題型核對",
+        "note": "卷首及兩類公告答案均列電子學與電路學，未逐科標示分段。第 17～20 題依次考運算放大器、數位／類比轉換及振盪器，同頁第 21、22 題轉為電荷轉移量及電感特性。圖（十一）為帶有電晶體跨導受控源的電容三點式振盪器小訊號等效電路，依 L 與兩顆串聯電容求角頻率。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "圖（十一）為帶有電晶體跨導受控源的電容三點式振盪器小訊號等效電路，依 L 與兩顆串聯電容求角頻率。"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 55 道可練習題",
+      "scope": "第十一章其餘 48 道可練習題",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
+    },
+    {
+      "scope": "94 年二技電機類、電子類共卷第 40 題",
+      "reason": "圖（二十四）為具受控電壓源的正回授振盪器等效電路，考振盪角頻率，與電子學振盪器題型重疊，但前接第 35～39 題雙埠網路、被動 RLC 與轉移函數分析。卷面無逐科標題，待查逐題命題資料或可靠課本對照，暫停正式練習並完整備存。",
+      "originalIds": [
+        "ch11-latest-94-2y-01-1-40"
+      ]
     },
     {
       "scope": "97 年二技電機類、電子類共卷第 37 題",
