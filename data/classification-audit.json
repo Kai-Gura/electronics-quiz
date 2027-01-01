@@ -889,27 +889,66 @@
         "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm"
       },
       "chapterEvidence": "施密特觸發電路與積分器組成三角波產生器"
+    },
+    {
+      "originalId": "ch11-latest-105-03-2-34",
+      "originalChapter": 11,
+      "year": 105,
+      "exam": "03-2",
+      "questionNumber": 34,
+      "page": "6",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTAzLTIucGRm",
+        "printedPage": 6,
+        "sectionPage": 3,
+        "section": "第二部份：電子學實習（第 21 至 35 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTAzLTItc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "555 無穩態多諧振盪器的控制端旁路電容"
+    },
+    {
+      "originalId": "ch11-latest-105-03-2-35",
+      "originalChapter": 11,
+      "year": 105,
+      "exam": "03-2",
+      "questionNumber": 35,
+      "page": "6",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTAzLTIucGRm",
+        "printedPage": 6,
+        "sectionPage": 3,
+        "section": "第二部份：電子學實習（第 21 至 35 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTAzLTItc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "非反相施密特觸發器的臨界電壓及輸出"
+    },
+    {
+      "originalId": "ch11-latest-105-04-2-37",
+      "originalChapter": 11,
+      "year": 105,
+      "exam": "04-2",
+      "questionNumber": 37,
+      "page": "7",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTIucGRm",
+        "printedPage": 7,
+        "sectionPage": 5,
+        "section": "第三部份：電子學實習（第 26 至 37 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTItc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "振盪器的回授、分類及振盪條件"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 210 道",
+      "scope": "第十一章其餘 201 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
-    },
-    {
-      "scope": "第十一章其餘 9 道 105 年統測題",
-      "reason": "納入第十一章待稽核總數。續查 03-2、04-2 的原卷科目、答案與章別。",
-      "originalIds": [
-        "ch11-latest-105-04-2-37",
-        "ch11-latest-105-03-2-34",
-        "ch11-latest-105-03-2-35",
-        "ch11-latest-105-03-2-46",
-        "ch11-latest-105-03-2-44",
-        "ch11-latest-105-03-2-48",
-        "ch11-latest-105-03-2-45",
-        "ch11-latest-105-03-2-47",
-        "ch11-latest-105-03-2-43"
-      ]
     },
     {
       "scope": "第一至第十章",
