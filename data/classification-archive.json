@@ -19081,5 +19081,69 @@
         ]
       }
     }
+  },
+  {
+    "originalId": "ch11-latest-102-03-2-36",
+    "originalChapter": 11,
+    "year": 102,
+    "exam": "03-2",
+    "questionNumber": 36,
+    "page": "7",
+    "subject": "基本電學實習",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTAzLTIucGRm",
+      "printedPage": 7,
+      "sectionPage": 6,
+      "section": "第三部份：基本電學實習（第 34 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTAzLTItc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-102-03-2-36",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 36,
+      "year": 102,
+      "page": "7",
+      "stem": "如圖（十）所示電路，已知諧振頻率為 f_r＝455 kHz，頻寬為 BW＝10 kHz，諧振阻抗為 Z̅＝600 Ω，則電路的 L 與 C 值為何？",
+      "options": [
+        "L＝6.4 μH，C＝30 nF",
+        "L＝10 μH，C＝30 nF",
+        "L＝4.6 μH，C＝26.5 nF",
+        "L＝26.5 μH，C＝4.6 nF"
+      ],
+      "answer": 2,
+      "explanation": "",
+      "source": "102 年統測 03-2 原卷第 7 頁第 36 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-102-03-2-36.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "並聯諧振時 R＝600 Ω，且 BW＝1／(2πRC)，所以 C＝1／(2π×600×10000)≈26.5 nF。再用 L＝1／[(2πf_r)²C]，得 L≈4.6 μH，選 (C)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先辨認三支路接法",
+            "text": "R、L、C 並聯。在諧振點，電感與電容的電納虛部相消，輸入阻抗就是 R，因此題圖上的 R＝600 Ω。"
+          },
+          {
+            "title": "由頻寬求電容",
+            "text": "並聯 RLC 的頻寬 BW＝1／(2πRC)，單位是 Hz。代入 10 kHz＝10000 Hz，得 C≈2.65×10⁻⁸ F＝26.5 nF。"
+          },
+          {
+            "title": "再由諧振點求電感",
+            "text": "f_r＝455000 Hz，所以 ω_r＝2πf_r。由 ω_r²LC＝1 得 L＝1／(ω_r²C)≈4.6×10⁻⁶ H＝4.6 μH，選 (C)。"
+          },
+          {
+            "title": "分辨電容與電感的單位",
+            "text": "可用 Q＝f_r／BW＝45.5，再套 Q＝R／(ω_r L) 驗算 L 約 4.6 μH。雖然 (D) 交換數字後的 LC 乘積相近，但無法通過頻寬檢查。"
+          }
+        ]
+      }
+    }
   }
 ]
