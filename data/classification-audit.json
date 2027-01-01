@@ -835,20 +835,71 @@
       },
       "targetChapter": 1,
       "chapterEvidence": "由有效值與平均值求波形因數，對應第一章基本波形"
+    },
+    {
+      "originalId": "ch11-theory-14",
+      "originalChapter": 11,
+      "year": 105,
+      "exam": "04-1",
+      "questionNumber": 23,
+      "page": "11-61",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm",
+        "printedPage": 5,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "多諧振盪器的穩態分類及觸發條件"
+    },
+    {
+      "originalId": "ch11-theory-15",
+      "originalChapter": 11,
+      "year": 105,
+      "exam": "04-1",
+      "questionNumber": 24,
+      "page": "11-61",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm",
+        "printedPage": 5,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "施密特觸發電路的遲滯電壓"
+    },
+    {
+      "originalId": "ch11-theory-16",
+      "originalChapter": 11,
+      "year": 105,
+      "exam": "04-1",
+      "questionNumber": 25,
+      "page": "11-61",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm",
+        "printedPage": 5,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+      },
+      "chapterEvidence": "施密特觸發電路與積分器組成三角波產生器"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 222 道",
+      "scope": "第十一章其餘 210 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
     },
     {
-      "scope": "第十一章其餘 21 道 105 年統測題",
-      "reason": "納入第十一章待稽核總數。續查 04-1、03-2、04-2 的原卷科目、答案與章別。",
+      "scope": "第十一章其餘 9 道 105 年統測題",
+      "reason": "納入第十一章待稽核總數。續查 03-2、04-2 的原卷科目、答案與章別。",
       "originalIds": [
-        "ch11-theory-14",
-        "ch11-theory-15",
-        "ch11-theory-16",
         "ch11-latest-105-04-2-37",
         "ch11-latest-105-03-2-34",
         "ch11-latest-105-03-2-35",
@@ -857,16 +908,7 @@
         "ch11-latest-105-03-2-48",
         "ch11-latest-105-03-2-45",
         "ch11-latest-105-03-2-47",
-        "ch11-latest-105-03-2-43",
-        "ch11-latest-105-30",
-        "ch11-latest-105-32",
-        "ch11-latest-105-33",
-        "ch11-latest-105-34",
-        "ch11-latest-105-35",
-        "ch11-latest-105-26",
-        "ch11-latest-105-27",
-        "ch11-latest-105-28",
-        "ch11-latest-105-29"
+        "ch11-latest-105-03-2-43"
       ]
     },
     {

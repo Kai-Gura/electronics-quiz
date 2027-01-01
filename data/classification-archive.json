@@ -14499,5 +14499,553 @@
         ]
       }
     }
+  },
+  {
+    "originalId": "ch11-latest-105-26",
+    "originalChapter": 11,
+    "year": 105,
+    "exam": "04-1",
+    "questionNumber": 26,
+    "page": "5",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm",
+      "printedPage": 5,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-105-26",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 26,
+      "year": 105,
+      "page": "5",
+      "stem": "電壓、電流、電阻、電荷及時間分別以 V、I、R、Q 及 t 表示，下列何者不是電能的表示式？",
+      "options": [
+        "I²Rt",
+        "(V²/R)t",
+        "(VI/Q)t",
+        "QV"
+      ],
+      "answer": 2,
+      "explanation": "",
+      "source": "105 年統測 04-1 原卷第 5 頁第 26 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "固定功率下電能為 Pt。由歐姆定律可得 I²Rt 或 (V²/R)t，固定電位差下 QV 也有能量單位 J。(VI/Q)t 變成能量除以電荷，單位 J/C＝V，故選 C。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先確定能量的單位",
+            "text": "電能以焦耳 J 表示，功率乘時間的單位 W·s 等於 J。題目要選出不能表示能量的一項。"
+          },
+          {
+            "title": "檢查 A、B、D",
+            "text": "對電阻有 P＝VI＝I²R＝V²/R，乘時間後 A、B 都可表示電能。電荷通過固定電位差時可用 W＝QV，庫侖乘伏特等於焦耳，因此 D 也可表示電能。"
+          },
+          {
+            "title": "核對 C 的量綱",
+            "text": "C 等於 VIt/Q。VIt 本來是焦耳，再除以庫侖便得到伏特，故 C 符合題目要求。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-105-27",
+    "originalChapter": 11,
+    "year": 105,
+    "exam": "04-1",
+    "questionNumber": 27,
+    "page": "5",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm",
+      "printedPage": 5,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-105-27",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 27,
+      "year": 105,
+      "page": "5",
+      "stem": "某地有一部額定 800 kW 的風力發電機及一套額定 400 kW 的太陽能發電設備，若風力發電機平均每日以額定容量運轉 8 小時，而太陽能設備平均每日以額定容量發電 4 小時。假設 1 度電的經濟效益為 5 元，每月平均運轉 24 天，則每月可獲得的經濟效益為多少元？",
+      "options": [
+        "40,000",
+        "96,000",
+        "260,000",
+        "960,000"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "105 年統測 04-1 原卷第 5 頁第 27 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "每日發電量為 800×8＋400×4＝8000 kWh。每月運轉 24 天共 192000 度，每度 5 元，效益為 960000 元，選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "分別算每日發電量",
+            "text": "電量＝功率×時間，kW 乘小時得到 kWh，也就是度電。風力每天 800×8＝6400 度，太陽能每天 400×4＝1600 度。"
+          },
+          {
+            "title": "換成每月的度數",
+            "text": "每天合計 8000 度，運轉 24 天得到 192000 度。兩套設備每天的運轉時間各自計算後再相加。"
+          },
+          {
+            "title": "乘上每度效益",
+            "text": "192000 度×5 元/度＝960000 元，選 D。40000 元是一天的效益。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-105-28",
+    "originalChapter": 11,
+    "year": 105,
+    "exam": "04-1",
+    "questionNumber": 28,
+    "page": "5",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm",
+      "printedPage": 5,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-105-28",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 28,
+      "year": 105,
+      "page": "5",
+      "stem": "將 60 kΩ 及 30 kΩ 的電阻器並聯在一起，其總電阻可用下列哪一種色碼排列之電阻來替代？",
+      "options": [
+        "紅黑橙金",
+        "紅棕黃金",
+        "白黑橙金",
+        "白棕黃金"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "105 年統測 04-1 原卷第 5 頁第 28 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "並聯等效為 60×30/(60＋30)＝20 kΩ。四色環前兩環表示 2、0，第三環表示乘 1000，分別是紅、黑、橙。第四環金表示容差 ±5%，選 A。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先化簡並聯電阻",
+            "text": "兩電阻並聯的等效值為乘積除以總和。兩個數都以 kΩ 表示，可直接代入 60×30/90＝20 kΩ。結果小於任一支路電阻。"
+          },
+          {
+            "title": "將阻值拆成有效數字與倍率",
+            "text": "20 kΩ＝20×1000 Ω。四色環中紅代表 2，黑代表 0，第三環橙代表乘 10³。"
+          },
+          {
+            "title": "核對 A 到 D",
+            "text": "四個選項的標稱值依序為 20 kΩ、210 kΩ、90 kΩ、910 kΩ。金色為 ±5% 容差，故選符合標稱值的 A。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-105-29",
+    "originalChapter": 11,
+    "year": 105,
+    "exam": "04-1",
+    "questionNumber": 29,
+    "page": "5",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm",
+      "printedPage": 5,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-105-29",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 29,
+      "year": 105,
+      "page": "5",
+      "stem": "如圖（十五）所示之電路，試求 a、b 兩端的等效電阻 R_ab 為何？",
+      "options": [
+        "3 Ω",
+        "4 Ω",
+        "6 Ω",
+        "12 Ω"
+      ],
+      "answer": 2,
+      "explanation": "",
+      "source": "105 年統測 04-1 原卷第 5 頁第 29 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-105-04-1-29.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "沿外側導線標記 a、b 後，3 Ω 與 6 Ω 並聯為 2 Ω，底部 4 Ω 與 12 Ω 並聯為 3 Ω。兩組經 7 Ω 串起成 12 Ω，再與右側 12 Ω 並聯，故 R_ab＝6 Ω，選 C。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "沿上方、下方的導線辨識節點",
+            "text": "上方外框把 3 Ω 的左端和 6 Ω 的右端接在一起，兩端都屬於 a。下方外框把 4 Ω 左端和底部 12 Ω 右端接在一起，兩端都屬於 b。"
+          },
+          {
+            "title": "把兩組共用端點的電阻合併",
+            "text": "從 a 到 7 Ω 上端，有 3 Ω 與 6 Ω 並聯，等效 2 Ω。從 7 Ω 下端到 b，有 4 Ω 與底部 12 Ω 並聯，等效 3 Ω。"
+          },
+          {
+            "title": "合併 a 到 b 的兩條路",
+            "text": "經中央 7 Ω 的路徑合計 2＋7＋3＝12 Ω。右側直立的 12 Ω 直接跨 a、b。兩個 12 Ω 並聯得到 6 Ω，選 C。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-105-30",
+    "originalChapter": 11,
+    "year": 105,
+    "exam": "04-1",
+    "questionNumber": 30,
+    "page": "6",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm",
+      "printedPage": 6,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-105-30",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 30,
+      "year": 105,
+      "page": "6",
+      "stem": "如圖（十六）所示之電路，試求節點電壓 V_a 為何？",
+      "options": [
+        "1 V",
+        "2 V",
+        "3 V",
+        "6 V"
+      ],
+      "answer": 1,
+      "explanation": "",
+      "source": "105 年統測 04-1 原卷第 6 頁第 30 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-105-04-1-30.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "設左上節點為 x，3 V 電源右端為 x−3。將上方三個節點視為一組，電流守恆得 x/2＋V_a/3＝3。再於 a 點列 V_a/3＝1＋(x−3−V_a)/1。聯立得 V_a＝2 V，選 B。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先讀極性與地線",
+            "text": "底線是 0 V。設左上節點電位為 x，3 V 電源為左正右負，所以右端電位是 x−3 V。兩個電流源都向上供電。"
+          },
+          {
+            "title": "找出流向地線的電流",
+            "text": "上方三個節點作為一組時，3 V 電源與 1 Ω 都在組內。2 A 與 1 A 從底線流入，經 2 Ω 和 3 Ω 流回，因此 x/2＋V_a/3＝3。"
+          },
+          {
+            "title": "在 a 點補上一條方程",
+            "text": "流出 a 點的電流是 V_a/3。流入量由右側 1 A 和左方 1 Ω 支路構成，故 V_a/3＝1＋(x−3−V_a)，即 x＝2＋4V_a/3。"
+          },
+          {
+            "title": "代入求節點電壓",
+            "text": "把 x 代入總電流式，得 1＋V_a＝3，解得 2 V，選 B。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-105-32",
+    "originalChapter": 11,
+    "year": 105,
+    "exam": "04-1",
+    "questionNumber": 32,
+    "page": "6",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm",
+      "printedPage": 6,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-105-32",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 32,
+      "year": 105,
+      "page": "6",
+      "stem": "如圖（十八）所示之電路，試求節點電壓 V_a 為何？",
+      "options": [
+        "6 V",
+        "8 V",
+        "10 V",
+        "15 V"
+      ],
+      "answer": 2,
+      "explanation": "",
+      "source": "105 年統測 04-1 原卷第 6 頁第 32 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-105-04-1-32.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "設 3 V 電源左端為 x，則 x＝V_a＋3。取兩端為超節點，對外電流式為 (x−18)/3＋x/24＋x/8＋V_a/5＋V_a/20＝3。整理為 x/2＋V_a/4＝9，解得 V_a＝10 V，選 C。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "沿跨線分清兩組對地支路",
+            "text": "斜線在拱形跨越處不相接。電壓源左端 x 透過 24 Ω、8 Ω 接地，a 點透過 5 Ω、20 Ω 接地。另有 3 Ω 從 x 通往左側的 18 V 節點。"
+          },
+          {
+            "title": "用理想電壓源的限制",
+            "text": "3 V 電源左正右負，故 x−V_a＝3 V。電壓源的支路電流未知，將它兩端包成一個超節點，列這組節點與外界交換的電流。"
+          },
+          {
+            "title": "寫出各路電流",
+            "text": "右側電流源注入 3 A。流向外界的五路電流為 (x−18)/3、x/24、x/8、V_a/5、V_a/20，令其總和為 3 A。"
+          },
+          {
+            "title": "代入並解方程",
+            "text": "合併同類項，x/2＋V_a/4＝9。以 x＝V_a＋3 代入，得 3V_a/4＝7.5，因此 V_a＝10 V，選 C。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-105-33",
+    "originalChapter": 11,
+    "year": 105,
+    "exam": "04-1",
+    "questionNumber": 33,
+    "page": "6",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm",
+      "printedPage": 6,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-105-33",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 33,
+      "year": 105,
+      "page": "6",
+      "stem": "如圖（十九）所示之電路，試求節點電壓 V₁ 為何？",
+      "options": [
+        "−9 V",
+        "−6 V",
+        "1 V",
+        "11 V"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "105 年統測 04-1 原卷第 6 頁第 33 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-105-04-1-33.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "V₁ 點向上及向右流出 3 A、6 A，下方流入 4 A，故中間 2 Ω 由 V₂ 流入 V₁ 的電流為 5 A，V₂−V₁＝10 V。於 V₂ 列 (V₂−12)/2＋(V₂＋2)/3＋(V₂−4)/6＋5＝0，得 V₂＝1 V，V₁＝−9 V，選 A。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "依箭頭數流入及流出",
+            "text": "在右側的 V₁ 節點，3 A 與 6 A 向外流，下方 4 A 向上流入。左側的 2 Ω 因此必須由 V₂ 向 V₁ 補足 3＋6−4＝5 A。"
+          },
+          {
+            "title": "換算中間電阻的壓差",
+            "text": "5 A 由左往右流經 2 Ω，故左端電壓比右端高 5×2＝10 V。得到 V₂−V₁＝10 V。"
+          },
+          {
+            "title": "求左側節點電壓",
+            "text": "以流出 V₂ 為正，四路電流分別為 (V₂−12)/2、(V₂−(−2))/3、(V₂−4)/6、5 A。和為零，乘 6 得 6V₂−6＝0，故 V₂＝1 V。"
+          },
+          {
+            "title": "回算目標節點",
+            "text": "V₁＝V₂−10＝−9 V，選 A。1 V 是 V₂，題目所問是右側 V₁。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-105-34",
+    "originalChapter": 11,
+    "year": 105,
+    "exam": "04-1",
+    "questionNumber": 34,
+    "page": "6",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm",
+      "printedPage": 6,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-105-34",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 34,
+      "year": 105,
+      "page": "6",
+      "stem": "如圖（二十）所示之電路，發生最大功率轉移時，負載 R_L 所能獲得之最大功率為何？",
+      "options": [
+        "33 W",
+        "44 W",
+        "121 W",
+        "196 W"
+      ],
+      "answer": 1,
+      "explanation": "",
+      "source": "105 年統測 04-1 原卷第 6 頁第 34 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-105-04-1-34.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "移去 R_L，以 b 為地，設上、中節點為 x、y。開路時 7 Ω 無電流。由 (x−36)/6＋(x−y)/4＝3、(y−x)/4＋y/8＝3，解得 x＝44 V，故 V_th＝44 V。關閉獨立電源後 R_th＝7＋[6∥(4＋8)]＝11 Ω。P_max＝44²/(4×11)＝44 W，選 B。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "求負載端的開路電壓",
+            "text": "先移開 R_L，7 Ω 右端開路所以無電流。設其左端上方節點為 x、4 Ω 與 8 Ω 中間為 y。以 b 當 0 V，得到 V_ab＝x。"
+          },
+          {
+            "title": "列出兩個節點的電流守恆",
+            "text": "上方節點由 3 A 電流源注入，電阻流出量為 (x−36)/6＋(x−y)/4。中間節點淨注入 6−3＝3 A，電阻流出量為 (y−x)/4＋y/8。整理得 5x−3y＝108 與 3y−2x＝24，相加得 x＝44 V。"
+          },
+          {
+            "title": "求戴維寧等效電阻",
+            "text": "把 36 V 電壓源短路、兩個獨立電流源開路。上方節點對 b 的兩路為 6 Ω 和 4＋8＝12 Ω，並聯得 4 Ω。加上 a 端串聯 7 Ω，R_th＝11 Ω。"
+          },
+          {
+            "title": "使用最大功率轉移條件",
+            "text": "R_L＝R_th＝11 Ω 時負載可得最大功率。總電阻 22 Ω、電流 44/22＝2 A，負載得 2²×11＝44 W，選 B。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-105-35",
+    "originalChapter": 11,
+    "year": 105,
+    "exam": "04-1",
+    "questionNumber": 35,
+    "page": "6",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm",
+      "printedPage": 6,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-105-35",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 35,
+      "year": 105,
+      "page": "6",
+      "stem": "下列敘述何者正確？",
+      "options": [
+        "在電場中的電力線與電力線會相交",
+        "電容器的標示為 104K 表示電容值為 10.4 μF",
+        "兩帶電體間存在之作用力大小與兩帶電體中心距離成反比",
+        "單位正電荷在電場中某處所受之作用力即為該處之電場強度"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "105 年統測 04-1 原卷第 6 頁第 35 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "電場為單位正電荷受力 E＝F/q，D 正確。電力線交叉會使同一點出現兩個方向，A 錯。104K 表示 100000 pF＝0.1 μF、容差 ±10%，B 錯。點電荷作用力與距離平方成反比，C 錯。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "檢查電力線的方向",
+            "text": "不為零的電場同一點只有一個方向。兩條電力線若相交便會給出兩個方向，因此 A 錯。"
+          },
+          {
+            "title": "讀出電容標碼",
+            "text": "104 的前兩碼為 10，第三碼表示乘 10⁴，以 pF 為單位。100000 pF＝0.1 μF，K 是 ±10% 的容差，B 錯。"
+          },
+          {
+            "title": "區分力與電場定義",
+            "text": "庫侖定律給出的點電荷作用力與中心距離的平方成反比，C 錯。電場強度以正試驗電荷所受的力除以其電荷量定義，單位 N/C，故 D 正確。"
+          }
+        ]
+      }
+    }
   }
 ]
