@@ -19645,5 +19645,247 @@
         ]
       }
     }
+  },
+  {
+    "originalId": "ch11-latest-95-2y-01-1-30",
+    "originalChapter": 11,
+    "year": 95,
+    "exam": "2y-01-1",
+    "questionNumber": 30,
+    "page": "7",
+    "subject": "電路學",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-01-1.pdf",
+      "printedPage": 7,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-01-1-standard.pdf",
+      "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-02-1-standard.pdf",
+      "section": "依卷首考科、相鄰題及實際題型核對",
+      "note": "卷首及兩類公告答案均列電子學與電路學，未逐科標示分段。第 15～20 題連續考運算放大器，第 21 題起依序出現電氣量單位、電阻網路、等效電路、暫態、交流功率與雙埠分析。考串聯 RLC 的自然響應與阻尼，緊接第 28、29 題開關暫態，之後進入電能及交流功率。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch11-latest-95-2y-01-1-30",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 30,
+      "year": 95,
+      "page": "7",
+      "stem": "有關 RLC 串聯電路的自然響應，下列敘述何者錯誤？",
+      "options": [
+        "若電路之特性根為兩相異實根，此現象稱為過阻尼（overdamped）",
+        "若電路之特性根為兩共軛複數根，此現象稱為欠阻尼（underdamped）",
+        "若電路之特性根為兩相等實根，此現象稱為臨界阻尼（critically damped）",
+        "發生過阻尼現象時，會產生振盪"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "95 年二技電機類、電子類專業科目一原卷第 7 頁第 30 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "串聯 RLC 特性根為 −α ± √(α² − ω₀²)，其中 α = R/(2L)、ω₀ = 1/√(LC)。過阻尼為兩相異實根，臨界阻尼為重根，欠阻尼為一對共軛複數根。過阻尼響應沒有正弦振盪項，D 錯誤。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "用判別式分類",
+            "text": "α² − ω₀² 大於零時得到兩相異實根，稱為過阻尼，A 正確。等於零時兩根相等，為臨界阻尼，C 正確。"
+          },
+          {
+            "title": "從複數根辨認振盪",
+            "text": "α² − ω₀² 小於零時得到共軛複數根，虛部形成正弦或餘弦項。這是欠阻尼，B 正確。"
+          },
+          {
+            "title": "檢查過阻尼的時間響應",
+            "text": "過阻尼由兩個衰減指數項相加而成，沒有複數根的週期項。所以過阻尼會振盪的 D 有誤。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-95-2y-01-1-37",
+    "originalChapter": 11,
+    "year": 95,
+    "exam": "2y-01-1",
+    "questionNumber": 37,
+    "page": "8",
+    "subject": "電路學",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-01-1.pdf",
+      "printedPage": 8,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-01-1-standard.pdf",
+      "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-02-1-standard.pdf",
+      "section": "依卷首考科、相鄰題及實際題型核對",
+      "note": "卷首及兩類公告答案均列電子學與電路學，未逐科標示分段。第 15～20 題連續考運算放大器，第 21 題起依序出現電氣量單位、電阻網路、等效電路、暫態、交流功率與雙埠分析。由串聯諧振與頻寬求品質因數，介於三相交流電源題與雙埠網路阻抗題之間。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch11-latest-95-2y-01-1-37",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 37,
+      "year": 95,
+      "page": "8",
+      "stem": "有一串聯諧振電路之頻帶寬度為 200 Hz，若諧振頻率為 5 kHz，則品質因數（quality factor）為何值？",
+      "options": [
+        "10",
+        "20",
+        "25",
+        "50"
+      ],
+      "answer": 2,
+      "explanation": "",
+      "source": "95 年二技電機類、電子類專業科目一原卷第 8 頁第 37 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "串聯諧振電路的品質因數 Q = f₀/Δf。代入 f₀ = 5000 Hz、Δf = 200 Hz，得 Q = 25，選 C。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認題目所給的兩種頻率",
+            "text": "諧振頻率 f₀ 是電感與電容電抗抵消的頻率。頻帶寬度 Δf 是兩個半功率頻率的差，題目已給 200 Hz。"
+          },
+          {
+            "title": "使用諧振頻率和頻寬的比值",
+            "text": "串聯 RLC 的 Q = f₀/Δf。頻寬相對於諧振頻率越小，Q 越大。兩項要用相同單位。"
+          },
+          {
+            "title": "代入並判斷選項",
+            "text": "將 5 kHz 換成 5000 Hz，5000/200 = 25。兩個 Hz 相消，所以品質因數無單位，選 C。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-95-2y-01-1-39",
+    "originalChapter": 11,
+    "year": 95,
+    "exam": "2y-01-1",
+    "questionNumber": 39,
+    "page": "8",
+    "subject": "電路學",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-01-1.pdf",
+      "printedPage": 8,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-01-1-standard.pdf",
+      "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-02-1-standard.pdf",
+      "section": "依卷首考科、相鄰題及實際題型核對",
+      "note": "卷首及兩類公告答案均列電子學與電路學，未逐科標示分段。第 15～20 題連續考運算放大器，第 21 題起依序出現電氣量單位、電阻網路、等效電路、暫態、交流功率與雙埠分析。只給定 H(s)，依零頻與高頻的振幅響應辨識帶通。相鄰為第 38 題雙埠網路及第 40 題被動網路的轉移函數。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch11-latest-95-2y-01-1-39",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 39,
+      "year": 95,
+      "page": "8",
+      "stem": "若有一濾波器之轉移函數為 100s/(s² + 100s + 1000)，則此濾波器為何種濾波器？",
+      "options": [
+        "低通濾波器（low-pass filter）",
+        "高通濾波器（high-pass filter）",
+        "帶通濾波器（band-pass filter）",
+        "全通濾波器（all-pass filter）"
+      ],
+      "answer": 2,
+      "explanation": "",
+      "source": "95 年二技電機類、電子類專業科目一原卷第 8 頁第 39 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "令 s = jω。ω = 0 時增益為 0。ω 很大時分母的二次項占主導，增益幅值約為 100/ω，也趨近 0。中間頻率有非零增益，兩端受抑制，選 C。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先看低頻端",
+            "text": "令 s = 0，分子的 100s 變為 0，而分母仍為 1000。因此直流無法通過，排除 A。"
+          },
+          {
+            "title": "再看高頻端",
+            "text": "令 s = jω 且 ω 很大，分子是一次項，分母是二次項。兩者相除的幅值隨 ω 增大而降到零，排除 B。"
+          },
+          {
+            "title": "用中間頻率確認",
+            "text": "例如 ω = √1000 rad/s 時，分母的 s² 和 1000 互相抵銷，剩下的 100jω 和分子相同，增益為 1。只有中間一帶通過，D 的全通也不符合，選 C。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-95-2y-01-1-40",
+    "originalChapter": 11,
+    "year": 95,
+    "exam": "2y-01-1",
+    "questionNumber": 40,
+    "page": "8",
+    "subject": "電路學",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-01-1.pdf",
+      "printedPage": 8,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-01-1-standard.pdf",
+      "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-02-1-standard.pdf",
+      "section": "依卷首考科、相鄰題及實際題型核對",
+      "note": "卷首及兩類公告答案均列電子學與電路學，未逐科標示分段。第 15～20 題連續考運算放大器，第 21 題起依序出現電氣量單位、電阻網路、等效電路、暫態、交流功率與雙埠分析。圖（二十六）僅含 R₁、R₂、C，以阻抗分壓求被動網路的電壓轉移函數，接續第 38、39 題的網路分析。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch11-latest-95-2y-01-1-40",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 40,
+      "year": 95,
+      "page": "8",
+      "stem": "求圖（二十六）所示電路之轉移函數 V₂(s)/V₁(s) 為何？",
+      "options": [
+        "(R₁R₂Cs + R₂)/(R₁R₂Cs + R₁ + R₂)",
+        "R₁R₂Cs/(R₁R₂Cs + R₁ + R₂)",
+        "(R₁R₂Cs + R₂)/(R₁R₂Cs + R₁R₂)",
+        "R₁R₂Cs/(R₁R₂Cs + R₁R₂)"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "95 年二技電機類、電子類專業科目一原卷第 8 頁第 40 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-95-2y-01-1-40.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "輸入到輸出之間的等效阻抗是 R₁ ∥ 1/(sC) = R₁/(1 + sR₁C)，輸出取在接地的 R₂ 上。用阻抗分壓得 V₂/V₁ = R₂(1 + sR₁C)/[R₁ + R₂(1 + sR₁C)]，展開後為 A。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認兩個並聯元件",
+            "text": "圖（二十六）的 R₁ 和 C 都跨在輸入與輸出兩點之間。R₂ 從輸出接到下方共同節點。"
+          },
+          {
+            "title": "先化簡串在訊號路徑上的阻抗",
+            "text": "電容在 s 域的導納為 sC，與 1/R₁ 相加後取倒數，得到 R₁/(1 + sR₁C)。"
+          },
+          {
+            "title": "用阻抗分壓得到比值",
+            "text": "輸出取在 R₂ 上，故 V₂/V₁ = R₂/[R₂ + R₁/(1 + sR₁C)]。分子分母乘上 1 + sR₁C，整理即得選項 A。"
+          },
+          {
+            "title": "用直流驗算",
+            "text": "s = 0 時電容開路，輸出應為 R₂/(R₁ + R₂) 倍。這個結果也能排除直流增益為零的 B、D。"
+          }
+        ]
+      }
+    }
   }
 ]

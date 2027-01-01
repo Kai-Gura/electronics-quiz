@@ -2214,25 +2214,69 @@
         "note": "卷首及公告答案稱電子電路實習。原卷未逐科標示分段，第 12、14、16 題考類比濾波和振盪電路，第 21 題起轉為電腦相關題。"
       },
       "chapterEvidence": "三節 RC 移相電路的振盪頻率與增益條件"
+    },
+    {
+      "originalId": "ch11-latest-95-2y-01-1-18",
+      "originalChapter": 11,
+      "year": 95,
+      "exam": "2y-01-1",
+      "questionNumber": 18,
+      "page": "5",
+      "subject": "電子學",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-01-1.pdf",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-01-1-standard.pdf",
+        "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-02-1-standard.pdf",
+        "section": "依卷首考科、相鄰題及實際題型核對",
+        "note": "卷首及兩類公告答案均列電子學與電路學，未逐科標示分段。第 15～20 題連續考運算放大器，第 21 題起依序出現電氣量單位、電阻網路、等效電路、暫態、交流功率與雙埠分析。圖（十二）以運算放大器比較器及積分器構成三角波振盪器，與第 19 題共圖。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "圖（十二）以運算放大器比較器及積分器構成三角波振盪器，與第 19 題共圖。"
+    },
+    {
+      "originalId": "ch11-latest-95-2y-01-1-19",
+      "originalChapter": 11,
+      "year": 95,
+      "exam": "2y-01-1",
+      "questionNumber": 19,
+      "page": "5",
+      "subject": "電子學",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-01-1.pdf",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-01-1-standard.pdf",
+        "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-02-1-standard.pdf",
+        "section": "依卷首考科、相鄰題及實際題型核對",
+        "note": "卷首及兩類公告答案均列電子學與電路學，未逐科標示分段。第 15～20 題連續考運算放大器，第 21 題起依序出現電氣量單位、電阻網路、等效電路、暫態、交流功率與雙埠分析。承第 18 題，依比較器切換門檻與反相積分器斜率求振盪頻率，共用圖（十二）。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "承第 18 題，依比較器切換門檻與反相積分器斜率求振盪頻率，共用圖（十二）。"
+    },
+    {
+      "originalId": "ch11-latest-95-2y-01-1-20",
+      "originalChapter": 11,
+      "year": 95,
+      "exam": "2y-01-1",
+      "questionNumber": 20,
+      "page": "5",
+      "subject": "電子學",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-01-1.pdf",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-01-1-standard.pdf",
+        "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/095_2y/95-2y-02-1-standard.pdf",
+        "section": "依卷首考科、相鄰題及實際題型核對",
+        "note": "卷首及兩類公告答案均列電子學與電路學，未逐科標示分段。第 15～20 題連續考運算放大器，第 21 題起依序出現電氣量單位、電阻網路、等效電路、暫態、交流功率與雙埠分析。圖（十三）為運算放大器正回授史密特觸發器，依圖（十四）的遲滯特性求上臨界電壓。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "圖（十三）為運算放大器正回授史密特觸發器，依圖（十四）的遲滯特性求上臨界電壓。"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 62 道可練習題",
+      "scope": "第十一章其餘 55 道可練習題",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
-    },
-    {
-      "scope": "第十一章其餘 7 道 95 年二技題",
-      "reason": "已納入第十一章待稽核總數。續核二技共卷第 18、19、20、30、37、39、40 題。",
-      "originalIds": [
-        "ch11-latest-95-2y-01-1-18",
-        "ch11-latest-95-2y-01-1-19",
-        "ch11-latest-95-2y-01-1-20",
-        "ch11-latest-95-2y-01-1-37",
-        "ch11-latest-95-2y-01-1-39",
-        "ch11-latest-95-2y-01-1-40",
-        "ch11-latest-95-2y-01-1-30"
-      ]
     },
     {
       "scope": "97 年二技電機類、電子類共卷第 37 題",
