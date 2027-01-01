@@ -16129,5 +16129,791 @@
         ]
       }
     }
+  },
+  {
+    "originalId": "ch11-latest-104-38",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 38,
+    "page": "7",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 7,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-38",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 38,
+      "year": 104,
+      "page": "7",
+      "stem": "如圖（十三）所示之電路，在 t＝0 秒時將開關 S 閉合，若電容器的電壓 v_c 初值為 12 V，則 S 閉合瞬間的電容器電流 i_c 與充電時間常數分別為何？",
+      "options": [
+        "7 mA，0.2 秒",
+        "7 mA，0.25 秒",
+        "12 mA，0.2 秒",
+        "20 mA，0.4 秒"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 7 頁第 38 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-104-04-1-38.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "S 閉合後，由電容端看進去，開路電壓 V_th＝60×6/(3＋6)＝40 V，等效電阻 R_th＝2 kΩ＋(3 kΩ∥6 kΩ)＝4 kΩ。電容剛閉合時維持 12 V，i_c(0⁺)＝(40－12) V/(4 kΩ)＝7 mA。τ＝R_thC＝4000 Ω×50×10⁻⁶ F＝0.2 秒，選 (A)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "沿電容兩端找等效電路",
+            "text": "所求是流入電容正端、沿圖上箭頭向下的電流。把電容先移開，開關取閉合後的位置，將其餘電路化成一個戴維寧電壓源串聯一個電阻。"
+          },
+          {
+            "title": "分別求等效電壓與電阻",
+            "text": "移開電容時 2 kΩ 支路沒有電流，電容端與 6 kΩ 上端等電位。3 kΩ 和 6 kΩ 分壓得 60×6/(3＋6)＝40 V。求電阻時把理想 60 V 電壓源短路，從電容端看進去是 2 kΩ 串聯 3 kΩ∥6 kΩ，共 4 kΩ。"
+          },
+          {
+            "title": "保留閉合前的 12 V",
+            "text": "電容電壓不能瞬變，所以閉合瞬間仍為 12 V。等效電阻兩端有 40－12＝28 V，i_c(0⁺)＝28 V/4 kΩ＝7 mA。正號符合向下箭頭。"
+          },
+          {
+            "title": "用等效電阻算時間常數",
+            "text": "電容 50 μF 要換成 50×10⁻⁶ F。τ＝4000×50×10⁻⁶＝0.2 s，所以選 (A)。計算時要把全部電阻化成電容端所見的 R_th。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-39",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 39,
+    "page": "7",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 7,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-39",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 39,
+      "year": 104,
+      "page": "7",
+      "stem": "如圖（十四）所示之電路，開關 S 在 t＝0 秒時閉合，若電感器的初始能量為零，則電路時間常數 τ 與 t＝1 秒時之電感器電流 i_L 分別為何？",
+      "options": [
+        "τ＝1 ms，i_L＝2.4 A",
+        "τ＝1 ms，i_L＝1.2 A",
+        "τ＝2 ms，i_L＝2.4 A",
+        "τ＝2 ms，i_L＝1.2 A"
+      ],
+      "answer": 1,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 7 頁第 39 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-104-04-1-39.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "S 閉合後，由電感端看進去，V_th＝12×6/(6＋6)＝6 V，R_th＝2 Ω＋(6 Ω∥6 Ω)＝5 Ω。τ＝L/R_th＝5 mH/5 Ω＝1 ms。i_L(t)＝(6 V/5 Ω)(1－exp(−t/τ))，t＝1 s 時已經過 1000 個時間常數，i_L≈1.2 A，選 (B)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認初值與接通後的電路",
+            "text": "初始能量為零，電感初始電流就是 0 A。閉合後電流從 0 上升，要算上升速度和終值，可從電感的兩端看向左側求戴維寧等效。"
+          },
+          {
+            "title": "求電感端所見的電壓與電阻",
+            "text": "先移開電感，此時 2 Ω 無電流，兩個 6 Ω 將 12 V 平分，得到 6 V。再將獨立電壓源短路，從電感端向左看，2 Ω 串聯兩個 6 Ω 的並聯值，因此 R_th＝2＋3＝5 Ω。"
+          },
+          {
+            "title": "分別求時間常數與終值",
+            "text": "RL 時間常數是 L/R_th，5 mH÷5 Ω＝0.001 s＝1 ms。直流穩態時電感相當於短路，等效電源給的終值為 6 V/5 Ω＝1.2 A。"
+          },
+          {
+            "title": "把 1 秒換成時間常數的倍數",
+            "text": "1 s ÷ 0.001 s＝1000。電流由 0 上升到終值的公式為 i_L(t)＝1.2(1－exp(−t/τ)) A，到了 1000τ 可視為 1.2 A，確認 (B)。若誤用原電源的 12 V 除以等效電阻，會錯得 2.4 A。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-40",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 40,
+    "page": "7",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 7,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-40",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 40,
+      "year": 104,
+      "page": "7",
+      "stem": "若 v(t)＝100√2 sin(157t−30°) V，則 v(t) 的頻率與有效值分別為何？",
+      "options": [
+        "50 Hz，120 V",
+        "25 Hz，120 V",
+        "50 Hz，100 V",
+        "25 Hz，100 V"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 7 頁第 40 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "角頻率 ω＝157 rad/s，f＝ω/(2π)≈25 Hz。弦波峰值為 100√2 V，除以 √2 得有效值 100 V，選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "從正弦式讀角頻率",
+            "text": "在 sin(ωt＋φ) 中，t 的係數是角頻率 ω，單位 rad/s。每週期有 2π rad，因此 157/(2π)≈25 Hz。"
+          },
+          {
+            "title": "把峰值換成有效值",
+            "text": "正弦前面的 100√2 V 是峰值。弦波的有效值為峰值除以 √2，得 100 V。"
+          },
+          {
+            "title": "核對相位的用途",
+            "text": "−30° 只影響波形在時間軸上的位置，頻率和有效值由前述兩步得到 25 Hz、100 V，選 D。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-41",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 41,
+    "page": "7",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 7,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-41",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 41,
+      "year": 104,
+      "page": "7",
+      "stem": "若 i₁(t)＝4 sin(ωt) A 的相量式為 2√2∠0° A，則 i(t)＝10 cos(ωt−45°) A 的相量式為何？",
+      "options": [
+        "I̅＝10∠−45° A",
+        "I̅＝10∠45° A",
+        "I̅＝5√2∠45° A",
+        "I̅＝5√2∠−45° A"
+      ],
+      "answer": 2,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 7 頁第 41 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "由題給的 i₁ 對照可知相量採正弦基準與有效值。i(t)＝10 sin(ωt＋45°) A，有效值為 10/√2＝5√2 A，所以相量為 5√2∠45° A，選 C。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "用題給範例辨認相量慣例",
+            "text": "4 sin(ωt) 對應 0°，表示採正弦基準。大小 2√2＝4/√2，表示相量用有效值。"
+          },
+          {
+            "title": "把餘弦改寫為正弦",
+            "text": "用 cos θ＝sin(θ＋90°)。原相位 −45° 加上 90°，得到正弦相位 ＋45°。"
+          },
+          {
+            "title": "換算相量大小並選答案",
+            "text": "峰值 10 A 除以 √2 得 5√2 A，搭配 ＋45°，選 C。B 使用了峰值，D 則直接沿用了餘弦角度。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-42",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 42,
+    "page": "7",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 7,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-42",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 42,
+      "year": 104,
+      "page": "7",
+      "stem": "某 RC 串聯電路的輸入電壓為 4 sin(377t) V，若流經電阻的電流為 √2 sin(377t＋45°) A，則電阻約為多少歐姆？",
+      "options": [
+        "4",
+        "3",
+        "2√2",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 7 頁第 42 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "用兩個峰值相除得 |Z|＝4/√2＝2√2 Ω。電流超前電壓 45°，阻抗相角為 −45°，故電阻 R＝|Z|cos(−45°)＝2 Ω，選 (D)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "使用一致的振幅表示",
+            "text": "題目兩個正弦式的係數 4 V 和 √2 A 都是峰值；直接取比可得阻抗大小 2√2 Ω。若改用有效值，電壓與電流都要同時除以 √2。"
+          },
+          {
+            "title": "求出阻抗的相角",
+            "text": "由 Z＝V/I，阻抗相位是電壓相位減去電流相位，等於 0°－45°＝−45°。負角度符合電容性串聯電路。"
+          },
+          {
+            "title": "取實部得到電阻",
+            "text": "RC 串聯的 Z＝R－jX_C，故電阻是阻抗相量的實部，R＝2√2 cos45°＝2 Ω，選 (D)。(C) 的 2√2 Ω 是整個阻抗的大小。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-43",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 43,
+    "page": "7",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 7,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-43",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 43,
+      "year": 104,
+      "page": "7",
+      "stem": "某 RL 並聯電路的電阻 R＝3 Ω，電感抗 X_L＝3 Ω。若總消耗電流為 8 sin(377t) A，則流經電阻的電流為何？",
+      "options": [
+        "4√2 sin(377t＋45°) A",
+        "4√2 sin(377t－45°) A",
+        "4 sin(377t＋45°) A",
+        "4 sin(377t－45°) A"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 7 頁第 43 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "並聯兩支路電壓相同，電阻電流與電壓同相，電感電流落後 90°。R＝X_L 令兩支路電流振幅相等。總電流振幅是單一支路的 √2 倍，且落後電阻電流 45°。故 i_R(t)＝(8/√2) sin(377t＋45°) A＝4√2 sin(377t＋45°) A，選 (A)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認並聯支路",
+            "text": "兩個元件端電壓相同。電阻電流和電壓同相，電感電流則落後電壓 90°。兩支路電流的振幅都是電壓峰值除以 3 Ω，故大小相等。"
+          },
+          {
+            "title": "相量相加求方向與大小",
+            "text": "若把電阻電流畫水平向右，電感電流便垂直向下。相加得到右下方、角度為 −45° 的對角線，大小是任一支路的 √2 倍。"
+          },
+          {
+            "title": "以總電流為相位基準",
+            "text": "題目把總電流寫成 8 sin(377t) A，故其相位為 0°。電阻電流超前總電流 45°，振幅為 8/√2＝4√2 A。"
+          },
+          {
+            "title": "對照振幅與相位",
+            "text": "寫回時域即 (A)。(B) 相位方向相反，(C)、(D) 的 4 A 是支路有效值，不能直接填入峰值的位置。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-44",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 44,
+    "page": "7",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 7,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-44",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 44,
+      "year": 104,
+      "page": "7",
+      "stem": "如圖（十五）所示之電路，若 v_s(t)＝100√2 sin(377t) V，則 v₁(t) 為何？",
+      "options": [
+        "25 sin(377t－30°) V",
+        "25 sin(377t－45°) V",
+        "50 sin(377t－30°) V",
+        "50 sin(377t－45°) V"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 7 頁第 44 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-104-04-1-44.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "並聯支路的導納 Y＝1/10＋1/(j20)＋1/(－j4)＝0.1＋j0.2 S。流過串聯 10 Ω 電阻的電流為 YV₁，所以 V_s＝V₁＋10YV₁，得 V₁/V_s＝1/(2＋j2)＝1/(2√2)∠－45°。輸出峰值為 100√2/(2√2)＝50 V，故 v₁(t)＝50 sin(377t－45°) V，選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "從圖上找輸出端",
+            "text": "先找上方串聯的 10 Ω 電阻。電阻後面的 10 Ω 電阻、j20 Ω 電感抗與 −j4 Ω 電容抗跨在同一對節點，因此三者共享輸出電壓 v₁。"
+          },
+          {
+            "title": "並聯先加導納",
+            "text": "導納是阻抗的倒數，單位為西門子（S）。電阻支路是 0.1 S、電感支路是 −j0.05 S、電容支路是 ＋j0.25 S。相加為 0.1＋j0.2 S，其中 j 代表虛數單位。"
+          },
+          {
+            "title": "用串聯電阻的壓降求分壓比",
+            "text": "流進並聯組合的電流 I＝YV₁。電源電壓等於輸出與串聯電阻壓降之和，所以 V_s＝(1＋10Y)V₁＝(2＋j2)V₁。2＋j2 的大小是 2√2、角度是 ＋45°。取倒數後，大小變成 1/(2√2)，角度變成 −45°。"
+          },
+          {
+            "title": "還原正弦波",
+            "text": "輸入峰值 100√2 V 乘以 1/(2√2) 得 50 V。輸出同樣以 377 rad/s 振盪，較輸入落後 45°。只有 D 同時符合峰值與相位。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-45",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 45,
+    "page": "7",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 7,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-45",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 45,
+      "year": 104,
+      "page": "7",
+      "stem": "某負載電壓為 110√2 sin(314t＋60°) V，電流為 5√2 sin(314t＋30°) A，則該負載的視在功率約為多少 VA？",
+      "options": [
+        "1100",
+        "952.63",
+        "777.82",
+        "550"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 7 頁第 45 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "正弦電壓及電流的有效值分別為 110√2/√2＝110 V、5√2/√2＝5 A。視在功率 |S|＝V_rms I_rms＝550 VA，選 (D)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先確認題目所求",
+            "text": "題目問視在功率，單位為 VA。用電壓與電流的有效值相乘，表達電源須提供的伏安數。"
+          },
+          {
+            "title": "將波形式的峰值換成有效值",
+            "text": "110√2 V 與 5√2 A 是波形式前面的峰值。兩者各除以 √2，分別得 110 V 和 5 A。"
+          },
+          {
+            "title": "相乘後檢查選項",
+            "text": "110×5＝550 VA，選 (D)。(A) 將兩個峰值相乘，(C) 混用峰值與有效值，(B) 等於兩個峰值的乘積再乘 cos30°。相位差 30° 在計算平均功率或虛功率時才會用到。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-46",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 46,
+    "page": "7",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 7,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-46",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 46,
+      "year": 104,
+      "page": "7",
+      "stem": "某 RL 並聯電路的電阻 R＝4 Ω，輸入電壓 V_s＝40∠0° V，若總視在功率大小為 500 VA，則電感抗約為多少歐姆？",
+      "options": [
+        "2.66",
+        "5.33",
+        "10.66",
+        "16"
+      ],
+      "answer": 1,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 7 頁第 46 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "用有效值相量，電阻消耗 P＝40²/4＝400 W。總視在功率為 500 VA，故感性虛功率 Q＝√(500²－400²)＝300 var。電感兩端同為 40 V，Q＝V²/X_L，得 X_L＝1600/300≈5.33 Ω，選 (B)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認哪個元件負責哪種功率",
+            "text": "兩元件並聯，端電壓有效值皆為 40 V。理想電阻消耗平均功率，理想電感的平均功率為零，但吸收正的感性虛功率。"
+          },
+          {
+            "title": "從電阻支路算出平均功率",
+            "text": "P＝V_rms²/R＝40²/4＝400 W。它就是整個並聯電路的平均功率。"
+          },
+          {
+            "title": "用功率三角形求虛功率",
+            "text": "視在功率 500 VA 是功率三角形的斜邊，P＝400 W 是水平邊。感性虛功率取正值，Q＝√(500²－400²)＝300 var。"
+          },
+          {
+            "title": "用電感支路算感抗",
+            "text": "電感電流大小是 40/X_L A，且與電壓相差 90°。故 Q＝40×(40/X_L)，解得 X_L＝1600/300≈5.33 Ω，選 (B)。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-47",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 47,
+    "page": "8",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 8,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-47",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 47,
+      "year": 104,
+      "page": "8",
+      "stem": "RLC 串聯電路發生諧振時，下列敘述何者正確？",
+      "options": [
+        "阻抗最小，功率因數 0.707",
+        "阻抗最小，功率因數 1.0",
+        "阻抗最大，功率因數 0.707",
+        "阻抗最大，功率因數 1.0"
+      ],
+      "answer": 1,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 8 頁第 47 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "串聯阻抗大小為 √[R²＋(X_L−X_C)²]，諧振時 X_L＝X_C，大小取最小值 R。阻抗角為 0°，功率因數 cos 0°＝1.0，選 (B)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "用串聯公式合成阻抗",
+            "text": "R 是實部，電感的＋jX_L 與電容的−jX_C 合為 j(X_L−X_C)。實部與虛部互相垂直。"
+          },
+          {
+            "title": "比較諧振前後的阻抗大小",
+            "text": "在固定電阻下，|Z|＝√[R²＋(X_L−X_C)²]。諧振時淨電抗為零，|Z| 取最小值，排除 (C)、(D)。"
+          },
+          {
+            "title": "由相角求功率因數",
+            "text": "只剩電阻時，電流與電源電壓同相，功率因數為 1.0。0.707 對應約 45° 的相位差，故排除 (A)，選 (B)。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-48",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 48,
+    "page": "8",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 8,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-48",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 48,
+      "year": 104,
+      "page": "8",
+      "stem": "外接電流源 I̅_s＝4∠0° A 的 RLC 並聯電路中，電阻 R＝10 Ω，電感 L＝5 mH，電容 C＝10 μF。當發生諧振時，該電路平均消耗功率約為多少瓦特？",
+      "options": [
+        "80",
+        "160／√2",
+        "160",
+        "160√2"
+      ],
+      "answer": 2,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 8 頁第 48 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "諧振時電感與電容的支路電流相消，電阻支路接收電流源的 4 A 有效值。理想 L、C 的平均功率為零，總平均功率 P＝I_R²R＝4²×10＝160 W，選 (C)。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認電流源與並聯支路",
+            "text": "題目使用交流電流相量，按題目的相量慣例，4 A 為有效值。三個並聯元件的電流相量加總等於電源電流。"
+          },
+          {
+            "title": "使用已給的諧振條件",
+            "text": "L 和 C 的電流大小相等且相位相反。兩支路雖仍有電流，在電源端的相量和為零，因此電阻電流有效值為 4 A。"
+          },
+          {
+            "title": "算電阻吸收的平均功率",
+            "text": "理想電感與電容不消耗平均功率。只算電阻的 P＝I_R²R＝4²×10＝160 W，選 (C)。已是有效值，無需再除以 √2。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-49",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 49,
+    "page": "8",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 8,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-49",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 49,
+      "year": 104,
+      "page": "8",
+      "stem": "如圖（十六）所示之 1φ2W 與 1φ3W 供電系統，其中每一配電線路的等效電阻為 r，單一負載皆為 1 kW。若 1φ2W 系統供電之配電線路損失為 P₂W，1φ3W 系統供電之配電線路損失為 P₃W，則下列敘述何者正確？",
+      "options": [
+        "P₃W＝4P₂W",
+        "P₃W＝3P₂W",
+        "P₃W＝0.5P₂W",
+        "P₃W＝0.25P₂W"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 8 頁第 49 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [
+        "data/ch11-figures/latest-104-04-1-49.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "按圖示的 100 V、1 kW 相同負載比較，設單一負載電流為 I。二線式兩線各流 2I，損失為 2(2I)²r＝8I²r。三線式兩外線各流 I，平衡時中性線電流為零，損失為 2I²r，故 P₃W/P₂W＝1/4，選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先找兩種接線給負載的額定電壓",
+            "text": "圖 (a) 的兩個負載並聯在 100 V 上。圖 (b) 的兩個負載各跨一條外線和中性線，也是每個負載 100 V。按相同負載的額定條件，以 I 表示一個負載的電流。"
+          },
+          {
+            "title": "逐條算二線式導線損失",
+            "text": "兩個負載在同一對導線上並聯，去程和回程各有 2I。每條線的電阻都是 r，兩條合計為 (2I)²r＋(2I)²r＝8I²r。"
+          },
+          {
+            "title": "逐條算三線式導線損失",
+            "text": "每條外線只供應一個負載，電流大小為 I。兩支負載平衡，在中性線的電流相反而抵消，因此總損失為 I²r＋0＋I²r＝2I²r。"
+          },
+          {
+            "title": "求比值",
+            "text": "三線式與二線式的損失比為 2/8＝0.25，選 D。線損按電流平方計算。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch11-latest-104-50",
+    "originalChapter": 11,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 50,
+    "page": "8",
+    "subject": "基本電學",
+    "decision": "排除正式電子學練習並備存",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 8,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm"
+    },
+    "question": {
+      "id": "ch11-latest-104-50",
+      "chapter": 11,
+      "paper": "latest",
+      "number": 50,
+      "year": 104,
+      "page": "8",
+      "stem": "三相平衡 Y 接電源系統，n 為中性點，若線電壓分別為 V_ab＝220√3∠0° V、V_bc＝220√3∠120° V 及 V_ca＝220√3∠−120° V，下列有關相電壓 V_bn 之敘述，何者正確？",
+      "options": [
+        "V_bn＝220∠150° V",
+        "V_bn＝220√3∠150° V",
+        "V_bn＝220∠90° V",
+        "V_bn＝220√3∠90° V"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 8 頁第 50 題。已核對官方原卷與公告答案。官方增補題使用原卷題號，課本對照待查。",
+      "images": [],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "題給角度為 0°、＋120°、−120°，代表 ACB 相序。此相序下 V_bc 比 V_bn 落後 30°，大小為其 √3 倍，故 V_bn＝220∠(120°＋30°)＝220∠150° V，選 A。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認線電壓的相序",
+            "text": "由 ab 到 bc 再到 ca，每次相角增加 120°（以 360° 為一圈），對應 ACB 負相序。題目要找的是 b 對中性點 n 的相電壓。"
+          },
+          {
+            "title": "算相電壓大小",
+            "text": "平衡 Y 接中，線電壓大小等於相電壓大小的 √3 倍。因此相電壓大小是 220√3/√3＝220 V。"
+          },
+          {
+            "title": "以負相序的相量差求角度",
+            "text": "在 ACB 相序下 V_cn 比 V_bn 超前 120°，所以 V_bc＝V_bn(1−1∠120°)。其中 1−1∠120°＝3/2−j√3/2＝√3∠−30°。因此 V_bn 比 V_bc 超前 30°，相角為 150°，選 A。"
+          }
+        ]
+      }
+    }
   }
 ]
