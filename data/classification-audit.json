@@ -1797,26 +1797,128 @@
         "note": "卷首及公告答案使用「電子電路實習」名稱。原卷未逐科標出分段，第 20 題考並聯分激發電機，第 21 題起為二極體、電晶體、運算放大器及 IC 實驗等題。依實際電子電路內容核對。"
       },
       "chapterEvidence": "555 單穩態電路的脈衝寬度"
+    },
+    {
+      "originalId": "ch11-latest-97-04-2-6",
+      "originalChapter": 11,
+      "year": 97,
+      "exam": "04-2",
+      "questionNumber": 6,
+      "page": "3",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDQtMi5wZGY=",
+        "printedPage": 3,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDQtMi1zdGFuZGFyZC5wZGY=",
+        "section": "原卷未逐科標示分段，依卷首考科及題型核對",
+        "note": "卷首及標準答案稱電子電路實習，本題位於第 21 題轉為電腦相關題之前，內容為類比振盪或濾波電路。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "交叉耦合雙電晶體多諧振盪器的方波輸出"
+    },
+    {
+      "originalId": "ch11-latest-97-04-2-7",
+      "originalChapter": 11,
+      "year": 97,
+      "exam": "04-2",
+      "questionNumber": 7,
+      "page": "3",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDQtMi5wZGY=",
+        "printedPage": 3,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDQtMi1zdGFuZGFyZC5wZGY=",
+        "section": "原卷未逐科標示分段，依卷首考科及題型核對",
+        "note": "卷首及標準答案稱電子電路實習，本題位於第 21 題轉為電腦相關題之前，內容為類比振盪或濾波電路。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "運算放大器鬆弛振盪器的非反相端方波"
+    },
+    {
+      "originalId": "ch11-latest-97-04-2-8",
+      "originalChapter": 11,
+      "year": 97,
+      "exam": "04-2",
+      "questionNumber": 8,
+      "page": "3",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDQtMi5wZGY=",
+        "printedPage": 3,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDQtMi1zdGFuZGFyZC5wZGY=",
+        "section": "原卷未逐科標示分段，依卷首考科及題型核對",
+        "note": "卷首及標準答案稱電子電路實習，本題位於第 21 題轉為電腦相關題之前，內容為類比振盪或濾波電路。",
+        "answerNote": "官方標準答案備註改答 A。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "反相施密特觸發器的遲滯電壓與電阻比"
+    },
+    {
+      "originalId": "ch11-latest-97-04-2-9",
+      "originalChapter": 11,
+      "year": 97,
+      "exam": "04-2",
+      "questionNumber": 9,
+      "page": "3",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDQtMi5wZGY=",
+        "printedPage": 3,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDQtMi1zdGFuZGFyZC5wZGY=",
+        "section": "原卷未逐科標示分段，依卷首考科及題型核對",
+        "note": "卷首及標準答案稱電子電路實習，本題位於第 21 題轉為電腦相關題之前，內容為類比振盪或濾波電路。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "施密特振盪器自行起振並週期驅動 LED"
+    },
+    {
+      "originalId": "ch11-latest-97-04-2-16",
+      "originalChapter": 11,
+      "year": 97,
+      "exam": "04-2",
+      "questionNumber": 16,
+      "page": "4",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDQtMi5wZGY=",
+        "printedPage": 4,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/097_4y/downloader.php?obj=OTctNHktMDQtMi1zdGFuZGFyZC5wZGY=",
+        "section": "原卷未逐科標示分段，依卷首考科及題型核對",
+        "note": "卷首及標準答案稱電子電路實習，本題位於第 21 題轉為電腦相關題之前，內容為類比振盪或濾波電路。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "RC 高通與運算放大器緩衝的截止頻率"
+    },
+    {
+      "originalId": "ch11-latest-97-2y-01-1-14",
+      "originalChapter": 11,
+      "year": 97,
+      "exam": "2y-01-1",
+      "questionNumber": 14,
+      "page": "4",
+      "subject": "電子學",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/097_2y/97-2y-01-1.pdf",
+        "printedPage": 4,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/097_2y/97-2y-01-1-standard.pdf",
+        "section": "原卷未逐科標示分段，依卷首考科及題型核對",
+        "alternateAnswerUrl": "https://web1.tcte.edu.tw/EXAM/097_2y/97-2y-02-1-standard.pdf",
+        "note": "與第 13 題共用運算放大器積分電路，前後題型為放大器及二極體等電子學內容。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "運算放大器積分器的低通特性，共用第 13 題圖（五）"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 91 道",
+      "scope": "第十一章其餘 82 道可練習題",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
     },
     {
-      "scope": "第十一章其餘 9 道 97 年題",
-      "reason": "已納入第十一章待稽核總數。續核四技 04-2 第 6 至 9、16 題及二技第 14、36、37、39 題。",
+      "scope": "97 年二技電機類、電子類共卷第 37 題",
+      "reason": "原卷第 8 頁為運算放大器韋恩電橋，相鄰多為電路學，原卷未逐科標示分段。待查試務科目分題資料或可靠課本對照。暫停正式練習，完整題目及歷史紀錄可於備存查閱。",
       "originalIds": [
-        "ch11-latest-97-04-2-9",
-        "ch11-latest-97-04-2-6",
-        "ch11-latest-97-04-2-16",
-        "ch11-latest-97-04-2-7",
-        "ch11-latest-97-04-2-8",
-        "ch11-latest-97-2y-01-1-14",
-        "ch11-latest-97-2y-01-1-37",
-        "ch11-latest-97-2y-01-1-39",
-        "ch11-latest-97-2y-01-1-36"
+        "ch11-latest-97-2y-01-1-37"
       ]
     },
     {
