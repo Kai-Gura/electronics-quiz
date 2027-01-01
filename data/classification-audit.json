@@ -731,11 +731,115 @@
         ]
       },
       "chapterEvidence": "運算放大器一階濾波器的類型與截止頻率"
+    },
+    {
+      "originalId": "ch11-latest-115-39",
+      "originalChapter": 11,
+      "year": 115,
+      "exam": "04-1",
+      "questionNumber": 39,
+      "page": "9",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEucGRm",
+        "printedPage": 9,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEtZ3VpZGUucGRm#page=40",
+        "curriculumCodes": [
+          "電電-專-電子-J-b",
+          "電電-專-電子-K-b"
+        ]
+      },
+      "chapterEvidence": "運算放大器遲滯比較器的遲滯電壓"
+    },
+    {
+      "originalId": "ch11-latest-115-40",
+      "originalChapter": 11,
+      "year": 115,
+      "exam": "04-1",
+      "questionNumber": 40,
+      "page": "9",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEucGRm",
+        "printedPage": 9,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEtZ3VpZGUucGRm#page=41",
+        "curriculumCodes": [
+          "電電-專-電子-K-b"
+        ]
+      },
+      "chapterEvidence": "運算放大器遲滯比較器的輸出波形及頻率"
+    },
+    {
+      "originalId": "ch11-latest-115-49",
+      "originalChapter": 11,
+      "year": 115,
+      "exam": "04-1",
+      "questionNumber": 49,
+      "page": "12",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEucGRm",
+        "printedPage": 12,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEtZ3VpZGUucGRm#page=51",
+        "curriculumCodes": [
+          "電電-實-電子-L-b"
+        ]
+      },
+      "chapterEvidence": "韋恩電橋振盪器的回授增益與頻率"
+    },
+    {
+      "originalId": "ch11-latest-115-50",
+      "originalChapter": 11,
+      "year": 115,
+      "exam": "04-1",
+      "questionNumber": 50,
+      "page": "12",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEucGRm",
+        "printedPage": 12,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEtZ3VpZGUucGRm#page=52",
+        "curriculumCodes": [
+          "電電-實-電子-L-g"
+        ]
+      },
+      "chapterEvidence": "運算放大器串接高通與低通構成的帶通濾波器"
+    },
+    {
+      "originalId": "ch11-latest-115-26",
+      "originalChapter": 11,
+      "year": 115,
+      "exam": "04-1",
+      "questionNumber": 26,
+      "page": "6",
+      "subject": "電子學及電子學實習",
+      "decision": "移至第一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEucGRm",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "guideUrl": "https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEtZ3VpZGUucGRm#page=26",
+        "curriculumCodes": [
+          "電電-專-電子-A-b",
+          "電電-專-電子-B-e",
+          "電電-實-電子-B-b"
+        ]
+      },
+      "targetChapter": 1,
+      "chapterEvidence": "由有效值與平均值求波形因數，對應第一章基本波形"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 259 道",
+      "scope": "第十一章其餘 237 道",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
     },
     {
