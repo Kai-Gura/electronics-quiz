@@ -127,7 +127,7 @@ fetch('ch10.json',{cache:'no-store'}).then(r=>{
   if(!r.ok)throw Error('ch10.json '+r.status);
   return r.json();
 }).then(bank=>{
-  merge(bank);
+  merge(bank,{refreshMoved:true});
   save();
   refresh();
 }).catch(e=>{$('notice').textContent='第十章題庫載入失敗：'+e.message});

@@ -2309,11 +2309,211 @@
       },
       "decision": "保留第十一章",
       "chapterEvidence": "圖（十一）為帶有電晶體跨導受控源的電容三點式振盪器小訊號等效電路，依 L 與兩顆串聯電容求角頻率。"
+    },
+    {
+      "originalId": "ch11-latest-94-03-1-45",
+      "originalChapter": 11,
+      "year": 94,
+      "exam": "03-1",
+      "questionNumber": 45,
+      "page": "8",
+      "subject": "電子學",
+      "decision": "移至第十章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-1.pdf",
+        "printedPage": 8,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-1-standard.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列基本電學、電子學。第 25 題為三相負載，第 26 題起進入半導體，第 43～46 題為運算放大器應用。依實際電路及相鄰題型判定，原卷無逐科標題。"
+      },
+      "chapterEvidence": "辨識單級反相積分器，對應第十章的運算放大器應用。與第 46 題共用圖（十九）。",
+      "targetChapter": 10
+    },
+    {
+      "originalId": "ch11-latest-94-03-1-46",
+      "originalChapter": 11,
+      "year": 94,
+      "exam": "03-1",
+      "questionNumber": 46,
+      "page": "8",
+      "subject": "電子學",
+      "decision": "移至第十章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-1.pdf",
+        "printedPage": 8,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-1-standard.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列基本電學、電子學。第 25 題為三相負載，第 26 題起進入半導體，第 43～46 題為運算放大器應用。依實際電路及相鄰題型判定，原卷無逐科標題。"
+      },
+      "chapterEvidence": "承第 45 題，依反相積分器的輸入與電容初值求輸出。對應第十章，沿用圖（十九）。",
+      "targetChapter": 10
+    },
+    {
+      "originalId": "ch11-latest-94-03-2-28",
+      "originalChapter": 11,
+      "year": 94,
+      "exam": "03-2",
+      "questionNumber": 28,
+      "page": "6",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-2.pdf",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-2-standard.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列電工機械（含實習）及電子電路實習。第 20 題為旋轉機械，第 21 題起為二極體、電晶體及運算放大器實驗。依實際電路及相鄰題型判定，原卷無逐科標題。"
+      },
+      "chapterEvidence": "按鈕觸發 555 單穩態多諧振盪器，依 RC 時間常數求 LED 亮燈時間。"
+    },
+    {
+      "originalId": "ch11-latest-94-03-2-29",
+      "originalChapter": 11,
+      "year": 94,
+      "exam": "03-2",
+      "questionNumber": 29,
+      "page": "6",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-2.pdf",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-2-standard.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列電工機械（含實習）及電子電路實習。第 20 題為旋轉機械，第 21 題起為二極體、電晶體及運算放大器實驗。依實際電路及相鄰題型判定，原卷無逐科標題。"
+      },
+      "chapterEvidence": "由多諧振盪器的 RC 充放電求輸出週期。"
+    },
+    {
+      "originalId": "ch11-latest-94-03-2-37",
+      "originalChapter": 11,
+      "year": 94,
+      "exam": "03-2",
+      "questionNumber": 37,
+      "page": "8",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-2.pdf",
+        "printedPage": 8,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-2-standard.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列電工機械（含實習）及電子電路實習。第 20 題為旋轉機械，第 21 題起為二極體、電晶體及運算放大器實驗。依實際電路及相鄰題型判定，原卷無逐科標題。"
+      },
+      "chapterEvidence": "辨識由運算放大器、兩電阻和兩電容構成的二階主動低通濾波器。"
+    },
+    {
+      "originalId": "ch11-latest-94-03-2-40",
+      "originalChapter": 11,
+      "year": 94,
+      "exam": "03-2",
+      "questionNumber": 40,
+      "page": "8",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-2.pdf",
+        "printedPage": 8,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-2-standard.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列電工機械（含實習）及電子電路實習。第 20 題為旋轉機械，第 21 題起為二極體、電晶體及運算放大器實驗。依實際電路及相鄰題型判定，原卷無逐科標題。"
+      },
+      "chapterEvidence": "由史密特觸發電路的遲滯與正弦輸入辨識方波輸出。"
+    },
+    {
+      "originalId": "ch11-latest-94-04-2-8",
+      "originalChapter": 11,
+      "year": 94,
+      "exam": "04-2",
+      "questionNumber": 8,
+      "page": "3",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-04-2.pdf",
+        "printedPage": 3,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-04-2-standard.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列電子電路實習、計算機概論與微處理機實習。前段含類比電子電路實驗，第 21 題起轉入電腦儲存等資訊題。依實際電路及相鄰題型判定，原卷無逐科標題。"
+      },
+      "chapterEvidence": "辨識運算放大器弛張振盪器的方波輸出，與第 9 題共用圖（四）。"
+    },
+    {
+      "originalId": "ch11-latest-94-04-2-9",
+      "originalChapter": 11,
+      "year": 94,
+      "exam": "04-2",
+      "questionNumber": 9,
+      "page": "3",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-04-2.pdf",
+        "printedPage": 3,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-04-2-standard.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列電子電路實習、計算機概論與微處理機實習。前段含類比電子電路實驗，第 21 題起轉入電腦儲存等資訊題。依實際電路及相鄰題型判定，原卷無逐科標題。"
+      },
+      "chapterEvidence": "由弛張振盪器的電阻分壓求正回授因數，承第 8 題。"
+    },
+    {
+      "originalId": "ch11-latest-94-04-2-10",
+      "originalChapter": 11,
+      "year": 94,
+      "exam": "04-2",
+      "questionNumber": 10,
+      "page": "3",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-04-2.pdf",
+        "printedPage": 3,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-04-2-standard.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列電子電路實習、計算機概論與微處理機實習。前段含類比電子電路實驗，第 21 題起轉入電腦儲存等資訊題。依實際電路及相鄰題型判定，原卷無逐科標題。"
+      },
+      "chapterEvidence": "辨識同相端接受正回授的反相史密特觸發電路，圖（五）也供第 11、12 題使用。"
+    },
+    {
+      "originalId": "ch11-latest-94-04-2-11",
+      "originalChapter": 11,
+      "year": 94,
+      "exam": "04-2",
+      "questionNumber": 11,
+      "page": "3",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-04-2.pdf",
+        "printedPage": 3,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-04-2-standard.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列電子電路實習、計算機概論與微處理機實習。前段含類比電子電路實驗，第 21 題起轉入電腦儲存等資訊題。依實際電路及相鄰題型判定，原卷無逐科標題。"
+      },
+      "chapterEvidence": "由反相史密特觸發電路的門檻及飽和電壓判定輸出狀態，承第 10 題。"
+    },
+    {
+      "originalId": "ch11-latest-94-04-2-12",
+      "originalChapter": 11,
+      "year": 94,
+      "exam": "04-2",
+      "questionNumber": 12,
+      "page": "3",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-04-2.pdf",
+        "printedPage": 3,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-04-2-standard.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列電子電路實習、計算機概論與微處理機實習。前段含類比電子電路實驗，第 21 題起轉入電腦儲存等資訊題。依實際電路及相鄰題型判定，原卷無逐科標題。"
+      },
+      "chapterEvidence": "比較正弦輸入與兩個遲滯門檻，判斷輸出波形，承第 10、11 題。"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 48 道可練習題",
+      "scope": "第十一章其餘 37 道可練習題",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
     },
     {
