@@ -3849,6 +3849,246 @@
         "note": "第 24、25 題是交流電壓及家電電路，第 26～28 題連續考半導體、二極體及整流，第 42 題為二極體全波整流。依中心抽頭全波整流的導通週期求單一二極體平均電流，原卷圖（二十五）對應課本圖（6）。 原卷題意及 ABCD 次序與課本對應，公告答案一致。",
         "originalSource": "課本第2-75頁，最新統測試題第12題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
       }
+    },
+    {
+      "originalId": "ch02-theory-55",
+      "originalChapter": 2,
+      "year": 105,
+      "exam": "04-1",
+      "questionNumber": 2,
+      "page": "2",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "以順向偏壓判斷 PN 接面多數載子的移動。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 2,
+        "section": "第一部分：電子學（第 1 至 25 題）",
+        "note": "以順向偏壓判斷 PN 接面多數載子的移動。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-65頁，歷屆試題／電子學試題第55題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-theory-56",
+      "originalChapter": 2,
+      "year": 105,
+      "exam": "04-1",
+      "questionNumber": 3,
+      "page": "2",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "依 0.7 V 順向壓降計算雙二極體電路的支路電流，原卷圖（一）對應課本圖（26）。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 2,
+        "section": "第一部分：電子學（第 1 至 25 題）",
+        "note": "依 0.7 V 順向壓降計算雙二極體電路的支路電流，原卷圖（一）對應課本圖（26）。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-65頁，歷屆試題／電子學試題第56題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-theory-57",
+      "originalChapter": 2,
+      "year": 106,
+      "exam": "04-1",
+      "questionNumber": 2,
+      "page": "2",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "依兩個背對背稽納二極體的極性計算限流電阻與負載的分流，原卷圖（二）對應課本圖（27）。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 2,
+        "section": "第一部分：電子學（第 1 至 25 題）",
+        "note": "依兩個背對背稽納二極體的極性計算限流電阻與負載的分流，原卷圖（二）對應課本圖（27）。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-65頁，歷屆試題／電子學試題第57題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-theory-58",
+      "originalChapter": 2,
+      "year": 106,
+      "exam": "04-1",
+      "questionNumber": 3,
+      "page": "2",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "由變壓器匝數比與橋式整流求最大逆向電壓，原卷圖（三）對應課本圖（28）。原卷問 D₄，課本問 D₂，四顆理想二極體的最大逆向電壓相同，答案均為 D。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 2,
+        "section": "第一部分：電子學（第 1 至 25 題）",
+        "note": "由變壓器匝數比與橋式整流求最大逆向電壓，原卷圖（三）對應課本圖（28）。原卷問 D₄，課本問 D₂，四顆理想二極體的最大逆向電壓相同，答案均為 D。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-65頁，歷屆試題／電子學試題第58題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-theory-59",
+      "originalChapter": 2,
+      "year": 107,
+      "exam": "04-1",
+      "questionNumber": 3,
+      "page": "2",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "比較橋式與中間抽頭全波整流對二極體耐壓的要求。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 2,
+        "section": "第一部分：電子學（第 1 至 25 題）",
+        "note": "比較橋式與中間抽頭全波整流對二極體耐壓的要求。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-65頁，歷屆試題／電子學試題第59題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-theory-60",
+      "originalChapter": 2,
+      "year": 107,
+      "exam": "04-1",
+      "questionNumber": 4,
+      "page": "2",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "辨認全波整流的交流輸入與直流輸出接線，課本圖形選項 A 至 D 與原卷的電路及次序對應。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 2,
+        "section": "第一部分：電子學（第 1 至 25 題）",
+        "note": "辨認全波整流的交流輸入與直流輸出接線，課本圖形選項 A 至 D 與原卷的電路及次序對應。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-65頁，歷屆試題／電子學試題第60題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-theory-61",
+      "originalChapter": 2,
+      "year": 108,
+      "exam": "04-1",
+      "questionNumber": 3,
+      "page": "2",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "以矽二極體的負溫度係數估算順向電壓降。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 2,
+        "section": "第一部分：電子學（第 1 至 25 題）",
+        "note": "以矽二極體的負溫度係數估算順向電壓降。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-66頁，歷屆試題／電子學試題第61題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-theory-62",
+      "originalChapter": 2,
+      "year": 108,
+      "exam": "04-1",
+      "questionNumber": 4,
+      "page": "2",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "求理想單相橋式全波整流的漣波百分率。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 2,
+        "section": "第一部分：電子學（第 1 至 25 題）",
+        "note": "求理想單相橋式全波整流的漣波百分率。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-66頁，歷屆試題／電子學試題第62題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-theory-63",
+      "originalChapter": 2,
+      "year": 109,
+      "exam": "04-1",
+      "questionNumber": 15,
+      "page": "5",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "判斷橋式整流中兩個二極體斷路後的輸出波形，原卷圖（十二）對應課本圖（29），並核對 A 至 D 波形與標示。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEucGRm",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 2,
+        "section": "第一部分：電子學（第 1 至 25 題）",
+        "note": "判斷橋式整流中兩個二極體斷路後的輸出波形，原卷圖（十二）對應課本圖（29），並核對 A 至 D 波形與標示。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-66頁，歷屆試題／電子學試題第63題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-theory-64",
+      "originalChapter": 2,
+      "year": 109,
+      "exam": "04-1",
+      "questionNumber": 16,
+      "page": "6",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "判斷稽納二極體尚未崩潰時支路電流與功率，原卷圖（十三）對應課本圖（30）。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEucGRm",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 2,
+        "section": "第一部分：電子學（第 1 至 25 題）",
+        "note": "判斷稽納二極體尚未崩潰時支路電流與功率，原卷圖（十三）對應課本圖（30）。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-66頁，歷屆試題／電子學試題第64題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-theory-65",
+      "originalChapter": 2,
+      "year": 110,
+      "exam": "04-1",
+      "questionNumber": 2,
+      "page": "2",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "依矽二極體障壁電壓的溫度係數反推接面溫度。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 2,
+        "section": "第一部分：電子學（第 1 至 25 題）",
+        "note": "依矽二極體障壁電壓的溫度係數反推接面溫度。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-66頁，歷屆試題／電子學試題第65題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-theory-66",
+      "originalChapter": 2,
+      "year": 110,
+      "exam": "04-1",
+      "questionNumber": 3,
+      "page": "2",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "以最大崩潰電流及負載電流計算最小限流電阻，原卷圖（二）對應課本圖（31）。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 2,
+        "section": "第一部分：電子學（第 1 至 25 題）",
+        "note": "以最大崩潰電流及負載電流計算最小限流電阻，原卷圖（二）對應課本圖（31）。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-66頁，歷屆試題／電子學試題第66題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
     }
   ],
   "pending": [
@@ -3981,8 +4221,8 @@
       ]
     },
     {
-      "scope": "第二章其餘 107 道可練習題及第三至第十章",
-      "reason": "第二章先完成課本最新統測題的原卷對照，接續核對歷屆電子學試題及實習題。第一章題圖仍排在最後。"
+      "scope": "第二章其餘 95 道可練習題及第三至第十章",
+      "reason": "第二章已核彙編最新題及課本歷屆第 55～66 題，續查歷屆第 1～54 題和實習題。第一章題圖仍排在最後。"
     }
   ],
   "outOfScopeNotInBank": [
