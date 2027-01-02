@@ -3640,6 +3640,215 @@
       },
       "decision": "保留第一章",
       "chapterEvidence": "原卷無逐科標題。本題在第 26 至 38 題的半導體與電子電路題群內，緊鄰電晶體接腳量測及 NMOS 放大器。第 25 題為數位加法器，第 39 題起轉入 RLC 與配線相關題型。實驗室火災分類符合第一章實習安全。 原卷題幹、ABCD 與課本第 15 題相符，公告答案與課本一致。"
+    },
+    {
+      "originalId": "ch02-latest-01",
+      "originalChapter": 2,
+      "year": 111,
+      "exam": "04-1",
+      "questionNumber": 27,
+      "page": "7",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "稽納穩壓並聯負載的最小電阻，原卷圖（十九）對應課本圖（1）。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+        "printedPage": 7,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "section": "依卷首考科與各年度實際題型核對，原卷無逐科標題",
+        "note": "第 24、25 題是串聯諧振題組，第 27 題起可見稽納穩壓，後續有 BJT 及整流等電子學應用。稽納穩壓並聯負載的最小電阻，原卷圖（十九）對應課本圖（1）。 原卷題意及 ABCD 次序與課本對應，公告答案一致。",
+        "originalSource": "課本第2-74頁，最新統測試題第1題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-latest-02",
+      "originalChapter": 2,
+      "year": 111,
+      "exam": "04-1",
+      "questionNumber": 43,
+      "page": "11",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "依鋸齒波的最大及最小輸出電壓求橋式整流濾波的漣波百分率。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+        "printedPage": 11,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "section": "依卷首考科與各年度實際題型核對，原卷無逐科標題",
+        "note": "第 24、25 題是串聯諧振題組，第 27 題起可見稽納穩壓，後續有 BJT 及整流等電子學應用。依鋸齒波的最大及最小輸出電壓求橋式整流濾波的漣波百分率。 原卷題意及 ABCD 次序與課本對應，公告答案一致。",
+        "originalSource": "課本第2-74頁，最新統測試題第2題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-latest-03",
+      "originalChapter": 2,
+      "year": 112,
+      "exam": "04-1",
+      "questionNumber": 27,
+      "page": "6",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "辨認 P 型矽半導體摻雜及載子特性。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "section": "依卷首考科與各年度實際題型核對，原卷無逐科標題",
+        "note": "第 24、25 題是直流負載題組，第 27、28 題是半導體及稽納穩壓，末段的整流題與示波器、MOSFET 實習相鄰。辨認 P 型矽半導體摻雜及載子特性。 原卷題意及 ABCD 次序與課本對應，公告答案一致。",
+        "originalSource": "課本第2-74頁，最新統測試題第3題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-latest-04",
+      "originalChapter": 2,
+      "year": 112,
+      "exam": "04-1",
+      "questionNumber": 28,
+      "page": "6",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "以崩潰膝點電流及最大額定功率判斷稽納穩壓的輸入電壓範圍，原卷圖（十五）對應課本圖（2）。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "section": "依卷首考科與各年度實際題型核對，原卷無逐科標題",
+        "note": "第 24、25 題是直流負載題組，第 27、28 題是半導體及稽納穩壓，末段的整流題與示波器、MOSFET 實習相鄰。以崩潰膝點電流及最大額定功率判斷稽納穩壓的輸入電壓範圍，原卷圖（十五）對應課本圖（2）。 原卷題意及 ABCD 次序與課本對應，公告答案一致。",
+        "originalSource": "課本第2-74頁，最新統測試題第4題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-latest-05",
+      "originalChapter": 2,
+      "year": 112,
+      "exam": "04-1",
+      "questionNumber": 45,
+      "page": "11",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "辨認中間抽頭全波整流的輸出週期，原卷圖（二十六）對應課本圖（3）。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm",
+        "printedPage": 11,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "section": "依卷首考科與各年度實際題型核對，原卷無逐科標題",
+        "note": "第 24、25 題是直流負載題組，第 27、28 題是半導體及稽納穩壓，末段的整流題與示波器、MOSFET 實習相鄰。辨認中間抽頭全波整流的輸出週期，原卷圖（二十六）對應課本圖（3）。 原卷題意及 ABCD 次序與課本對應，公告答案一致。",
+        "originalSource": "課本第2-74頁，最新統測試題第5題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-latest-07",
+      "originalChapter": 2,
+      "year": 113,
+      "exam": "04-1",
+      "questionNumber": 26,
+      "page": "7",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "求橋式全波整流的直流平均值及逆向峰值電壓，原卷圖（十八）對應課本圖（5）。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm",
+        "printedPage": 7,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "section": "依卷首考科與各年度實際題型核對，原卷無逐科標題",
+        "note": "第 25 題考電鍋的電源故障，第 26 題是橋式二極體整流，後續進入 BJT 等電子學應用。求橋式全波整流的直流平均值及逆向峰值電壓，原卷圖（十八）對應課本圖（5）。 原卷題意及 ABCD 次序與課本對應，公告答案一致。",
+        "originalSource": "課本第2-75頁，最新統測試題第7題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-latest-08",
+      "originalChapter": 2,
+      "year": 113,
+      "exam": "04-1",
+      "questionNumber": 43,
+      "page": "10",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "判斷全波整流後的漣波如何隨濾波電容改變。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm",
+        "printedPage": 10,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "section": "依卷首考科與各年度實際題型核對，原卷無逐科標題",
+        "note": "第 25 題考電鍋的電源故障，第 26 題是橋式二極體整流，後續進入 BJT 等電子學應用。判斷全波整流後的漣波如何隨濾波電容改變。 原卷題意及 ABCD 次序與課本對應，公告答案一致。",
+        "originalSource": "課本第2-75頁，最新統測試題第8題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-latest-09",
+      "originalChapter": 2,
+      "year": 114,
+      "exam": "04-1",
+      "questionNumber": 26,
+      "page": "6",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "辨認外質半導體的摻雜、多數載子與電中性。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "section": "依卷首考科與各年度實際題型核對，原卷無逐科標題",
+        "note": "第 24、25 題是交流電壓及家電電路，第 26～28 題連續考半導體、二極體及整流，第 42 題為二極體全波整流。辨認外質半導體的摻雜、多數載子與電中性。 原卷題意及 ABCD 次序與課本對應，公告答案一致。",
+        "originalSource": "課本第2-75頁，最新統測試題第9題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-latest-10",
+      "originalChapter": 2,
+      "year": 114,
+      "exam": "04-1",
+      "questionNumber": 27,
+      "page": "6",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "求理想橋式全波整流輸出波形的有效值與平均值之比。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "section": "依卷首考科與各年度實際題型核對，原卷無逐科標題",
+        "note": "第 24、25 題是交流電壓及家電電路，第 26～28 題連續考半導體、二極體及整流，第 42 題為二極體全波整流。求理想橋式全波整流輸出波形的有效值與平均值之比。 原卷題意及 ABCD 次序與課本對應，公告答案一致。",
+        "originalSource": "課本第2-75頁，最新統測試題第10題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-latest-11",
+      "originalChapter": 2,
+      "year": 114,
+      "exam": "04-1",
+      "questionNumber": 28,
+      "page": "6",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "辨認 PN 接面特性與 LED 的發光機制。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "section": "依卷首考科與各年度實際題型核對，原卷無逐科標題",
+        "note": "第 24、25 題是交流電壓及家電電路，第 26～28 題連續考半導體、二極體及整流，第 42 題為二極體全波整流。辨認 PN 接面特性與 LED 的發光機制。 原卷題意及 ABCD 次序與課本對應，公告答案一致。",
+        "originalSource": "課本第2-75頁，最新統測試題第11題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-latest-12",
+      "originalChapter": 2,
+      "year": 114,
+      "exam": "04-1",
+      "questionNumber": 42,
+      "page": "9",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "依中心抽頭全波整流的導通週期求單一二極體平均電流，原卷圖（二十五）對應課本圖（6）。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm",
+        "printedPage": 9,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "section": "依卷首考科與各年度實際題型核對，原卷無逐科標題",
+        "note": "第 24、25 題是交流電壓及家電電路，第 26～28 題連續考半導體、二極體及整流，第 42 題為二極體全波整流。依中心抽頭全波整流的導通週期求單一二極體平均電流，原卷圖（二十五）對應課本圖（6）。 原卷題意及 ABCD 次序與課本對應，公告答案一致。",
+        "originalSource": "課本第2-75頁，最新統測試題第12題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
     }
   ],
   "pending": [
@@ -3772,8 +3981,8 @@
       ]
     },
     {
-      "scope": "第二至第十章",
-      "reason": "第一章可練習題的科目與章節已逐題核對，未釐清題目按 ID 列待查。依序稽核第二至第十章，第一章題圖仍排在最後。"
+      "scope": "第二章其餘 107 道可練習題及第三至第十章",
+      "reason": "第二章先完成課本最新統測題的原卷對照，接續核對歷屆電子學試題及實習題。第一章題圖仍排在最後。"
     }
   ],
   "outOfScopeNotInBank": [
