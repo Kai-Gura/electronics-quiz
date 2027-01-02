@@ -3015,18 +3015,66 @@
       },
       "decision": "保留第十一章",
       "chapterEvidence": "估算圖（二十二）信號線被動 RC 低通網路的時域延遲，對應濾波網路的時間常數。"
+    },
+    {
+      "originalId": "ch11-theory-21",
+      "originalChapter": 11,
+      "year": 107,
+      "exam": "04-1",
+      "questionNumber": 23,
+      "page": "11-62",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTEucGRm",
+        "printedPage": 5,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "note": "課本電子學試題第 21 題，印刷答案與官方公告一致。"
+      },
+      "chapterEvidence": "圖（十三）與課本圖（14）對照，考三節 RC 相移振盪器的振盪頻率。"
+    },
+    {
+      "originalId": "ch11-theory-22",
+      "originalChapter": 11,
+      "year": 107,
+      "exam": "04-1",
+      "questionNumber": 24,
+      "page": "11-63",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTEucGRm",
+        "printedPage": 5,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "note": "課本電子學試題第 22 題，印刷答案與官方公告一致。"
+      },
+      "chapterEvidence": "圖（十四）與課本圖（15）對照，考雙電晶體交叉耦合多諧振盪器週期。"
+    },
+    {
+      "originalId": "ch11-theory-23",
+      "originalChapter": 11,
+      "year": 107,
+      "exam": "04-1",
+      "questionNumber": 25,
+      "page": "11-63",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTEucGRm",
+        "printedPage": 5,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "note": "課本電子學試題第 23 題，印刷答案與官方公告一致。"
+      },
+      "chapterEvidence": "圖（十五）與課本圖（16）對照，考非反相施密特觸發器的遲滯電壓。"
     }
   ],
   "pending": [
-    {
-      "scope": "第十一章其餘 3 道可練習題",
-      "reason": "續核課本第 11-62、11-63 頁電子學第 21～23 題，依來源與原卷查證。",
-      "originalIds": [
-        "ch11-theory-21",
-        "ch11-theory-22",
-        "ch11-theory-23"
-      ]
-    },
     {
       "scope": "91 年四技 04-2 第 18 題",
       "reason": "原卷第 4 頁第 18 題只考 UJT 的射極峰點電壓與基極間電壓。卷首兼列工業電子實習與電子電路實習，題中無振盪器，附近另有 SCR、邏輯家族及正反器題，卷面無逐科標示。待查逐題命題資料或課本對照，暫停正式練習並完整備存。",
@@ -3066,7 +3114,7 @@
     },
     {
       "scope": "第一至第十章",
-      "reason": "第十一章確認後依同一準則稽核。"
+      "reason": "第十一章仍有 7 道科目待查題於備存。其餘題已逐題處理，下一批從第一章開始稽核科目與章節，並續留上述待查項目。第一章題圖維持最後處理。"
     }
   ],
   "outOfScopeNotInBank": [
