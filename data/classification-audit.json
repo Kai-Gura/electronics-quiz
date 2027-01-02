@@ -3072,6 +3072,82 @@
         "note": "課本電子學試題第 23 題，印刷答案與官方公告一致。"
       },
       "chapterEvidence": "圖（十五）與課本圖（16）對照，考非反相施密特觸發器的遲滯電壓。"
+    },
+    {
+      "originalId": "ch01-theory-10",
+      "originalChapter": 1,
+      "year": 104,
+      "exam": "04-1",
+      "questionNumber": 1,
+      "page": "2",
+      "subject": "電子學",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "note": "比較同頻正弦與餘弦信號的相位差，呼應第一章基本波形。對照課本電子學第 10 題，原紀錄已核對課本印刷答案。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "比較同頻正弦與餘弦信號的相位差，呼應第一章基本波形。"
+    },
+    {
+      "originalId": "ch01-theory-11",
+      "originalChapter": 1,
+      "year": 105,
+      "exam": "04-1",
+      "questionNumber": 1,
+      "page": "2",
+      "subject": "電子學",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "note": "由脈波的高、低電平與平均值反推工作週期，呼應第一章基本波形。對照課本電子學第 11 題，原紀錄已核對課本印刷答案。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "由脈波的高、低電平與平均值反推工作週期，呼應第一章基本波形。"
+    },
+    {
+      "originalId": "ch01-theory-12",
+      "originalChapter": 1,
+      "year": 106,
+      "exam": "04-1",
+      "questionNumber": 1,
+      "page": "2",
+      "subject": "電子學",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "note": "由週期波形的導通時間 T₁ 與關斷時間 T₂ 求工作週期，呼應第一章基本波形。對照課本電子學第 12 題，原紀錄已核對課本印刷答案。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "由週期波形的導通時間 T₁ 與關斷時間 T₂ 求工作週期，呼應第一章基本波形。"
+    },
+    {
+      "originalId": "ch01-theory-14",
+      "originalChapter": 1,
+      "year": 110,
+      "exam": "04-1",
+      "questionNumber": 1,
+      "page": "2",
+      "subject": "電子學",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "sectionPage": 2,
+        "section": "第一部份：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/110_4y/downloader.php?obj=MTEwLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "note": "由脈波寬度與頻率求平均值，呼應第一章基本波形。對照課本電子學第 14 題，原紀錄已核對課本印刷答案。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "由脈波寬度與頻率求平均值，呼應第一章基本波形。"
     }
   ],
   "pending": [
@@ -3113,8 +3189,8 @@
       ]
     },
     {
-      "scope": "第一至第十章",
-      "reason": "第十一章仍有 7 道科目待查題於備存。其餘題已逐題處理，下一批從第一章開始稽核科目與章節，並續留上述待查項目。第一章題圖維持最後處理。"
+      "scope": "第一章其餘 53 道可練習題及第二至第十章",
+      "reason": "第一章先稽核可對應原卷的題目，優先查 04-1 基本電學分段及 03-2、04-2 實習分段，續核第一章其餘題後依序稽核第二至第十章。第一章題圖仍排在最後。"
     }
   ],
   "outOfScopeNotInBank": [

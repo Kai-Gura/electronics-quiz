@@ -20570,5 +20570,191 @@
         ]
       }
     }
+  },
+  {
+    "originalId": "ch01-latest-104-40",
+    "originalChapter": 1,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 40,
+    "page": "7",
+    "subject": "基本電學",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 7,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "note": "由弦波的角頻率和振幅求頻率及有效值。第十一章的同卷同題副本（ch11-latest-104-40）已備存，本次另保留第一章原 ID 與完整題目，以查閱既有學習紀錄。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch01-latest-104-40",
+      "chapter": 1,
+      "paper": "latest",
+      "number": 40,
+      "year": 104,
+      "page": "7",
+      "stem": "若 v(t)＝100√2 sin(157t−30°) V，則 v(t) 的頻率與有效值分別為何？",
+      "options": [
+        "50 Hz，120 V",
+        "25 Hz，120 V",
+        "50 Hz，100 V",
+        "25 Hz，100 V"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 7 頁第 40 題，已核對原卷及公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "角頻率 ω＝157 rad/s，故 f＝ω／(2π)≈25 Hz。正弦電壓的有效值為峰值 100√2 V 除以 √2，即 100 V，選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "從正弦式子讀取資料",
+            "text": "與 v(t)＝Vp sin(ωt＋φ) 比較，Vp＝100√2 V，ω＝157 rad/s，φ＝−30°。相位角決定起始位置。"
+          },
+          {
+            "title": "把角頻率換成頻率",
+            "text": "完整一週有 2π rad，因此 f＝157／(2π) Hz≈25 Hz。"
+          },
+          {
+            "title": "把峰值換成有效值",
+            "text": "這是無直流偏移的正弦波，有效值為 Vp／√2，代入 100√2 V 得 100 V。"
+          },
+          {
+            "title": "比對兩個數值",
+            "text": "25 Hz 與 100 V 必須同時符合，選 D。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch01-latest-104-41",
+    "originalChapter": 1,
+    "year": 104,
+    "exam": "04-1",
+    "questionNumber": 41,
+    "page": "7",
+    "subject": "基本電學",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+      "printedPage": 7,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "note": "採用正弦基準將交流電流轉換為相量。第十一章的同卷同題副本（ch11-latest-104-41）已備存，本次另保留第一章原 ID 與完整題目，以查閱既有學習紀錄。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch01-latest-104-41",
+      "chapter": 1,
+      "paper": "latest",
+      "number": 41,
+      "year": 104,
+      "page": "7",
+      "stem": "若 i₁(t)＝4 sin(ωt) A 的相量式為 2√2∠0° A，則 i(t)＝10 cos(ωt−45°) A 的相量式為何？",
+      "options": [
+        "I＝10∠−45° A",
+        "I＝10∠45° A",
+        "I＝5√2∠45° A",
+        "I＝5√2∠−45° A"
+      ],
+      "answer": 2,
+      "explanation": "",
+      "source": "104 年統測 04-1 原卷第 7 頁第 41 題，已核對原卷及公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "題目採正弦基準及有效值。cos(ωt−45°)＝sin(ωt＋45°)，有效值為 10／√2＝5√2 A，因此 I＝5√2∠45° A，選 C。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "從題目給的相量找基準",
+            "text": "4 sin(ωt) A 對應 0°，表示採用正弦基準。相量大小 2√2 A 等於 4／√2 A，表示使用有效值。"
+          },
+          {
+            "title": "把餘弦轉為正弦",
+            "text": "利用 cos θ＝sin(θ＋90°)，將相位 −45° 加上 90° 得 ＋45°。"
+          },
+          {
+            "title": "換算相量大小",
+            "text": "10 A 是峰值，正弦波有效值等於峰值除以 √2，得到 5√2 A。"
+          },
+          {
+            "title": "組合大小與相位",
+            "text": "相量是 5√2∠45° A。A、B 用了峰值，D 沿用了轉換前的角度，選 C。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch01-latest-105-42",
+    "originalChapter": 1,
+    "year": 105,
+    "exam": "04-1",
+    "questionNumber": 42,
+    "page": "7",
+    "subject": "基本電學",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEucGRm",
+      "printedPage": 7,
+      "sectionPage": 5,
+      "section": "第二部份：基本電學（第 26 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+      "note": "求週期內分段直流電壓的平均值。第十一章的同卷同題副本（ch11-latest-105-42）已備存，本次另保留第一章原 ID 與完整題目，以查閱既有學習紀錄。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch01-latest-105-42",
+      "chapter": 1,
+      "paper": "latest",
+      "number": 42,
+      "year": 105,
+      "page": "7",
+      "stem": "有一週期性電壓波形，其週期為 20 ms，每一週期中有 10 ms 的固定直流電壓 100 V、5 ms 的固定直流電壓 −40 V 及 5 ms 的 0 V 電壓，請問此電壓波形之平均值為何？",
+      "options": [
+        "100 V",
+        "70 V",
+        "50 V",
+        "40 V"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "105 年統測 04-1 原卷第 7 頁第 42 題，已核對原卷及公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "依各電壓維持時間加權，Vav＝(100×10＋(−40)×5＋0×5)／20＝40 V，選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "列出完整週期",
+            "text": "100 V 維持 10 ms，−40 V 維持 5 ms，0 V 維持 5 ms。三段時間相加正好是 20 ms。"
+          },
+          {
+            "title": "各段電壓乘上時間",
+            "text": "三段的電壓時間乘積依序為 1000、−200、0 V·ms。負電壓的貢獻為負。"
+          },
+          {
+            "title": "除以整週期",
+            "text": "總和 800 V·ms 除以 20 ms 得 40 V。0 V 那段雖不增加分子，仍需計入週期。"
+          },
+          {
+            "title": "核對選項",
+            "text": "50 V 只計了正電壓的貢獻。加上負電壓的貢獻後，答案是 40 V，選 D。"
+          }
+        ]
+      }
+    }
   }
 ]
