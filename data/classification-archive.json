@@ -20756,5 +20756,291 @@
         ]
       }
     }
+  },
+  {
+    "originalId": "ch01-latest-111-04-2-35",
+    "originalChapter": 1,
+    "year": 111,
+    "exam": "04-2",
+    "questionNumber": 35,
+    "page": "9",
+    "subject": "資電類專業科目（二）",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTIucGRm",
+      "printedPage": 9,
+      "sectionPage": 1,
+      "section": "卷首列微處理機、數位邏輯設計、程式設計實習，原卷未逐科標示分段。",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTItc3RhbmRhcmQucGRm",
+      "note": "考實習工場安全衛生。相鄰為同步計數器與 C 語言，卷首列微處理機、數位邏輯設計、程式設計實習。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch01-latest-111-04-2-35",
+      "chapter": 1,
+      "paper": "latest",
+      "number": 35,
+      "year": 111,
+      "page": "9",
+      "stem": "關於實習工場安全與衛生的敘述，下列何者錯誤？",
+      "options": [
+        "通電中的變壓器起火燃燒，可以使用二氧化碳滅火器來撲滅",
+        "實習工場的消毒酒精起火燃燒，此為 B 類火災",
+        "燒燙傷急救的實施步驟依序為「沖、脫、泡、蓋、送」",
+        "心肺復甦術的實施步驟依序為「叫、叫、A、B、C、D」"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "111 年統測 04-2 原卷第 9 頁第 35 題，已核對原卷及公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "原題所採用的 CPR 口訣為「叫、叫、C、A、B、D」，兩個「叫」之後先做胸部按壓。D 把 A、B 放在 C 之前，故選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "確定題目方向",
+            "text": "題目要選錯誤敘述。先將前兩項依火災種類判斷，後兩項依題目所考的急救口訣判斷。"
+          },
+          {
+            "title": "判斷 A、B",
+            "text": "A 的變壓器仍帶電，二氧化碳滅火器屬原題對應的電氣火災用滅火器。B 的酒精是可燃液體，屬 B 類火災。"
+          },
+          {
+            "title": "比對 C、D 的順序",
+            "text": "C 符合燒燙傷考題口訣。D 的 CPR 口訣把呼吸道 A、呼吸 B 都排在胸部按壓 C 前面，與「叫、叫、C、A、B、D」不同，選 D。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch01-latest-112-04-2-35",
+    "originalChapter": 1,
+    "year": 112,
+    "exam": "04-2",
+    "questionNumber": 35,
+    "page": "9",
+    "subject": "資電類專業科目（二）",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTIucGRm",
+      "printedPage": 9,
+      "sectionPage": 1,
+      "section": "卷首列微處理機、數位邏輯設計、程式設計實習，原卷未逐科標示分段。",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTItc3RhbmRhcmQucGRm",
+      "note": "考電腦教室安全。相鄰為循序邏輯電路與 C 語言，卷首列微處理機、數位邏輯設計、程式設計實習。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch01-latest-112-04-2-35",
+      "chapter": 1,
+      "paper": "latest",
+      "number": 35,
+      "year": 112,
+      "page": "9",
+      "stem": "有關電腦教室的安全注意事項，下列敘述何者正確？",
+      "options": [
+        "電腦教室內發生火災，應立即離開教室但不用通報學校環安室或老師",
+        "教室內發現同學因觸電倒地，應立即對他進行 CPR 急救",
+        "AED 裝置是急救的電擊設備，用於 CPR（叫叫 CABD）中的 D 步驟",
+        "同學在教室內打翻可燃性塗料引起火災，應立即潑水灌救"
+      ],
+      "answer": 2,
+      "explanation": "",
+      "source": "112 年統測 04-2 原卷第 9 頁第 35 題，已核對原卷及公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "AED 是自動體外心臟電擊去顫器，D 代表去顫（Defibrillation），因此選 C。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "分清 A 與 B 的問題",
+            "text": "A 忽略火災通報。B 省略先確認現場安全及隔離電源的必要條件，也未先確認傷者情況。"
+          },
+          {
+            "title": "把 AED 對到正確步驟",
+            "text": "C 指胸部按壓，A 指呼吸道，B 指呼吸，D 指去顫。AED 對應去顫，因此 C 正確。"
+          },
+          {
+            "title": "檢查 D 的做法",
+            "text": "可燃液體引發的火災有擴散風險，立即潑水不能作為通用處理方式。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch01-latest-112-03-2-37",
+    "originalChapter": 1,
+    "year": 112,
+    "exam": "03-2",
+    "questionNumber": 37,
+    "page": "6",
+    "subject": "電工機械、電工機械實習",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTAzLTIucGRm",
+      "printedPage": 6,
+      "sectionPage": 1,
+      "section": "卷首列電工機械、電工機械實習，原卷未逐科標示分段。",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTAzLTItc3RhbmRhcmQucGRm",
+      "note": "考電氣火災的滅火器，位於直流電動機負載特性實驗及變壓器題之間。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch01-latest-112-03-2-37",
+      "chapter": 1,
+      "paper": "latest",
+      "number": 37,
+      "year": 112,
+      "page": "6",
+      "stem": "下列何者為效果最佳之電氣火災用滅火器？",
+      "options": [
+        "潤滑液滅火器",
+        "泡沫滅火器",
+        "水滅火器",
+        "二氧化碳滅火器"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "112 年統測 03-2 原卷第 6 頁第 37 題，已核對原卷及公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "在本題選項中，適用於帶電設備火災的是二氧化碳滅火器。二氧化碳不導電，噴放後也沒有液體殘留，選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認火災情境",
+            "text": "題目是在比較電氣火災的滅火器。若設備帶電，應注意滅火介質會不會形成導電路徑。"
+          },
+          {
+            "title": "逐項對照",
+            "text": "A 的潤滑液不符合本題的電氣火災用滅火介質。B 的一般泡沫及 C 的水含有可能導電的液體，這兩項均不符。"
+          },
+          {
+            "title": "選擇適用的介質",
+            "text": "D 的二氧化碳為不導電的氣體，符合題目的適用條件。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch01-latest-114-03-2-34",
+    "originalChapter": 1,
+    "year": 114,
+    "exam": "03-2",
+    "questionNumber": 34,
+    "page": "6",
+    "subject": "電工機械、電工機械實習",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTAzLTIucGRm",
+      "printedPage": 6,
+      "sectionPage": 1,
+      "section": "卷首列電工機械、電工機械實習，原卷未逐科標示分段。",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTAzLTItc3RhbmRhcmQucGRm",
+      "note": "考火災分類，鄰題為電能轉換及發電設備。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch01-latest-114-03-2-34",
+      "chapter": 1,
+      "paper": "latest",
+      "number": 34,
+      "year": 114,
+      "page": "6",
+      "stem": "關於火災種類，下列敘述何者正確？",
+      "options": [
+        "甲類（A 類）火災即油類火災",
+        "乙類（B 類）火災即電氣火災",
+        "丙類（C 類）火災即普通火災",
+        "丁類（D 類）火災即金屬火災"
+      ],
+      "answer": 3,
+      "explanation": "",
+      "source": "114 年統測 03-2 原卷第 6 頁第 34 題，已核對原卷及公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "依原題採用的火災分類，甲類為普通火災，乙類為油類等火災，丙類為帶電設備火災，丁類為可燃金屬火災，選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "按燃燒物或帶電狀況分類",
+            "text": "紙、木材等一般可燃物對應甲類，因此 A 把油類歸入甲類是錯誤的。油類等可燃液體歸乙類。"
+          },
+          {
+            "title": "辨別丙類",
+            "text": "電氣設備帶電時發生的火災屬丙類，B 把電氣火災寫成乙類，C 又把普通火災寫成丙類。"
+          },
+          {
+            "title": "找出正確配對",
+            "text": "題目中的丁類是可燃金屬起火，例如鎂或鈉燃燒，所以選 D。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch01-latest-115-03-2-36",
+    "originalChapter": 1,
+    "year": 115,
+    "exam": "03-2",
+    "questionNumber": 36,
+    "page": "6",
+    "subject": "電工機械、電工機械實習",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTAzLTIucGRm",
+      "printedPage": 6,
+      "sectionPage": 1,
+      "section": "卷首列電工機械、電工機械實習，原卷未逐科標示分段。",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTAzLTItc3RhbmRhcmQucGRm",
+      "note": "考依燃燒物質辨識火災種類，鄰題為步進電動機及發電機組。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch01-latest-115-03-2-36",
+      "chapter": 1,
+      "paper": "latest",
+      "number": 36,
+      "year": 115,
+      "page": "6",
+      "stem": "關於燃燒物質不同所造成的火災種類，下列敘述何者正確？",
+      "options": [
+        "變壓器失火屬於電氣類火災",
+        "可燃性金屬失火屬於普通類火災",
+        "配電盤失火屬於油類火災",
+        "可燃性液體失火屬於金屬類火災"
+      ],
+      "answer": 0,
+      "explanation": "",
+      "source": "115 年統測 03-2 原卷第 6 頁第 36 題，已核對原卷及公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "依題意，變壓器屬電氣設備，其失火屬電氣類火災。可燃金屬與可燃液體分別歸金屬類與油類，選 A。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認電氣設備",
+            "text": "依原題分類，通電中的變壓器起火屬電氣類，A 符合。配電盤也屬電氣設備，所以 C 的油類分類不符。"
+          },
+          {
+            "title": "辨認金屬與液體",
+            "text": "B 的燃燒物是可燃金屬，應歸金屬類。D 的燃燒物是可燃液體，依此題分類歸油類。"
+          }
+        ]
+      }
+    }
   }
 ]

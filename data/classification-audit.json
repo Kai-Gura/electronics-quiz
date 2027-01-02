@@ -3148,6 +3148,120 @@
       },
       "decision": "保留第一章",
       "chapterEvidence": "由脈波寬度與頻率求平均值，呼應第一章基本波形。"
+    },
+    {
+      "originalId": "ch01-recent-01",
+      "originalChapter": 1,
+      "year": 111,
+      "exam": "04-1",
+      "questionNumber": 26,
+      "page": "7",
+      "subject": "電子學",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+        "printedPage": 7,
+        "sectionPage": 1,
+        "section": "卷首列基本電學、基本電學實習、電子學、電子學實習，原卷未逐科標示分段。",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "note": "考含直流偏移的信號有效值與平均值比。第 25 題仍為串聯諧振基本電學題，第 27 題起連續考二極體與電晶體。對照課本最新統測第 1 題，原紀錄已核對課本印刷答案。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "考含直流偏移的信號有效值與平均值比。第 25 題仍為串聯諧振基本電學題，第 27 題起連續考二極體與電晶體。"
+    },
+    {
+      "originalId": "ch01-recent-02",
+      "originalChapter": 1,
+      "year": 111,
+      "exam": "04-1",
+      "questionNumber": 42,
+      "page": "11",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEucGRm",
+        "printedPage": 11,
+        "sectionPage": 1,
+        "section": "卷首列基本電學、基本電學實習、電子學、電子學實習，原卷未逐科標示分段。",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/111_4y/downloader.php?obj=MTExLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "note": "考實習安全的 CPR 步驟，接在第 41 題運算放大器之後，第 43 題起為整流及後續電子實驗題群。對照課本最新統測第 2 題，原紀錄已核對課本印刷答案。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "考實習安全的 CPR 步驟，接在第 41 題運算放大器之後，第 43 題起為整流及後續電子實驗題群。"
+    },
+    {
+      "originalId": "ch01-recent-04",
+      "originalChapter": 1,
+      "year": 112,
+      "exam": "04-1",
+      "questionNumber": 46,
+      "page": "11",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEucGRm",
+        "printedPage": 11,
+        "sectionPage": 1,
+        "section": "卷首列基本電學、基本電學實習、電子學、電子學實習，原卷未逐科標示分段。",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/112_4y/downloader.php?obj=MTEyLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "note": "考示波器 AC、DC 耦合，位於電子電路量測題群。對照課本最新統測第 4 題，原紀錄已核對課本印刷答案。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "考示波器 AC、DC 耦合，位於電子電路量測題群。"
+    },
+    {
+      "originalId": "ch01-recent-05",
+      "originalChapter": 1,
+      "year": 113,
+      "exam": "04-1",
+      "questionNumber": 42,
+      "page": "10",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEucGRm",
+        "printedPage": 10,
+        "sectionPage": 1,
+        "section": "卷首列基本電學、基本電學實習、電子學、電子學實習，原卷未逐科標示分段。",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/113_4y/downloader.php?obj=MTEzLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "note": "考實習安全的 CPR 步驟，緊接共圖施密特觸發器第 40、41 題，後接第 43 題整流與後續量測實驗。對照課本最新統測第 5 題，原紀錄已核對課本印刷答案。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "考實習安全的 CPR 步驟，緊接共圖施密特觸發器第 40、41 題，後接第 43 題整流與後續量測實驗。"
+    },
+    {
+      "originalId": "ch01-recent-06",
+      "originalChapter": 1,
+      "year": 114,
+      "exam": "04-1",
+      "questionNumber": 40,
+      "page": "9",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEucGRm",
+        "printedPage": 9,
+        "sectionPage": 1,
+        "section": "卷首列基本電學、基本電學實習、電子學、電子學實習，原卷未逐科標示分段。",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/114_4y/downloader.php?obj=MTE0LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "note": "依示波器刻度求信號值及頻率，後續為三用電表與電子電路量測題。對照課本最新統測第 6 題，原紀錄已核對課本印刷答案。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "依示波器刻度求信號值及頻率，後續為三用電表與電子電路量測題。"
+    },
+    {
+      "originalId": "ch01-latest-115-42",
+      "originalChapter": 1,
+      "year": 115,
+      "exam": "04-1",
+      "questionNumber": 42,
+      "page": "10",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEucGRm",
+        "printedPage": 10,
+        "sectionPage": 1,
+        "section": "卷首列基本電學、基本電學實習、電子學、電子學實習，原卷未逐科標示分段。",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/115_4y/downloader.php?obj=MTE1LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "note": "考示波器 DC 耦合，第 41 題為運算放大器，第 43 題起為 BJT 等電子實驗。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "考示波器 DC 耦合，第 41 題為運算放大器，第 43 題起為 BJT 等電子實驗。"
     }
   ],
   "pending": [
@@ -3189,7 +3303,7 @@
       ]
     },
     {
-      "scope": "第一章其餘 53 道可練習題及第二至第十章",
+      "scope": "第一章其餘 42 道可練習題及第二至第十章",
       "reason": "第一章先稽核可對應原卷的題目，優先查 04-1 基本電學分段及 03-2、04-2 實習分段，續核第一章其餘題後依序稽核第二至第十章。第一章題圖仍排在最後。"
     }
   ],
