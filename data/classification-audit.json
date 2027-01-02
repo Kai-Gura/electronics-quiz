@@ -3262,6 +3262,120 @@
       },
       "decision": "保留第一章",
       "chapterEvidence": "考示波器 DC 耦合，第 41 題為運算放大器，第 43 題起為 BJT 等電子實驗。"
+    },
+    {
+      "originalId": "ch01-theory-13",
+      "originalChapter": 1,
+      "year": 107,
+      "exam": "04-2",
+      "questionNumber": 30,
+      "page": "6",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTIucGRm",
+        "printedPage": 6,
+        "sectionPage": 5,
+        "section": "第三部分：電子學實習（第 26 至 37 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTItc3RhbmRhcmQucGRm",
+        "note": "示波器上兩條同頻波形的相位差，對應原卷圖（十三）與課本圖（2）。對應課本原題第 13 題，官方公告與既有課本答案一致。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "示波器上兩條同頻波形的相位差，對應原卷圖（十三）與課本圖（2）。對應課本原題第 13 題，官方公告與既有課本答案一致。"
+    },
+    {
+      "originalId": "ch01-lab-25",
+      "originalChapter": 1,
+      "year": 107,
+      "exam": "03-2",
+      "questionNumber": 22,
+      "page": "3",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTAzLTIucGRm",
+        "printedPage": 3,
+        "sectionPage": 3,
+        "section": "第二部分：電子學實習（第 21 至 35 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTAzLTItc3RhbmRhcmQucGRm",
+        "note": "辨識示波器垂直刻度改變時，波形顯示與實際電壓量測的差異。對應課本原題第 25 題，官方公告與既有課本答案一致。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "辨識示波器垂直刻度改變時，波形顯示與實際電壓量測的差異。對應課本原題第 25 題，官方公告與既有課本答案一致。"
+    },
+    {
+      "originalId": "ch01-lab-26",
+      "originalChapter": 1,
+      "year": 107,
+      "exam": "03-2",
+      "questionNumber": 21,
+      "page": "3",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTAzLTIucGRm",
+        "printedPage": 3,
+        "sectionPage": 3,
+        "section": "第二部分：電子學實習（第 21 至 35 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTAzLTItc3RhbmRhcmQucGRm",
+        "note": "考電子實驗室安全，辨認通電馬達起火屬電氣火災。對應課本原題第 26 題，官方公告與既有課本答案一致。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "考電子實驗室安全，辨認通電馬達起火屬電氣火災。對應課本原題第 26 題，官方公告與既有課本答案一致。"
+    },
+    {
+      "originalId": "ch01-lab-28",
+      "originalChapter": 1,
+      "year": 108,
+      "exam": "03-2",
+      "questionNumber": 21,
+      "page": "4",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTAzLTIucGRm",
+        "printedPage": 4,
+        "sectionPage": 4,
+        "section": "第二部分：電子學實習（第 21 至 35 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTAzLTItc3RhbmRhcmQucGRm",
+        "note": "考電子實驗室安全，判斷仍通電的電器火災不適用的滅火器。對應課本原題第 28 題，官方公告與既有課本答案一致。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "考電子實驗室安全，判斷仍通電的電器火災不適用的滅火器。對應課本原題第 28 題，官方公告與既有課本答案一致。"
+    },
+    {
+      "originalId": "ch01-lab-31",
+      "originalChapter": 1,
+      "year": 109,
+      "exam": "03-2",
+      "questionNumber": 21,
+      "page": "4",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTAzLTIucGRm",
+        "printedPage": 4,
+        "sectionPage": 4,
+        "section": "第二部分：電子學實習（第 21 至 35 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTAzLTItc3RhbmRhcmQucGRm",
+        "note": "考電子實驗室火焰灼傷的急救步驟，對應第一章實習安全。對應課本原題第 31 題，官方公告與既有課本答案一致。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "考電子實驗室火焰灼傷的急救步驟，對應第一章實習安全。對應課本原題第 31 題，官方公告與既有課本答案一致。"
+    },
+    {
+      "originalId": "ch01-latest-108-1",
+      "originalChapter": 1,
+      "year": 108,
+      "exam": "04-1",
+      "questionNumber": 1,
+      "page": "2",
+      "subject": "電子學",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "sectionPage": 2,
+        "section": "第一部分：電子學（第 1 至 25 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "note": "從正弦電壓的角頻率換算頻率，對應第一章基本波形。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "從正弦電壓的角頻率換算頻率，對應第一章基本波形。"
     }
   ],
   "pending": [
@@ -3303,7 +3417,7 @@
       ]
     },
     {
-      "scope": "第一章其餘 42 道可練習題及第二至第十章",
+      "scope": "第一章其餘 32 道可練習題及第二至第十章",
       "reason": "第一章先稽核可對應原卷的題目，優先查 04-1 基本電學分段及 03-2、04-2 實習分段，續核第一章其餘題後依序稽核第二至第十章。第一章題圖仍排在最後。"
     }
   ],

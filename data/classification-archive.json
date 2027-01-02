@@ -21042,5 +21042,167 @@
         ]
       }
     }
+  },
+  {
+    "originalId": "ch01-lab-27",
+    "originalChapter": 1,
+    "year": 107,
+    "exam": "04-2",
+    "questionNumber": 23,
+    "page": "4",
+    "subject": "數位邏輯實習",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTIucGRm",
+      "printedPage": 4,
+      "sectionPage": 3,
+      "section": "第二部分：數位邏輯實習（第 14 至 25 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/107_4y/downloader.php?obj=MTA3LTR5LTA0LTItc3RhbmRhcmQucGRm",
+      "note": "考示波器校準方波的用途。原卷列於數位邏輯實習。對應課本原題第 27 題，官方公告與既有課本答案一致。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch01-lab-27",
+      "year": 107,
+      "number": 27,
+      "chapter": 1,
+      "paper": "lab",
+      "stem": "示波器面板上所提供之校準方波，一般不是用於下列何種功能？",
+      "options": [
+        "校正示波器水平掃描時間檔位",
+        "校正示波器電壓檔位",
+        "校正示波器有效頻寬",
+        "檢查測試棒的衰減檔位"
+      ],
+      "answer": 2,
+      "explanation": "單一校準方波不能完整測定有效頻寬。",
+      "source": "使用者提供課本照片；已核對課本印刷答案；原始統測題號及官方答案待核"
+    }
+  },
+  {
+    "originalId": "ch01-lab-29",
+    "originalChapter": 1,
+    "year": 108,
+    "exam": "04-2",
+    "questionNumber": 18,
+    "page": "4",
+    "subject": "數位邏輯實習",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTIucGRm",
+      "printedPage": 4,
+      "sectionPage": 4,
+      "section": "第二部分：數位邏輯實習（第 14 至 25 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTItc3RhbmRhcmQucGRm",
+      "note": "考示波器觸發 LEVEL 旋鈕。原卷列於數位邏輯實習。對應課本原題第 29 題，官方公告與既有課本答案一致。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch01-lab-29",
+      "year": 108,
+      "number": 29,
+      "chapter": 1,
+      "paper": "lab",
+      "stem": "示波器在觸發部份（TRIGGER）有一個LEVEL旋鈕，對它功能的敘述，下列何者正確？",
+      "options": [
+        "控制輸入觸發信號的阻抗",
+        "控制輸入信號垂直電壓範圍",
+        "控制水平時基線與輸入信號的同步",
+        "控制輸入觸發信號頻寬"
+      ],
+      "answer": 2,
+      "explanation": "LEVEL設定觸發電壓，使掃描與訊號同步。",
+      "source": "使用者提供課本照片；已核對課本印刷答案；原始統測題號及官方答案待核"
+    }
+  },
+  {
+    "originalId": "ch01-lab-30",
+    "originalChapter": 1,
+    "year": 108,
+    "exam": "04-2",
+    "questionNumber": 15,
+    "page": "4",
+    "subject": "數位邏輯實習",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTIucGRm",
+      "printedPage": 4,
+      "sectionPage": 4,
+      "section": "第二部分：數位邏輯實習（第 14 至 25 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/108_4y/downloader.php?obj=MTA4LTR5LTA0LTItc3RhbmRhcmQucGRm",
+      "note": "考火災分類。原卷列於數位邏輯實習。對應課本原題第 30 題，官方公告與既有課本答案一致。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch01-lab-30",
+      "year": 108,
+      "number": 30,
+      "chapter": 1,
+      "paper": "lab",
+      "stem": "火災分類依據燃燒物性質可分四類，對於火災分類的說明，下列何者錯誤？",
+      "options": [
+        "A類火災又稱普通火災，它是由可燃性紙張、油脂塗料等引起的火災",
+        "金屬火災用特種乾粉式滅火器撲滅",
+        "D類火災又稱金屬火災",
+        "由可燃性液體如酒精所致的火災為B類火災"
+      ],
+      "answer": 0,
+      "explanation": "油脂塗料不屬一般A類固體。",
+      "source": "使用者提供課本照片；已核對課本印刷答案；原始統測題號及官方答案待核"
+    }
+  },
+  {
+    "originalId": "ch01-lab-32",
+    "originalChapter": 1,
+    "year": 109,
+    "exam": "03-2",
+    "questionNumber": 45,
+    "page": "9",
+    "subject": "基本電學實習",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTAzLTIucGRm",
+      "printedPage": 9,
+      "sectionPage": 8,
+      "section": "第三部分：基本電學實習（第 36 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/109_4y/downloader.php?obj=MTA5LTR5LTAzLTItc3RhbmRhcmQucGRm",
+      "note": "採用示波器量測純弦波，由格數及刻度求有效值與頻率。原卷列於基本電學實習。對應課本原題第 32 題，官方公告與既有課本答案一致。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch01-lab-32",
+      "year": 109,
+      "number": 32,
+      "chapter": 1,
+      "paper": "lab",
+      "stem": "採用示波器量測純弦波信號，示波器的VOLT/DIV設定於2V/DIV，TIME/DIV設定於0.5ms/DIV，探棒置於×10（衰減10倍）的位置，顯示信號的峰對峰值為4格刻度，每週期時間為4格刻度；若此信號無直流成分，則信號的頻率及電壓有效值各為何？",
+      "options": [
+        "頻率為200Hz，電壓有效值為10√2V",
+        "頻率為200Hz，電壓有效值為40V",
+        "頻率為500Hz，電壓有效值為20√2V",
+        "頻率為500Hz，電壓有效值為40√2V"
+      ],
+      "answer": 2,
+      "explanation": "T=2ms，f=500Hz；Vpp=80V，Vrms=40/√2=20√2V。",
+      "source": "使用者提供課本照片，已核對課本印刷答案及 109 年統測 03-2 原卷第 9 頁第 45 題與公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "週期 T＝4×0.5 ms＝2 ms，因此 f＝500 Hz。V_pp＝4×2 V×10＝80 V，峰值為 40 V，純正弦的有效值為 40/√2＝20√2 V，選 C。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "用水平格數求週期",
+            "text": "每格 0.5 ms，一個週期佔 4 格，故 T＝2 ms＝0.002 s。倒數為 500 Hz。"
+          },
+          {
+            "title": "用垂直格數及探棒倍率求峰對峰值",
+            "text": "峰對峰佔 4 格，示波器刻度換算為 8 V。依題意再乘 ×10 的探棒衰減補償，得到實際 V_pp＝80 V。"
+          },
+          {
+            "title": "先除以二再算正弦有效值",
+            "text": "無直流成分的正弦波峰值為 V_pp/2＝40 V。有效值用峰值除以 √2，得到 20√2 V，選 C。"
+          }
+        ]
+      }
+    }
   }
 ]
