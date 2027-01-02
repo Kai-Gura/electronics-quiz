@@ -21352,5 +21352,632 @@
         ]
       }
     }
+  },
+  {
+    "originalId": "ch01-lab-02",
+    "originalChapter": 1,
+    "year": 98,
+    "exam": "04-2",
+    "questionNumber": 25,
+    "page": "5",
+    "subject": "待查",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMi5wZGY=",
+      "printedPage": 5,
+      "section": "卷首列電子學實習及基本電學實習，題目未標示逐科分段",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMi1zdGFuZGFyZC5wZGY=",
+      "note": "原卷圖（六）對應課本圖（1），考示波器刻度與峰對峰值。前後為電阻耗能、電氣火災與戴維寧等效，可能屬基本電學實習。兩科均會用到示波器，原卷無分段標題。對應課本原題第 2 題，官方公告與既有課本答案一致。"
+    },
+    "decision": "科目待查，暫停正式練習並備存",
+    "question": {
+      "id": "ch01-lab-02",
+      "year": 98,
+      "number": 2,
+      "chapter": 1,
+      "paper": "lab",
+      "stem": "如圖(1)所示為示波器量測之結果，若示波器之水平掃描時間刻度為1μs（1μs/DIV）；垂直刻度為5V（5V/DIV）；測試探棒衰減係數等於1，則示波器顯示之波形為下列何者？",
+      "options": [
+        "頻率為250kHz；電壓值（峰對峰值）為20V之交流信號",
+        "頻率為250kHz；電壓值（均方根值）為20V之交流信號",
+        "頻率為1MHz；電壓值（峰對峰值）為20V之交流信號",
+        "頻率為1MHz；電壓值（均方根值）為20V之交流信號"
+      ],
+      "answer": 0,
+      "explanation": "T=4μs，f=250kHz；Vpp=4×5=20V。",
+      "source": "使用者提供課本照片，已核對課本印刷答案及 98 年統測 04-2 原卷第 5 頁第 25 題與公告答案。",
+      "images": [
+        "data/ch01-figures/legacy/ch01-lab-02-01.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "圖中相鄰兩個波峰相隔 4 格，T＝4 μs，f＝1／(4 × 10⁻⁶ s)＝250 kHz。峰谷垂直差 4 格，探棒倍率為 1，故 Vpp＝4 × 5 V＝20 V，選 A。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認兩個刻度",
+            "text": "水平每格 1 μs，垂直每格 5 V。探棒倍率為 1，依題設直接讀格線。"
+          },
+          {
+            "title": "先量完整週期",
+            "text": "取一個波峰到下一個波峰，橫向 4 格，對應 4 μs。頻率是週期的倒數，即 250 kHz。"
+          },
+          {
+            "title": "再量峰對峰電壓",
+            "text": "波峰到波谷垂直相隔 4 格，所以 Vpp＝20 V。選項 B 把這個數值寫成均方根值，C、D 的頻率對應 1 μs，選 A。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch01-lab-03",
+    "originalChapter": 1,
+    "year": 98,
+    "exam": "03-2",
+    "questionNumber": 15,
+    "page": "3",
+    "subject": "待查",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDMtMi5wZGY=",
+      "printedPage": 3,
+      "section": "卷首列電子學實習及基本電學實習，題目未標示逐科分段",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDMtMi1zdGFuZGFyZC5wZGY=",
+      "note": "通用的實驗室灼傷急救題，位於同步發電機第 14 題與倍壓整流第 16 題之間，無從確認分界落在第 15 題之前或之後。對應課本原題第 3 題，官方公告與既有課本答案一致。"
+    },
+    "decision": "科目待查，暫停正式練習並備存",
+    "question": {
+      "id": "ch01-lab-03",
+      "year": 98,
+      "number": 3,
+      "chapter": 1,
+      "paper": "lab",
+      "stem": "假如不幸在實驗室受到大火灼傷，較佳的緊急處理程序為何？",
+      "options": [
+        "沖、脫、泡、蓋、送",
+        "沖、脫、蓋、泡、送",
+        "沖、泡、脫、蓋、送",
+        "送、泡、沖、脫、蓋"
+      ],
+      "answer": 0,
+      "explanation": "考題口訣：沖脫泡蓋送。實際急救以流動涼水降溫並就醫，不強撕黏住衣物。",
+      "source": "使用者提供課本照片，已核對課本印刷答案及 98 年統測 03-2 原卷第 3 頁第 15 題與公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "依原題所考的燒燙傷急救口訣，順序是「沖、脫、泡、蓋、送」，選 A。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "找出考題口訣",
+            "text": "把「沖、脫、泡、蓋、送」看成五個依序排列的字。第一個字是「沖」，D 把「送」放在開頭。"
+          },
+          {
+            "title": "對照中間步驟",
+            "text": "「脫」在「泡」之前，所以 C 的順序不合。接著「泡」在「蓋」之前，所以 B 也不合。"
+          },
+          {
+            "title": "選出完整順序",
+            "text": "A 的五個字與原題所考的口訣相同。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch01-lab-04",
+    "originalChapter": 1,
+    "year": 98,
+    "exam": "04-2",
+    "questionNumber": 24,
+    "page": "5",
+    "subject": "待查",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMi5wZGY=",
+      "printedPage": 5,
+      "section": "卷首列電子學實習及基本電學實習，題目未標示逐科分段",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/098_4y/downloader.php?obj=OTgtNHktMDQtMi1zdGFuZGFyZC5wZGY=",
+      "note": "電氣火災分類為實習共通安全題。原卷前後為電阻耗能與示波器測量，此處未標出科別。對應課本原題第 4 題，官方公告與既有課本答案一致。"
+    },
+    "decision": "科目待查，暫停正式練習並備存",
+    "question": {
+      "id": "ch01-lab-04",
+      "year": 98,
+      "number": 4,
+      "chapter": 1,
+      "paper": "lab",
+      "stem": "電氣火災是屬於哪一類火災？",
+      "options": [
+        "甲類（A類）",
+        "乙類（B類）",
+        "丙類（C類）",
+        "丁類（D類）"
+      ],
+      "answer": 2,
+      "explanation": "通電電氣設備為C類。",
+      "source": "使用者提供課本照片，已核對課本印刷答案及 98 年統測 04-2 原卷第 5 頁第 24 題與公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "本題採用的分類把帶電電氣設備所引起的火災歸為丙類（C 類），選 C。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認分類條件",
+            "text": "題幹的「電氣火災」在此指發生於帶電電氣設備的火災。"
+          },
+          {
+            "title": "比較四個類別",
+            "text": "甲類是普通可燃物，乙類包括可燃液體，丙類為帶電電氣設備，丁類為可燃金屬。"
+          },
+          {
+            "title": "套用題意",
+            "text": "依題目採用的分類，符合的是丙類，對應 C。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch01-lab-05",
+    "originalChapter": 1,
+    "year": 99,
+    "exam": "03-2",
+    "questionNumber": 15,
+    "page": "3",
+    "subject": "待查",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDMtMi5wZGY=",
+      "printedPage": 3,
+      "section": "卷首列電子學實習及基本電學實習，題目未標示逐科分段",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDMtMi1zdGFuZGFyZC5wZGY=",
+      "note": "考變壓器短路引發的電氣火災分類。位於電動機控制第 14 題與橋式整流第 16 題之間，原卷無分段標題。對應課本原題第 5 題，官方公告與既有課本答案一致。"
+    },
+    "decision": "科目待查，暫停正式練習並備存",
+    "question": {
+      "id": "ch01-lab-05",
+      "year": 99,
+      "number": 5,
+      "chapter": 1,
+      "paper": "lab",
+      "stem": "若變壓器發生短路故障，而保護設備失效時，所引起的火災，是屬於哪一類的火災？",
+      "options": [
+        "甲類（A類）",
+        "乙類（B類）",
+        "丙類（C類）",
+        "丁類（D類）"
+      ],
+      "answer": 2,
+      "explanation": "通電設備火災為C類。",
+      "source": "使用者提供課本照片，已核對課本印刷答案及 99 年統測 03-2 原卷第 3 頁第 15 題與公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "變壓器短路且保護失效，題意指帶電設備所引起的火災，屬丙類（C 類），選 C。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "找出關鍵設備及故障",
+            "text": "變壓器是電氣設備。題幹提到短路及保護失效，指設備供電時發生的事故。"
+          },
+          {
+            "title": "辨別起火類別",
+            "text": "此題按帶電電氣設備分類。普通可燃物屬甲類，可燃液體等屬乙類，金屬本身燃燒屬丁類。"
+          },
+          {
+            "title": "選出相符項目",
+            "text": "丙類是題目所指的電氣火災，選 C。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch01-lab-06",
+    "originalChapter": 1,
+    "year": 99,
+    "exam": "04-2",
+    "questionNumber": 31,
+    "page": "7",
+    "subject": "待查",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMi5wZGY=",
+      "printedPage": 7,
+      "section": "卷首列電子學實習及基本電學實習，題目未標示逐科分段",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMi1zdGFuZGFyZC5wZGY=",
+      "note": "金屬火災分類是兩科共通的實習安全題。位於射極隨耦器第 30 題與最大功率傳輸第 32 題之間，原卷無分段標題。對應課本原題第 6 題，官方公告與既有課本答案一致。"
+    },
+    "decision": "科目待查，暫停正式練習並備存",
+    "question": {
+      "id": "ch01-lab-06",
+      "year": 99,
+      "number": 6,
+      "chapter": 1,
+      "paper": "lab",
+      "stem": "鋰、鈉、鉀或鎂等金屬所引起的火災是屬於哪一類火災？",
+      "options": [
+        "甲類（A類）",
+        "乙類（B類）",
+        "丙類（C類）",
+        "丁類（D類）"
+      ],
+      "answer": 3,
+      "explanation": "可燃金屬為D類，非手寫A。",
+      "source": "使用者提供課本照片，已核對課本印刷答案及 99 年統測 04-2 原卷第 7 頁第 31 題與公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "題目列舉鋰、鈉、鉀和鎂。這些可燃金屬本身起火，依題目分類屬丁類（D 類），選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認燃燒物",
+            "text": "鋰、鈉、鉀及鎂都是金屬。題目問的是金屬本身燃燒。"
+          },
+          {
+            "title": "與其他分類比較",
+            "text": "甲類指普通可燃物，乙類包括可燃液體，丙類指帶電電氣設備。"
+          },
+          {
+            "title": "選出金屬火災",
+            "text": "可燃金屬火災歸為丁類，選 D。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch01-lab-07",
+    "originalChapter": 1,
+    "year": 99,
+    "exam": "04-2",
+    "questionNumber": 38,
+    "page": "7",
+    "subject": "待查",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMi5wZGY=",
+      "printedPage": 7,
+      "section": "卷首列電子學實習及基本電學實習，題目未標示逐科分段",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/099_4y/downloader.php?obj=OTktNHktMDQtMi1zdGFuZGFyZC5wZGY=",
+      "note": "考示波器垂直控制。前後為漏電保護與 RLC，可能屬基本電學實習。相鄰題能說明疑點，無明示的逐科分段可確認。對應課本原題第 7 題，官方公告與既有課本答案一致。"
+    },
+    "decision": "科目待查，暫停正式練習並備存",
+    "question": {
+      "id": "ch01-lab-07",
+      "year": 99,
+      "number": 7,
+      "chapter": 1,
+      "paper": "lab",
+      "stem": "下列何者是示波器之垂直控制部份的主要功能之一？",
+      "options": [
+        "亮度控制",
+        "水平感度調整（Time/DIV）",
+        "待測信號感度調整（Volts/DIV）",
+        "觸發模式選擇"
+      ],
+      "answer": 2,
+      "explanation": "垂直軸為電壓，水平軸為時間。",
+      "source": "使用者提供課本照片，已核對課本印刷答案及 99 年統測 04-2 原卷第 7 頁第 38 題與公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "示波器垂直軸顯示電壓，VOLTS/DIV 決定垂直每格代表的電壓，也就是待測信號的垂直感度，選 C。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認兩個座標軸",
+            "text": "垂直軸表示電壓，水平軸通常表示時間。兩軸分別有電壓與時間刻度。"
+          },
+          {
+            "title": "比對兩種感度",
+            "text": "B 的 TIME/DIV 是水平時基。C 的 VOLTS/DIV 管垂直電壓刻度，所以符合題意。"
+          },
+          {
+            "title": "確認另外兩項",
+            "text": "A 的亮度只影響畫面顯示，D 的觸發模式決定如何同步波形。兩項都不是垂直電壓感度。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch01-lab-08",
+    "originalChapter": 1,
+    "year": 100,
+    "exam": "04-2",
+    "questionNumber": 41,
+    "page": "9",
+    "subject": "待查",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTIucGRm",
+      "printedPage": 9,
+      "section": "卷首列電子學實習及基本電學實習，題目未標示逐科分段",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTItc3RhbmRhcmQucGRm",
+      "note": "原卷圖（十九）對應課本圖（2），考示波器上的兩路交流相位差。第 38 至 45 題的其餘題型含電容、電表電路及斷路器，可能屬基本電學實習，原卷無分段標題。對應課本原題第 8 題，官方公告與既有課本答案一致。"
+    },
+    "decision": "科目待查，暫停正式練習並備存",
+    "question": {
+      "id": "ch01-lab-08",
+      "year": 100,
+      "number": 8,
+      "chapter": 1,
+      "paper": "lab",
+      "stem": "示波器量測交流電壓V₁與V₂的波形如圖(2)所示，下列V₁與V₂的相位關係之敘述何者正確？",
+      "options": [
+        "V₁電壓相位落後V₂電壓相位約20°",
+        "V₁電壓相位領前V₂電壓相位約45°",
+        "V₁電壓相位領前V₂電壓相位約20°",
+        "V₁電壓相位落後V₂電壓相位約45°"
+      ],
+      "answer": 1,
+      "explanation": "V₁先到峰值，約領前一格；週期約8格，故45°。",
+      "source": "使用者提供課本照片，已核對課本印刷答案及 100 年統測 04-2 原卷第 9 頁第 41 題與公告答案。",
+      "images": [
+        "data/ch01-figures/legacy/ch01-lab-08-01.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "官方原圖中 V₁ 波峰在 V₂ 左側，約相差 1 格。一個週期約 8 格，故 V₁ 領前 V₂ 約 (1／8) × 360°＝45°，選 B。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認可比較的位置",
+            "text": "依 100 年原卷圖（十九），選兩條波形上相對應的波峰。網站現有課本照片裁切，波形下半部待補。"
+          },
+          {
+            "title": "判斷誰先到波峰",
+            "text": "時間從左往右，V₁ 的波峰較靠左，所以 V₁ 領前 V₂，可排除說落後的 A、D。"
+          },
+          {
+            "title": "把水平格數換成角度",
+            "text": "同一條波形相鄰波峰約相差 8 格，兩條波形的對應波峰約相差 1 格。一週是 360°，所以相位差約 45°，選 B。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch01-lab-09",
+    "originalChapter": 1,
+    "year": 100,
+    "exam": "04-2",
+    "questionNumber": 46,
+    "page": "10",
+    "subject": "待查",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTIucGRm",
+      "printedPage": 10,
+      "section": "卷首列電子學實習及基本電學實習，題目未標示逐科分段",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTItc3RhbmRhcmQucGRm",
+      "note": "以探棒衰減比與示波器刻度換算頻率與峰對峰值。相鄰題考斷路器、函數波產生器及交流負載，原卷無分段標示。對應課本原題第 9 題，官方公告與既有課本答案一致。"
+    },
+    "decision": "科目待查，暫停正式練習並備存",
+    "question": {
+      "id": "ch01-lab-09",
+      "year": 100,
+      "number": 9,
+      "chapter": 1,
+      "paper": "lab",
+      "stem": "若示波器之測試棒衰減比為10：1，VOLT/DIV鈕置於2V/DIV，TIME/DIV鈕置於2ms/DIV。當測量某週期信號時，顯示波形在水平軸每2格重覆一次，垂直軸高度6格，則此信號之頻率f與峰對峰電壓Vpp分別為何？",
+      "options": [
+        "f=100Hz，Vpp=100V",
+        "f=125Hz，Vpp=60V",
+        "f=250Hz，Vpp=120V",
+        "f=500Hz，Vpp=120V"
+      ],
+      "answer": 2,
+      "explanation": "T=2×2ms=4ms；f=250Hz；Vpp=6×2×10=120V。",
+      "source": "使用者提供課本照片，已核對課本印刷答案及 100 年統測 04-2 原卷第 10 頁第 46 題與公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "週期 T＝2 格×2 ms/格＝4 ms，f＝250 Hz。垂直峰對峰 6 格乘 2 V/格及探棒倍率 10，得 V_pp＝120 V，選 C。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "每次水平重覆是一個週期",
+            "text": "2 格乘每格 2 ms，得到 4 ms＝0.004 s。頻率為 1/0.004＝250 Hz。"
+          },
+          {
+            "title": "用垂直高度求峰對峰值",
+            "text": "6 格乘 2 V/格，在示波器端換算為 12 V。依題意補回探棒 10 倍衰減，實際峰對峰值為 120 V。"
+          },
+          {
+            "title": "同時檢查兩個答案",
+            "text": "頻率 250 Hz 與峰對峰 120 V 同時符合 C。探棒倍率只影響電壓換算，不改變週期。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch01-lab-10",
+    "originalChapter": 1,
+    "year": 100,
+    "exam": "03-2",
+    "questionNumber": 48,
+    "page": "10",
+    "subject": "基本電學實習",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTAzLTIucGRm",
+      "printedPage": 10,
+      "sectionPage": 8,
+      "section": "第三部分：基本電學實習（第 35 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTAzLTItc3RhbmRhcmQucGRm",
+      "note": "原卷圖（十五）對應課本圖（3），考示波器以 AC 耦合量測漣波，原卷明列基本電學實習。對應課本原題第 10 題，官方公告與既有課本答案一致。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch01-lab-10",
+      "year": 100,
+      "number": 10,
+      "chapter": 1,
+      "paper": "lab",
+      "stem": "如圖(3)所示為一直流漣波電壓波形，其直流平均值為Vo，電壓漣波為ΔVo，欲使用示波器量測電壓漣波ΔVo時，選擇開關應置於哪位置？",
+      "options": [
+        "AC",
+        "DC",
+        "GND",
+        "ATT"
+      ],
+      "answer": 0,
+      "explanation": "AC耦合隔離直流成分。",
+      "source": "使用者提供課本照片，已核對課本印刷答案及 100 年統測 03-2 原卷第 10 頁第 48 題與公告答案。",
+      "images": [
+        "data/ch01-figures/legacy/ch01-lab-10-01.png"
+      ],
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "題目量的是疊在直流平均值 Vo 上的漣波 ΔVo。AC 耦合阻隔固定直流成分，讓漣波便於放大觀察，選 A。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認圖上的兩個量",
+            "text": "虛線所在高度是直流平均值 Vo。波形在虛線上下變動的部分是漣波，圖上 ΔVo 標出其峰對峰範圍。"
+          },
+          {
+            "title": "選擇 AC 耦合",
+            "text": "AC 耦合會阻隔直流偏移，讓交流漣波在適用頻率範圍內通過，可把垂直刻度調細觀察，所以選 A。"
+          },
+          {
+            "title": "比對三個選項",
+            "text": "DC 耦合會保留直流與漣波，GND 用來確認零位，ATT 表示衰減。原題要隔離直流背景以觀察漣波，符合的是 AC。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch01-lab-11",
+    "originalChapter": 1,
+    "year": 100,
+    "exam": "04-2",
+    "questionNumber": 47,
+    "page": "10",
+    "subject": "待查",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTIucGRm",
+      "printedPage": 10,
+      "section": "卷首列電子學實習及基本電學實習，題目未標示逐科分段",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTA0LTItc3RhbmRhcmQucGRm",
+      "note": "考函數波產生器衰減器。前一題為示波器量測，後一題為交流負載性質，儀器操作為兩科實習共通，原卷無分段標示。對應課本原題第 11 題，官方公告與既有課本答案一致。"
+    },
+    "decision": "科目待查，暫停正式練習並備存",
+    "question": {
+      "id": "ch01-lab-11",
+      "year": 100,
+      "number": 11,
+      "chapter": 1,
+      "paper": "lab",
+      "stem": "函數波信號產生器（Function Generator）面板上的ATT.或ATTENUATOR的功能為何？",
+      "options": [
+        "輸入相位調整",
+        "輸出信號偏移調整",
+        "輸入信號偏移調整",
+        "輸出信號振幅衰減調整"
+      ],
+      "answer": 3,
+      "explanation": "ATT為衰減器，降低輸出振幅。",
+      "source": "使用者提供課本照片，已核對課本印刷答案及 100 年統測 04-2 原卷第 10 頁第 47 題與公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "ATT. 是 attenuator，作用是衰減信號產生器輸出的振幅，選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "從面板名稱辨認用途",
+            "text": "Attenuator 是衰減器。減小輸出振幅時，波峰與波谷之間的距離變小。"
+          },
+          {
+            "title": "區分衰減與偏移",
+            "text": "直流偏移會把整條波形向上或向下移，衰減則縮小振幅。B 和 C 描述偏移，因此不符合。"
+          },
+          {
+            "title": "確認控制的是輸出",
+            "text": "A 描述輸入相位。信號產生器此控制項調整的是輸出振幅，只有 D 符合。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch01-lab-12",
+    "originalChapter": 1,
+    "year": 100,
+    "exam": "03-2",
+    "questionNumber": 43,
+    "page": "9",
+    "subject": "基本電學實習",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTAzLTIucGRm",
+      "printedPage": 9,
+      "sectionPage": 8,
+      "section": "第三部分：基本電學實習（第 35 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/100_4y/downloader.php?obj=MTAwLTR5LTAzLTItc3RhbmRhcmQucGRm",
+      "note": "考示波器 CAL 的輸出波形，原卷明列基本電學實習。對應課本原題第 12 題，官方公告與既有課本答案一致。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch01-lab-12",
+      "year": 100,
+      "number": 12,
+      "chapter": 1,
+      "paper": "lab",
+      "stem": "示波器上的CAL校正端子，其輸出波形為",
+      "options": [
+        "正弦波",
+        "方波",
+        "三角波",
+        "鋸齒波"
+      ],
+      "answer": 1,
+      "explanation": "校正端通常輸出方波。",
+      "source": "使用者提供課本照片，已核對課本印刷答案及 100 年統測 03-2 原卷第 9 頁第 43 題與公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "示波器 CAL 端子通常提供已知振幅及頻率的方波，其平頂與快速跳變可用來檢查探棒補償，選 B。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先辨認 CAL 端子",
+            "text": "CAL 是校正信號的輸出端。接上探棒可用已知波形檢查顯示結果。"
+          },
+          {
+            "title": "看補償要檢查哪裡",
+            "text": "方波具有快速上升緣和水平頂部。補償偏差容易造成邊緣變圓或過衝，可藉這些特徵辨認。"
+          },
+          {
+            "title": "由波形特徵選答案",
+            "text": "正弦、三角和鋸齒波都沒有方波的兩個水平準位及快速跳變。標準 CAL 波形為方波，選 B。"
+          }
+        ]
+      }
+    }
   }
 ]
