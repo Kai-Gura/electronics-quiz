@@ -3376,6 +3376,158 @@
       },
       "decision": "保留第一章",
       "chapterEvidence": "從正弦電壓的角頻率換算頻率，對應第一章基本波形。"
+    },
+    {
+      "originalId": "ch01-theory-08",
+      "originalChapter": 1,
+      "year": 102,
+      "exam": "04-1",
+      "questionNumber": 26,
+      "page": "5",
+      "subject": "電子學",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEucGRm",
+        "printedPage": 5,
+        "sectionPage": 5,
+        "section": "第二部分：電子學（第 26 至 50 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "note": "以頻率與有效值辨認家用正弦交流電的瞬時值表示式，對應第一章基本波形。對應課本原題第 8 題，官方公告與既有課本答案一致。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "以頻率與有效值辨認家用正弦交流電的瞬時值表示式，對應第一章基本波形。對應課本原題第 8 題，官方公告與既有課本答案一致。"
+    },
+    {
+      "originalId": "ch01-lab-17",
+      "originalChapter": 1,
+      "year": 102,
+      "exam": "04-2",
+      "questionNumber": 26,
+      "page": "6",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTIucGRm",
+        "printedPage": 6,
+        "sectionPage": 6,
+        "section": "第三部分：電子學實習（第 26 至 38 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTItc3RhbmRhcmQucGRm",
+        "note": "辨認電子實習安全中的普通可燃物火災分類。對應課本原題第 17 題，官方公告與既有課本答案一致。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "辨認電子實習安全中的普通可燃物火災分類。對應課本原題第 17 題，官方公告與既有課本答案一致。"
+    },
+    {
+      "originalId": "ch01-lab-18",
+      "originalChapter": 1,
+      "year": 102,
+      "exam": "03-2",
+      "questionNumber": 26,
+      "page": "5",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTAzLTIucGRm",
+        "printedPage": 5,
+        "sectionPage": 3,
+        "section": "第二部分：電子學實習（第 18 至 33 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTAzLTItc3RhbmRhcmQucGRm",
+        "note": "辨認滅火方法，對應第一章實習安全。對應課本原題第 18 題，官方公告與既有課本答案一致。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "辨認滅火方法，對應第一章實習安全。對應課本原題第 18 題，官方公告與既有課本答案一致。"
+    },
+    {
+      "originalId": "ch01-lab-19",
+      "originalChapter": 1,
+      "year": 102,
+      "exam": "03-2",
+      "questionNumber": 19,
+      "page": "4",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTAzLTIucGRm",
+        "printedPage": 4,
+        "sectionPage": 3,
+        "section": "第二部分：電子學實習（第 18 至 33 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTAzLTItc3RhbmRhcmQucGRm",
+        "note": "辨認放大器交流訊號量測所需的示波器耦合檔位。對應課本原題第 19 題，官方公告與既有課本答案一致。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "辨認放大器交流訊號量測所需的示波器耦合檔位。對應課本原題第 19 題，官方公告與既有課本答案一致。"
+    },
+    {
+      "originalId": "ch01-lab-21",
+      "originalChapter": 1,
+      "year": 103,
+      "exam": "04-2",
+      "questionNumber": 26,
+      "page": "7",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTIucGRm",
+        "printedPage": 7,
+        "sectionPage": 7,
+        "section": "第三部分：電子學實習（第 26 至 37 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTItc3RhbmRhcmQucGRm",
+        "note": "考心肺復甦術步驟，對應第一章實習安全。對應課本原題第 21 題，官方公告與既有課本答案一致。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "考心肺復甦術步驟，對應第一章實習安全。對應課本原題第 21 題，官方公告與既有課本答案一致。"
+    },
+    {
+      "originalId": "ch01-lab-22",
+      "originalChapter": 1,
+      "year": 103,
+      "exam": "04-2",
+      "questionNumber": 28,
+      "page": "7",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTIucGRm",
+        "printedPage": 7,
+        "sectionPage": 7,
+        "section": "第三部分：電子學實習（第 26 至 37 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTItc3RhbmRhcmQucGRm",
+        "note": "辨認示波器功能與操作，對應第一章量測儀器。對應課本原題第 22 題，官方公告與既有課本答案一致。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "辨認示波器功能與操作，對應第一章量測儀器。對應課本原題第 22 題，官方公告與既有課本答案一致。"
+    },
+    {
+      "originalId": "ch01-lab-23",
+      "originalChapter": 1,
+      "year": 105,
+      "exam": "04-2",
+      "questionNumber": 27,
+      "page": "5",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTIucGRm",
+        "printedPage": 5,
+        "sectionPage": 5,
+        "section": "第三部分：電子學實習（第 26 至 37 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/105_4y/downloader.php?obj=MTA1LTR5LTA0LTItc3RhbmRhcmQucGRm",
+        "note": "從示波器 CAL 端子辨認校準方波。原卷掃描第 5 頁與課本題幹及 ABCD 一致。對應課本原題第 23 題，官方公告與既有課本答案一致。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "從示波器 CAL 端子辨認校準方波。原卷掃描第 5 頁與課本題幹及 ABCD 一致。對應課本原題第 23 題，官方公告與既有課本答案一致。"
+    },
+    {
+      "originalId": "ch01-lab-24",
+      "originalChapter": 1,
+      "year": 106,
+      "exam": "03-2",
+      "questionNumber": 21,
+      "page": "4",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTAzLTIucGRm",
+        "printedPage": 4,
+        "sectionPage": 4,
+        "section": "第二部分：電子學實習（第 21 至 35 題）",
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/106_4y/downloader.php?obj=MTA2LTR5LTAzLTItc3RhbmRhcmQucGRm",
+        "note": "考心肺復甦術口訣中的暢通呼吸道，對應第一章實習安全。原卷掃描第 4 頁與課本題幹及 ABCD 一致。對應課本原題第 24 題，官方公告與既有課本答案一致。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "考心肺復甦術口訣中的暢通呼吸道，對應第一章實習安全。原卷掃描第 4 頁與課本題幹及 ABCD 一致。對應課本原題第 24 題，官方公告與既有課本答案一致。"
     }
   ],
   "pending": [
@@ -3417,7 +3569,14 @@
       ]
     },
     {
-      "scope": "第一章其餘 32 道可練習題及第二至第十章",
+      "scope": "101 年統測 04-2 第 50 題（課本第一章實習第 16 題）",
+      "reason": "卷首同列電子學實習與基本電學實習，原卷未標示此段的科目。第 39 至 49 題考 RLC、電表、配線等基本電學實習題型，第 50 題所考示波器刻度為兩科均會使用的技能，待查逐題命題資料。對應課本原題第 16 題，官方公告與既有課本答案一致。 暫停正式練習，完整題目及歷史紀錄保留於備存。",
+      "originalIds": [
+        "ch01-lab-16"
+      ]
+    },
+    {
+      "scope": "第一章其餘 21 道可練習題及第二至第十章",
       "reason": "第一章先稽核可對應原卷的題目，優先查 04-1 基本電學分段及 03-2、04-2 實習分段，續核第一章其餘題後依序稽核第二至第十章。第一章題圖仍排在最後。"
     }
   ],

@@ -21204,5 +21204,153 @@
         ]
       }
     }
+  },
+  {
+    "originalId": "ch01-lab-13",
+    "originalChapter": 1,
+    "year": 101,
+    "exam": "03-2",
+    "questionNumber": 47,
+    "page": "7",
+    "subject": "基本電學實習",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTAzLTIucGRm",
+      "printedPage": 7,
+      "sectionPage": 6,
+      "section": "第三部分：基本電學實習（第 34 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTAzLTItc3RhbmRhcmQucGRm",
+      "note": "考雙電源供應器的追蹤與限流。官方公告與課本均為 D，原先已記錄題意與公告答案的出入，保留原資料及疑義。對應課本原題第 13 題，官方公告與既有課本答案一致。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch01-lab-13",
+      "year": 101,
+      "number": 13,
+      "chapter": 1,
+      "paper": "lab",
+      "stem": "一雙電源之電源供應器設定於追蹤模式。假設主電源區的限流為1A且電壓調整鈕設定於10V，一負載兩端分別接於主電源輸出正極與副電源的輸出負極。若定電流模式指示燈亮起，請問此負載功率可能為下列何者？",
+      "options": [
+        "10W",
+        "15W",
+        "18W",
+        "21W"
+      ],
+      "answer": 3,
+      "explanation": "課本詳解：追蹤模式總設定電壓20V，限流1A，設定功率界線20W。課本以負載需求超過20W解釋限流，故選D（21W）。注意：實際進入限流後輸出電壓下降，實際負載功率未必超過20W；本題依課本答案評分。",
+      "source": "使用者提供課本照片。101 年統測 03-2 原卷第 7 頁第 47 題，公告與課本均為 D。題幹所問的實際負載功率與公告答案有出入，詳解待複核。"
+    }
+  },
+  {
+    "originalId": "ch01-lab-16",
+    "originalChapter": 1,
+    "year": 101,
+    "exam": "04-2",
+    "questionNumber": 50,
+    "page": "11",
+    "subject": "待查",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTIucGRm",
+      "printedPage": 11,
+      "section": "卷首列電子學實習及基本電學實習，題目未標示逐科分段",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTItc3RhbmRhcmQucGRm",
+      "note": "卷首同列電子學實習與基本電學實習，原卷未標示此段的科目。第 39 至 49 題考 RLC、電表、配線等基本電學實習題型，第 50 題所考示波器刻度為兩科均會使用的技能，待查逐題命題資料。對應課本原題第 16 題，官方公告與既有課本答案一致。"
+    },
+    "decision": "科目待查，暫停正式練習並備存",
+    "question": {
+      "id": "ch01-lab-16",
+      "year": 101,
+      "number": 16,
+      "chapter": 1,
+      "paper": "lab",
+      "stem": "某示波器的水平刻度調整鈕切換在5μs檔位，垂直刻度調整鈕切換在10mV檔位。假設所顯示的波形最高與最低垂直間距為3.6格，且該波形一個週期佔用4格，則此波形之Vpp與頻率各分別為多少？",
+      "options": [
+        "12mV、60kHz",
+        "24mV、50kHz",
+        "24mV、60kHz",
+        "36mV、50kHz"
+      ],
+      "answer": 3,
+      "explanation": "Vpp=3.6×10=36mV；T=20μs，f=50kHz。",
+      "source": "使用者提供課本照片，已核對課本印刷答案及 101 年統測 04-2 原卷第 11 頁第 50 題與公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "峰對峰值 V_pp＝3.6×10 mV＝36 mV。週期 T＝4×5 μs＝20 μs，頻率 f＝1/T＝50 kHz，選 D。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "先用垂直刻度算電壓",
+            "text": "題給的 3.6 格是最高到最低的距離，已是峰對峰格數。乘 10 mV/格得到 36 mV。"
+          },
+          {
+            "title": "再算一個週期的時間",
+            "text": "一個週期佔 4 格，每格 5 μs，所以 T＝20 μs。"
+          },
+          {
+            "title": "把週期取倒數",
+            "text": "20 μs 為 20×10⁻⁶ s，倒數為 50,000 Hz。兩個結果配在一起是 D。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch01-lab-20",
+    "originalChapter": 1,
+    "year": 103,
+    "exam": "03-2",
+    "questionNumber": 43,
+    "page": "10",
+    "subject": "基本電學實習",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTAzLTIucGRm",
+      "printedPage": 10,
+      "sectionPage": 8,
+      "section": "第三部分：基本電學實習（第 36 至 50 題）",
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTAzLTItc3RhbmRhcmQucGRm",
+      "note": "考示波器輸入 AC、DC 耦合操作。原卷列於基本電學實習。對應課本原題第 20 題，官方公告與既有課本答案一致。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch01-lab-20",
+      "year": 103,
+      "number": 20,
+      "chapter": 1,
+      "paper": "lab",
+      "stem": "關於示波器輸入信號選擇按鈕AC、DC之操作功能，下列敘述何者正確？",
+      "options": [
+        "AC除可正確量測交流信號外，亦可正確量測直流信號",
+        "DC僅可正確量測直流信號，不可正確量測交流信號",
+        "DC可作為完整信號之量測",
+        "AC可作為校正及完整信號之量測"
+      ],
+      "answer": 2,
+      "explanation": "DC耦合保留直流與交流。",
+      "source": "使用者提供課本照片，已核對課本印刷答案及 103 年統測 03-2 原卷第 10 頁第 43 題與公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "DC 耦合可顯示直流偏壓和交流成分，適合量測完整信號，選 C。AC 耦合會隔離直流分量。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "把信號拆成兩部分",
+            "text": "例如信號在 2 V 附近上下變動，2 V 是偏壓，偏壓上疊加的是交流變化。"
+          },
+          {
+            "title": "比較兩個耦合模式",
+            "text": "DC 耦合保留兩部分，A 誤認 AC 能保留直流，B 誤認 DC 只能顯示直流。"
+          },
+          {
+            "title": "找出符合完整量測的選項",
+            "text": "AC 耦合去掉偏壓，且可能衰減很低頻的成分，D 的完整量測不成立。只有 C 正確。"
+          }
+        ]
+      }
+    }
   }
 ]
