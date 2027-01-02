@@ -2817,12 +2817,222 @@
         "note": "卷首列電工機械（含實習）及電子電路實習，未逐科標題。第 20 題為單相感應電動機，第 21 題起為二極體、電晶體、運算放大器、數位 IC 及濾波實驗。"
       },
       "chapterEvidence": "換算圖（六）的一階 RC 低通在截止頻率的增益為分貝。"
+    },
+    {
+      "originalId": "ch11-latest-91-04-1-7",
+      "originalChapter": 11,
+      "year": 91,
+      "exam": "04-1",
+      "questionNumber": 7,
+      "page": "2",
+      "subject": "電子學",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-04-1.pdf",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-answer-new.pdf",
+        "section": "依卷首考科、原卷題型及相鄰題核對",
+        "note": "卷首列基本電學、電子學、數位電子學及電子儀錶，未逐科標示。依實際題型與鄰題判定。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "辨識鎖相迴路經低通誤差信號驅動的壓控振盪器，與前一題同為振盪器原理。"
+    },
+    {
+      "originalId": "ch11-latest-91-04-1-37",
+      "originalChapter": 11,
+      "year": 91,
+      "exam": "04-1",
+      "questionNumber": 37,
+      "page": "7",
+      "subject": "電子學",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-04-1.pdf",
+        "printedPage": 7,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-answer-new.pdf",
+        "section": "依卷首考科、原卷題型及相鄰題核對",
+        "note": "卷首列基本電學、電子學、數位電子學及電子儀錶，未逐科標示。依實際題型與鄰題判定。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "圖（二十三）為運算放大器主動低通濾波器，由 RC 頻率響應與非反相增益求整體增益。鄰題考運算放大器。"
+    },
+    {
+      "originalId": "ch11-latest-91-04-2-2",
+      "originalChapter": 11,
+      "year": 91,
+      "exam": "04-2",
+      "questionNumber": 2,
+      "page": "2",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-04-2.pdf",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-answer-new.pdf",
+        "section": "依卷首考科、原卷題型及相鄰題核對",
+        "note": "卷首列工業電子實習、電子電路實習及計算機概論與微電腦實習，未逐科標示。依實際題型與鄰題判定。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "共用圖（一），題目重點為末級 A₃ 的正回授比較器飽和狀態。"
+    },
+    {
+      "originalId": "ch11-latest-91-04-2-3",
+      "originalChapter": 11,
+      "year": 91,
+      "exam": "04-2",
+      "questionNumber": 3,
+      "page": "2",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-04-2.pdf",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-answer-new.pdf",
+        "section": "依卷首考科、原卷題型及相鄰題核對",
+        "note": "卷首列工業電子實習、電子電路實習及計算機概論與微電腦實習，未逐科標示。依實際題型與鄰題判定。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "共用圖（一），A₂ 輸入互換改成正回授，題目重點為雙穩態飽和輸出。"
+    },
+    {
+      "originalId": "ch11-latest-91-2y-02-1-29",
+      "originalChapter": 11,
+      "year": 91,
+      "exam": "2y-02-1",
+      "questionNumber": 29,
+      "page": "6",
+      "subject": "電子電路（含實習）",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/091_2y/91-2y-02-1.pdf",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/091_2y/91-2y-answer-new-1.pdf",
+        "section": "依卷首考科、原卷題型及相鄰題核對",
+        "note": "卷首考科為電子電路（含實習），適用於本卷。依題型判定章節。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "判別二階低通轉移函數的直流增益、峰值及零點。"
+    },
+    {
+      "originalId": "ch11-latest-91-2y-02-1-30",
+      "originalChapter": 11,
+      "year": 91,
+      "exam": "2y-02-1",
+      "questionNumber": 30,
+      "page": "6",
+      "subject": "電子電路（含實習）",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/091_2y/91-2y-02-1.pdf",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/091_2y/91-2y-answer-new-1.pdf",
+        "section": "依卷首考科、原卷題型及相鄰題核對",
+        "note": "卷首考科為電子電路（含實習），適用於本卷。依題型判定章節。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "共源放大器具有並聯 RLC 負載，考帶通特性，與第 31 題共用圖（十八）。"
+    },
+    {
+      "originalId": "ch11-latest-91-2y-02-1-31",
+      "originalChapter": 11,
+      "year": 91,
+      "exam": "2y-02-1",
+      "questionNumber": 31,
+      "page": "6",
+      "subject": "電子電路（含實習）",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/091_2y/91-2y-02-1.pdf",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/091_2y/91-2y-answer-new-1.pdf",
+        "section": "依卷首考科、原卷題型及相鄰題核對",
+        "note": "卷首考科為電子電路（含實習），適用於本卷。依題型判定章節。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "由共源放大器的並聯諧振負載求 3 dB 帶寬，承第 30 題。"
+    },
+    {
+      "originalId": "ch11-latest-91-2y-02-1-32",
+      "originalChapter": 11,
+      "year": 91,
+      "exam": "2y-02-1",
+      "questionNumber": 32,
+      "page": "6",
+      "subject": "電子電路（含實習）",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/091_2y/91-2y-02-1.pdf",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/091_2y/91-2y-answer-new-1.pdf",
+        "section": "依卷首考科、原卷題型及相鄰題核對",
+        "note": "卷首考科為電子電路（含實習），適用於本卷。依題型判定章節。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "由韋恩電橋的正回授及巴克豪森準則求放大器電阻，與第 33 題共用圖（十九）。"
+    },
+    {
+      "originalId": "ch11-latest-91-2y-02-1-33",
+      "originalChapter": 11,
+      "year": 91,
+      "exam": "2y-02-1",
+      "questionNumber": 33,
+      "page": "7",
+      "subject": "電子電路（含實習）",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/091_2y/91-2y-02-1.pdf",
+        "printedPage": 7,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/091_2y/91-2y-answer-new-1.pdf",
+        "section": "依卷首考科、原卷題型及相鄰題核對",
+        "note": "卷首考科為電子電路（含實習），適用於本卷。依題型判定章節。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "使用相同韋恩電橋選頻網路求振盪頻率，承第 32 題。"
+    },
+    {
+      "originalId": "ch11-latest-91-2y-02-1-34",
+      "originalChapter": 11,
+      "year": 91,
+      "exam": "2y-02-1",
+      "questionNumber": 34,
+      "page": "7",
+      "subject": "電子電路（含實習）",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/091_2y/91-2y-02-1.pdf",
+        "printedPage": 7,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/091_2y/91-2y-answer-new-1.pdf",
+        "section": "依卷首考科、原卷題型及相鄰題核對",
+        "note": "卷首考科為電子電路（含實習），適用於本卷。依題型判定章節。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "辨識圖（二十）非反相雙穩態電路的正回授及遲滯。"
+    },
+    {
+      "originalId": "ch11-latest-91-2y-02-1-39",
+      "originalChapter": 11,
+      "year": 91,
+      "exam": "2y-02-1",
+      "questionNumber": 39,
+      "page": "8",
+      "subject": "電子電路（含實習）",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/091_2y/91-2y-02-1.pdf",
+        "printedPage": 8,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/091_2y/91-2y-answer-new-1.pdf",
+        "section": "依卷首考科、原卷題型及相鄰題核對",
+        "note": "卷首考科為電子電路（含實習），適用於本卷。依題型判定章節。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "估算圖（二十二）信號線被動 RC 低通網路的時域延遲，對應濾波網路的時間常數。"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 16 道可練習題",
-      "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
+      "scope": "第十一章其餘 3 道可練習題",
+      "reason": "續核課本第 11-62、11-63 頁電子學第 21～23 題，依來源與原卷查證。",
+      "originalIds": [
+        "ch11-theory-21",
+        "ch11-theory-22",
+        "ch11-theory-23"
+      ]
+    },
+    {
+      "scope": "91 年四技 04-2 第 18 題",
+      "reason": "原卷第 4 頁第 18 題只考 UJT 的射極峰點電壓與基極間電壓。卷首兼列工業電子實習與電子電路實習，題中無振盪器，附近另有 SCR、邏輯家族及正反器題，卷面無逐科標示。待查逐題命題資料或課本對照，暫停正式練習並完整備存。",
+      "originalIds": [
+        "ch11-latest-91-04-2-18"
+      ]
     },
     {
       "scope": "92 年二技電機類、電子類共卷第 31、32 題",
