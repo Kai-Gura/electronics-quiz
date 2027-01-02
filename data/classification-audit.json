@@ -2654,11 +2654,174 @@
       },
       "decision": "保留第十一章",
       "chapterEvidence": "比較 RC 高低通的截止頻率及串接成帶通的條件。"
+    },
+    {
+      "originalId": "ch11-latest-92-03-1-44",
+      "originalChapter": 11,
+      "year": 92,
+      "exam": "03-1",
+      "questionNumber": 44,
+      "page": "8",
+      "subject": "電子學",
+      "decision": "移至第十章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1.pdf",
+        "printedPage": 8,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1-solve.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列基本電學、電子學，未逐科標題。第 25 題為串聯 RC 交流電路，第 26 題起為積體電路及半導體，第 42～46 題連續考運算放大器應用。依本題電路與相鄰題型判定。"
+      },
+      "chapterEvidence": "運算放大器以電阻輸入及電感負回授構成反相微分器，對應第十章的微分器應用。",
+      "targetChapter": 10
+    },
+    {
+      "originalId": "ch11-latest-92-03-1-45",
+      "originalChapter": 11,
+      "year": 92,
+      "exam": "03-1",
+      "questionNumber": 45,
+      "page": "8",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1.pdf",
+        "printedPage": 8,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1-solve.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列基本電學、電子學，未逐科標題。第 25 題為串聯 RC 交流電路，第 26 題起為積體電路及半導體，第 42～46 題連續考運算放大器應用。依本題電路與相鄰題型判定。"
+      },
+      "chapterEvidence": "比較正弦輸入與單一分壓門檻以產生脈波，考波形整形後的工作週期，對應第十一章波形整形。"
+    },
+    {
+      "originalId": "ch11-latest-92-03-1-46",
+      "originalChapter": 11,
+      "year": 92,
+      "exam": "03-1",
+      "questionNumber": 46,
+      "page": "8",
+      "subject": "電子學",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1.pdf",
+        "printedPage": 8,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1-solve.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列基本電學、電子學，未逐科標題。第 25 題為串聯 RC 交流電路，第 26 題起為積體電路及半導體，第 42～46 題連續考運算放大器應用。依本題電路與相鄰題型判定。"
+      },
+      "chapterEvidence": "由兩級運算放大器緩衝的 RC 高通、低通串接，辨識帶通濾波器。"
+    },
+    {
+      "originalId": "ch11-latest-92-03-2-27",
+      "originalChapter": 11,
+      "year": 92,
+      "exam": "03-2",
+      "questionNumber": 27,
+      "page": "4",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-2.pdf",
+        "printedPage": 4,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-2-solve.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列電工機械（含實習）及電子電路實習，未逐科標題。第 20 題為單相感應電動機，第 21 題起為二極體、電晶體、運算放大器、數位 IC 及濾波實驗。"
+      },
+      "chapterEvidence": "辨識 555 無穩態振盪器輸出波形，與第 28 題共用圖（四）。"
+    },
+    {
+      "originalId": "ch11-latest-92-03-2-28",
+      "originalChapter": 11,
+      "year": 92,
+      "exam": "03-2",
+      "questionNumber": 28,
+      "page": "4",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-2.pdf",
+        "printedPage": 4,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-2-solve.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列電工機械（含實習）及電子電路實習，未逐科標題。第 20 題為單相感應電動機，第 21 題起為二極體、電晶體、運算放大器、數位 IC 及濾波實驗。"
+      },
+      "chapterEvidence": "由 555 無穩態電路的 RC 充放電求輸出週期，承第 27 題。"
+    },
+    {
+      "originalId": "ch11-latest-92-03-2-29",
+      "originalChapter": 11,
+      "year": 92,
+      "exam": "03-2",
+      "questionNumber": 29,
+      "page": "5",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-2.pdf",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-2-solve.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列電工機械（含實習）及電子電路實習，未逐科標題。第 20 題為單相感應電動機，第 21 題起為二極體、電晶體、運算放大器、數位 IC 及濾波實驗。"
+      },
+      "chapterEvidence": "由運算放大器正回授辨識反相史密特觸發器。"
+    },
+    {
+      "originalId": "ch11-latest-92-03-2-35",
+      "originalChapter": 11,
+      "year": 92,
+      "exam": "03-2",
+      "questionNumber": 35,
+      "page": "5",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-2.pdf",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-2-solve.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列電工機械（含實習）及電子電路實習，未逐科標題。第 20 題為單相感應電動機，第 21 題起為二極體、電晶體、運算放大器、數位 IC 及濾波實驗。"
+      },
+      "chapterEvidence": "辨識輸出取自電容的一階 RC 低通，與第 36、37 題共用圖（六）。"
+    },
+    {
+      "originalId": "ch11-latest-92-03-2-36",
+      "originalChapter": 11,
+      "year": 92,
+      "exam": "03-2",
+      "questionNumber": 36,
+      "page": "5",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-2.pdf",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-2-solve.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列電工機械（含實習）及電子電路實習，未逐科標題。第 20 題為單相感應電動機，第 21 題起為二極體、電晶體、運算放大器、數位 IC 及濾波實驗。"
+      },
+      "chapterEvidence": "代入圖（六）的電阻與電容求低通截止頻率。"
+    },
+    {
+      "originalId": "ch11-latest-92-03-2-37",
+      "originalChapter": 11,
+      "year": 92,
+      "exam": "03-2",
+      "questionNumber": 37,
+      "page": "5",
+      "subject": "電子學實習",
+      "decision": "保留第十一章",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-2.pdf",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-2-solve.pdf",
+        "section": "依卷首考科、實際電路及相鄰題型核對",
+        "note": "卷首列電工機械（含實習）及電子電路實習，未逐科標題。第 20 題為單相感應電動機，第 21 題起為二極體、電晶體、運算放大器、數位 IC 及濾波實驗。"
+      },
+      "chapterEvidence": "換算圖（六）的一階 RC 低通在截止頻率的增益為分貝。"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 25 道可練習題",
+      "scope": "第十一章其餘 16 道可練習題",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
     },
     {
