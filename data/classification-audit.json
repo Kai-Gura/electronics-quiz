@@ -4089,6 +4089,166 @@
         "note": "以最大崩潰電流及負載電流計算最小限流電阻，原卷圖（二）對應課本圖（31）。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
         "originalSource": "課本第2-66頁，歷屆試題／電子學試題第66題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
       }
+    },
+    {
+      "originalId": "ch02-theory-46",
+      "originalChapter": 2,
+      "year": 102,
+      "exam": "04-1",
+      "questionNumber": 28,
+      "page": "5",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "依稽納電流範圍計算串聯限流電阻，原卷圖（十二）對應課本圖（23）。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEucGRm",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/102_4y/downloader.php?obj=MTAyLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 5,
+        "section": "第二部分：電子學（第 26 至 50 題）",
+        "note": "依稽納電流範圍計算串聯限流電阻，原卷圖（十二）對應課本圖（23）。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-63頁，歷屆試題／電子學試題第46題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-theory-47",
+      "originalChapter": 2,
+      "year": 103,
+      "exam": "04-1",
+      "questionNumber": 27,
+      "page": "6",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "辨認 LED 順向偏壓下的載子復合發光。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEucGRm",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 5,
+        "section": "第二部分：電子學（第 26 至 50 題）",
+        "note": "辨認 LED 順向偏壓下的載子復合發光。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-64頁，歷屆試題／電子學試題第47題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-theory-48",
+      "originalChapter": 2,
+      "year": 103,
+      "exam": "04-1",
+      "questionNumber": 28,
+      "page": "6",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "區分稽納崩潰及累增崩潰的機制與溫度係數。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEucGRm",
+        "printedPage": 6,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/103_4y/downloader.php?obj=MTAzLTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 5,
+        "section": "第二部分：電子學（第 26 至 50 題）",
+        "note": "區分稽納崩潰及累增崩潰的機制與溫度係數。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-64頁，歷屆試題／電子學試題第48題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-theory-50",
+      "originalChapter": 2,
+      "year": 104,
+      "exam": "04-1",
+      "questionNumber": 2,
+      "page": "2",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "辨認 P 型半導體多數載子濃度與受體摻雜的關係。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 2,
+        "section": "第一部分：電子學（第 1 至 25 題）",
+        "note": "辨認 P 型半導體多數載子濃度與受體摻雜的關係。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-64頁，歷屆試題／電子學試題第50題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-theory-51",
+      "originalChapter": 2,
+      "year": 104,
+      "exam": "04-1",
+      "questionNumber": 3,
+      "page": "2",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "辨認矽二極體逆向飽和電流的溫度特性。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 2,
+        "section": "第一部分：電子學（第 1 至 25 題）",
+        "note": "辨認矽二極體逆向飽和電流的溫度特性。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-64頁，歷屆試題／電子學試題第51題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-theory-52",
+      "originalChapter": 2,
+      "year": 104,
+      "exam": "04-1",
+      "questionNumber": 4,
+      "page": "2",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "由橋式全波整流輸出漣波估算濾波電容。原卷第 4、5 題共用圖（一），對應課本圖（25）。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 2,
+        "section": "第一部分：電子學（第 1 至 25 題）",
+        "note": "由橋式全波整流輸出漣波估算濾波電容。原卷第 4、5 題共用圖（一），對應課本圖（25）。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-64頁，歷屆試題／電子學試題第52題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-theory-53",
+      "originalChapter": 2,
+      "year": 104,
+      "exam": "04-1",
+      "questionNumber": 5,
+      "page": "2",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "沿用原卷第 4 題的整流電路及訊號條件求變壓器匝數比，課本保留共圖與完整題意。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 2,
+        "section": "第一部分：電子學（第 1 至 25 題）",
+        "note": "沿用原卷第 4 題的整流電路及訊號條件求變壓器匝數比，課本保留共圖與完整題意。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-64頁，歷屆試題／電子學試題第53題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
+    },
+    {
+      "originalId": "ch02-theory-54",
+      "originalChapter": 2,
+      "year": 104,
+      "exam": "04-1",
+      "questionNumber": 6,
+      "page": "2",
+      "subject": "電子學",
+      "decision": "保留第二章",
+      "chapterEvidence": "求中間抽頭式全波整流二極體的逆向峰值電壓。",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEucGRm",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/104_4y/downloader.php?obj=MTA0LTR5LTA0LTEtc3RhbmRhcmQucGRm",
+        "sectionPage": 2,
+        "section": "第一部分：電子學（第 1 至 25 題）",
+        "note": "求中間抽頭式全波整流二極體的逆向峰值電壓。 公告答案與課本印刷答案一致，保留原題文與 ABCD。",
+        "originalSource": "課本第2-64頁，歷屆試題／電子學試題第54題。已核對課本印刷答案；統測年份、原始題號及官方來源待核實。"
+      }
     }
   ],
   "pending": [
@@ -4221,8 +4381,8 @@
       ]
     },
     {
-      "scope": "第二章其餘 95 道可練習題及第三至第十章",
-      "reason": "第二章已核彙編最新題及課本歷屆第 55～66 題，續查歷屆第 1～54 題和實習題。第一章題圖仍排在最後。"
+      "scope": "第二章其餘 87 道可練習題及第三至第十章",
+      "reason": "第二章已核彙編最新題及課本已收錄的歷屆第 46～66 題，續查歷屆第 1～45 題和實習題。歷屆第 49 題仍缺件。第一章題圖仍排在最後。"
     }
   ],
   "outOfScopeNotInBank": [
