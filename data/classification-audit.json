@@ -3566,6 +3566,80 @@
       },
       "decision": "保留第一章",
       "chapterEvidence": "比較脈波與正弦波的平均值、有效值及負載電阻的平均消耗功率，對應第一章基本波形。對應課本原題第 7 題，官方公告與既有課本答案一致。"
+    },
+    {
+      "originalId": "ch01-theory-02",
+      "originalChapter": 1,
+      "year": 92,
+      "exam": "03-1",
+      "questionNumber": 26,
+      "page": "5",
+      "subject": "電子學",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1.pdf",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-03-1-solve.pdf",
+        "section": "原卷未逐科標題，依卷首考科與前後題型核對",
+        "note": "第 25 題為串聯 RC，第 26 題轉入積體電路規模分類，第 27 題起連續考半導體。符合第一章積體電路基礎。 原卷題幹、ABCD 與課本第 2 題相符，公告答案與課本一致。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "第 25 題為串聯 RC，第 26 題轉入積體電路規模分類，第 27 題起連續考半導體。符合第一章積體電路基礎。 原卷題幹、ABCD 與課本第 2 題相符，公告答案與課本一致。"
+    },
+    {
+      "originalId": "ch01-theory-05",
+      "originalChapter": 1,
+      "year": 96,
+      "exam": "03-1",
+      "questionNumber": 32,
+      "page": "5",
+      "subject": "電子學",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS5wZGY=",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/096_4y/downloader.php?obj=OTYtNHktMDMtMS1zdGFuZGFyZC5wZGY=",
+        "section": "原卷未逐科標題，依卷首考科與前後題型核對",
+        "note": "第 25 題為電阻功率，第 26 題起進入 JFET 與半導體。第 32 題比較電晶體與真空管，符合第一章電子元件概論。 原卷題幹、ABCD 與課本第 5 題相符，公告答案與課本一致。"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "第 25 題為電阻功率，第 26 題起進入 JFET 與半導體。第 32 題比較電晶體與真空管，符合第一章電子元件概論。 原卷題幹、ABCD 與課本第 5 題相符，公告答案與課本一致。"
+    },
+    {
+      "originalId": "ch01-lab-01",
+      "originalChapter": 1,
+      "year": 91,
+      "exam": "03-2",
+      "questionNumber": 26,
+      "page": "5",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://exam2.tcte.edu.tw/EXAM/091_4y/91-4y-03-2.pdf",
+        "printedPage": 5,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/091_4y/91-4y-answer-new.pdf",
+        "section": "原卷未逐科標題，依卷首考科與前後題型核對",
+        "note": "卷首科名為電子電路與工業電子實習。第 25 題為感應電動機功率，第 26 題起進入探棒與示波器量測，接續二極體測試、SCR 與橋式整流。依原卷題群確認本題的電子電路實習內容符合第一章。 原卷題幹、ABCD 與課本第 1 題相符，公告答案與課本一致。",
+        "originalSource": "使用者提供課本照片；已核對課本印刷答案；原始統測題號及官方答案待核"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "卷首科名為電子電路與工業電子實習。第 25 題為感應電動機功率，第 26 題起進入探棒與示波器量測，接續二極體測試、SCR 與橋式整流。依原卷題群確認本題的電子電路實習內容符合第一章。 原卷題幹、ABCD 與課本第 1 題相符，公告答案與課本一致。"
+    },
+    {
+      "originalId": "ch01-lab-15",
+      "originalChapter": 1,
+      "year": 101,
+      "exam": "04-2",
+      "questionNumber": 31,
+      "page": "7",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTIucGRm",
+        "printedPage": 7,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/101_4y/downloader.php?obj=MTAxLTR5LTA0LTItc3RhbmRhcmQucGRm",
+        "section": "原卷未逐科標題，依卷首考科與前後題型核對",
+        "note": "原卷無逐科標題。本題在第 26 至 38 題的半導體與電子電路題群內，緊鄰電晶體接腳量測及 NMOS 放大器。第 25 題為數位加法器，第 39 題起轉入 RLC 與配線相關題型。實驗室火災分類符合第一章實習安全。 原卷題幹、ABCD 與課本第 15 題相符，公告答案與課本一致。",
+        "originalSource": "使用者提供課本照片；已核對課本印刷答案；原始統測題號及官方答案待核；補拍題幹或詳解已確認"
+      },
+      "decision": "保留第一章",
+      "chapterEvidence": "原卷無逐科標題。本題在第 26 至 38 題的半導體與電子電路題群內，緊鄰電晶體接腳量測及 NMOS 放大器。第 25 題為數位加法器，第 39 題起轉入 RLC 與配線相關題型。實驗室火災分類符合第一章實習安全。 原卷題幹、ABCD 與課本第 15 題相符，公告答案與課本一致。"
     }
   ],
   "pending": [
@@ -3677,8 +3751,29 @@
       ]
     },
     {
-      "scope": "第一章其餘 8 道可練習題及第二至第十章",
-      "reason": "第一章待核有年款的 92、94、96 年 03-1 三題及原卷待查的五題。第一章題圖仍排在最後。續核第一章後依序稽核第二至第十章。"
+      "scope": "課本電子學第 1 題（積體電路規模）",
+      "reason": "校方的數位邏輯題庫有相同題文，可作為題型對照。原始統測年度、考科及題號仍待核實。 暫停正式練習，完整題目及歷史紀錄保留於備存。",
+      "originalIds": [
+        "ch01-theory-01"
+      ]
+    },
+    {
+      "scope": "課本電子學第 4 題（60 Hz 角頻率）",
+      "reason": "找到室內配線技能檢定的相同數值與選項線索，仍待核實原始卷別及科目。角頻率換算也是基本電學題型。 暫停正式練習，完整題目及歷史紀錄保留於備存。",
+      "originalIds": [
+        "ch01-theory-04"
+      ]
+    },
+    {
+      "scope": "課本實習第 14 題（數位儲存式示波器）",
+      "reason": "已有課本原圖及印刷答案。以題幹、觸發來源與頻率等特徵尋找原卷，尚未定位年度及題號，儀器操作也涉及兩科共通技能。 暫停正式練習，完整題目及歷史紀錄保留於備存。",
+      "originalIds": [
+        "ch01-lab-14"
+      ]
+    },
+    {
+      "scope": "第二至第十章",
+      "reason": "第一章可練習題的科目與章節已逐題核對，未釐清題目按 ID 列待查。依序稽核第二至第十章，第一章題圖仍排在最後。"
     }
   ],
   "outOfScopeNotInBank": [

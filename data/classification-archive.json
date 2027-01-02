@@ -21979,5 +21979,159 @@
         ]
       }
     }
+  },
+  {
+    "originalId": "ch01-theory-03",
+    "originalChapter": 1,
+    "year": 94,
+    "exam": "03-1",
+    "questionNumber": 17,
+    "page": "4",
+    "subject": "基本電學",
+    "evidence": {
+      "url": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-1.pdf",
+      "printedPage": 4,
+      "answerUrl": "https://web1.tcte.edu.tw/EXAM/094_4y/94-4y-03-1-standard.pdf",
+      "section": "原卷未逐科標題，依卷首考科與前後題型核對",
+      "note": "本題位於基本電學題群，考正弦交流角頻率換算。第 16 題考穩態電流，第 18 題考負載阻抗，第 25 題仍為三相負載，第 26 題起才轉入半導體。 原卷題幹、ABCD 與課本第 3 題相符，公告答案與課本一致。"
+    },
+    "decision": "排除正式電子學練習並備存",
+    "question": {
+      "id": "ch01-theory-03",
+      "year": 94,
+      "number": 3,
+      "chapter": 1,
+      "paper": "theory",
+      "stem": "有一交流正弦波為 v(t)=155sin(377t+30°)，其頻率為多少？",
+      "options": [
+        "50Hz",
+        "60Hz",
+        "155Hz",
+        "377Hz"
+      ],
+      "answer": 1,
+      "explanation": "f=ω/(2π)=377/(2π)≈60Hz。",
+      "source": "使用者提供課本照片，已核對課本印刷答案及 94 年統測 03-1 原卷第 4 頁第 17 題與公告答案。",
+      "solution": {
+        "general": [
+          {
+            "title": "解題",
+            "text": "由 sin(ωt＋φ) 讀出 ω＝377 rad/s，f＝ω/(2π)≈60 Hz，選 B。"
+          }
+        ],
+        "guided": [
+          {
+            "title": "辨認式子中的三個量",
+            "text": "155 是峰值電壓，377 是乘在 t 前的角頻率，30° 是初相角。"
+          },
+          {
+            "title": "把每秒弧度換成每秒週期",
+            "text": "相位走完 2π 弧度才是一個週期，所以 377 rad/s 除以 2π 約為 60 Hz。"
+          },
+          {
+            "title": "檢查選項的單位",
+            "text": "155 的單位是伏特，377 的單位是 rad/s。題目要 Hz，選 B。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "originalId": "ch01-theory-01",
+    "originalChapter": 1,
+    "year": 0,
+    "exam": null,
+    "questionNumber": null,
+    "page": null,
+    "subject": "待查",
+    "evidence": {
+      "section": "統測原卷待查",
+      "note": "校方的數位邏輯題庫有相同題文，可作為題型對照。原始統測年度、考科及題號仍待核實。",
+      "comparisonUrl": "https://www.zdhs.chc.edu.tw/ezfiles/0/1000/img/44/200197623.pdf#page=2"
+    },
+    "decision": "科目待查，暫停正式練習並備存",
+    "question": {
+      "id": "ch01-theory-01",
+      "year": 0,
+      "number": 1,
+      "chapter": 1,
+      "paper": "theory",
+      "stem": "積體電路中，依邏輯閘數目之多寡分類，且由多到少排序，何者正確？",
+      "options": [
+        "SSI > MSI > LSI > VLSI",
+        "VLSI > ULSI > LSI > MSI",
+        "ULSI > VLSI > SSI > LSI",
+        "ULSI > VLSI > MSI > SSI"
+      ],
+      "answer": 3,
+      "explanation": "由大至小：ULSI、VLSI、LSI、MSI、SSI。",
+      "source": "使用者提供課本照片；已核對課本印刷答案；原始統測題號及官方答案待核"
+    }
+  },
+  {
+    "originalId": "ch01-theory-04",
+    "originalChapter": 1,
+    "year": 0,
+    "exam": null,
+    "questionNumber": null,
+    "page": null,
+    "subject": "待查",
+    "evidence": {
+      "section": "統測原卷待查",
+      "note": "找到室內配線技能檢定的相同數值與選項線索，仍待核實原始卷別及科目。角頻率換算也是基本電學題型。",
+      "comparisonUrl": "https://certpass.tw/sessions/34503"
+    },
+    "decision": "科目待查，暫停正式練習並備存",
+    "question": {
+      "id": "ch01-theory-04",
+      "year": 0,
+      "number": 4,
+      "chapter": 1,
+      "paper": "theory",
+      "stem": "交流電的頻率為60Hz，則其角頻率為多少？",
+      "options": [
+        "60弧/秒",
+        "220弧/秒",
+        "377弧/秒",
+        "480弧/秒"
+      ],
+      "answer": 2,
+      "explanation": "ω=2πf≈377 rad/s。",
+      "source": "使用者提供課本照片；已核對課本印刷答案；原始統測題號及官方答案待核"
+    }
+  },
+  {
+    "originalId": "ch01-lab-14",
+    "originalChapter": 1,
+    "year": 0,
+    "exam": null,
+    "questionNumber": null,
+    "page": null,
+    "subject": "待查",
+    "evidence": {
+      "section": "統測原卷待查",
+      "note": "已有課本原圖及印刷答案。以題幹、觸發來源與頻率等特徵尋找原卷，尚未定位年度及題號，儀器操作也涉及兩科共通技能。"
+    },
+    "decision": "科目待查，暫停正式練習並備存",
+    "question": {
+      "id": "ch01-lab-14",
+      "year": 0,
+      "number": 14,
+      "chapter": 1,
+      "paper": "lab",
+      "stem": "如圖(4)為一數位儲存式示波器在直流檔位下的量測畫面，請問下列敘述何者有誤？",
+      "options": [
+        "觸發信號源為Ch1",
+        "信號Vo1與Vo2的頻率約為10kHz",
+        "Ch2信號的平均值Vo2(ave)約為5V",
+        "Ch1信號Vo1的峰對峰振幅約為20V"
+      ],
+      "answer": 2,
+      "explanation": "CH2平均位置低於零位一格，平均值約−5V；週期約2.5×40μs=100μs。",
+      "source": "使用者提供課本照片；已核對課本印刷答案；原始統測題號及官方答案待核",
+      "images": [
+        "data/ch01-figures/legacy/ch01-lab-14-01.png"
+      ]
+    }
   }
 ]
