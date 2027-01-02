@@ -2509,12 +2509,165 @@
         "note": "卷首列電子電路實習、計算機概論與微處理機實習。前段含類比電子電路實驗，第 21 題起轉入電腦儲存等資訊題。依實際電路及相鄰題型判定，原卷無逐科標題。"
       },
       "chapterEvidence": "比較正弦輸入與兩個遲滯門檻，判斷輸出波形，承第 10、11 題。"
+    },
+    {
+      "originalId": "ch11-latest-93-03-1-46",
+      "originalChapter": 11,
+      "year": 93,
+      "exam": "03-1",
+      "questionNumber": 46,
+      "page": "7",
+      "subject": "電子學",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/093_4y/93-4y-03-1.pdf",
+        "printedPage": 7,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/093_4y/93-4y-03-1-finalsolve.pdf",
+        "section": "依卷首考科、實際題型及相鄰題型核對",
+        "note": "卷首列基本電學、電子學。原卷第 7 頁第 41～42 題為功率放大器，第 43～46 題為運算放大器特性與應用。"
+      },
+      "decision": "移至第十章",
+      "targetChapter": 10,
+      "chapterEvidence": "辨識單級運算放大器非反相積分器，對應第十章的運算放大器應用。"
+    },
+    {
+      "originalId": "ch11-latest-92-04-2-5",
+      "originalChapter": 11,
+      "year": 92,
+      "exam": "04-2",
+      "questionNumber": 5,
+      "page": "2",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-04-2.pdf",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-04-2-solve.pdf",
+        "section": "依卷首考科、實際題型及相鄰題型核對",
+        "note": "卷首列電子電路實習、計算機概論與微處理機實習。類比振盪、波形整形、555 及濾波題位於前段電子電路題群，第 21 題起為電腦相關題。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "運算放大器遲滯式波形整形，與第 6 題共用圖（三）。"
+    },
+    {
+      "originalId": "ch11-latest-92-04-2-6",
+      "originalChapter": 11,
+      "year": 92,
+      "exam": "04-2",
+      "questionNumber": 6,
+      "page": "2",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-04-2.pdf",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-04-2-solve.pdf",
+        "section": "依卷首考科、實際題型及相鄰題型核對",
+        "note": "卷首列電子電路實習、計算機概論與微處理機實習。類比振盪、波形整形、555 及濾波題位於前段電子電路題群，第 21 題起為電腦相關題。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "由遲滯門檻及參考輸入判定輸出飽和狀態，承第 5 題。"
+    },
+    {
+      "originalId": "ch11-latest-92-04-2-7",
+      "originalChapter": 11,
+      "year": 92,
+      "exam": "04-2",
+      "questionNumber": 7,
+      "page": "2",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-04-2.pdf",
+        "printedPage": 2,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-04-2-solve.pdf",
+        "section": "依卷首考科、實際題型及相鄰題型核對",
+        "note": "卷首列電子電路實習、計算機概論與微處理機實習。類比振盪、波形整形、555 及濾波題位於前段電子電路題群，第 21 題起為電腦相關題。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "石英晶體壓電效應、厚度與振盪頻率。"
+    },
+    {
+      "originalId": "ch11-latest-92-04-2-8",
+      "originalChapter": 11,
+      "year": 92,
+      "exam": "04-2",
+      "questionNumber": 8,
+      "page": "3",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-04-2.pdf",
+        "printedPage": 3,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-04-2-solve.pdf",
+        "section": "依卷首考科、實際題型及相鄰題型核對",
+        "note": "卷首列電子電路實習、計算機概論與微處理機實習。類比振盪、波形整形、555 及濾波題位於前段電子電路題群，第 21 題起為電腦相關題。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "辨識 RC 弛張振盪器為無穩態電路，與第 9 題共用圖（四）。"
+    },
+    {
+      "originalId": "ch11-latest-92-04-2-9",
+      "originalChapter": 11,
+      "year": 92,
+      "exam": "04-2",
+      "questionNumber": 9,
+      "page": "3",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-04-2.pdf",
+        "printedPage": 3,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-04-2-solve.pdf",
+        "section": "依卷首考科、實際題型及相鄰題型核對",
+        "note": "卷首列電子電路實習、計算機概論與微處理機實習。類比振盪、波形整形、555 及濾波題位於前段電子電路題群，第 21 題起為電腦相關題。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "核對弛張振盪器的回授因數、門檻、週期與占空比，承第 8 題。"
+    },
+    {
+      "originalId": "ch11-latest-92-04-2-12",
+      "originalChapter": 11,
+      "year": 92,
+      "exam": "04-2",
+      "questionNumber": 12,
+      "page": "3",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-04-2.pdf",
+        "printedPage": 3,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-04-2-solve.pdf",
+        "section": "依卷首考科、實際題型及相鄰題型核對",
+        "note": "卷首列電子電路實習、計算機概論與微處理機實習。類比振盪、波形整形、555 及濾波題位於前段電子電路題群，第 21 題起為電腦相關題。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "辨識 555 定時 IC 的輸出及電源、閾值接腳。"
+    },
+    {
+      "originalId": "ch11-latest-92-04-2-18",
+      "originalChapter": 11,
+      "year": 92,
+      "exam": "04-2",
+      "questionNumber": 18,
+      "page": "4",
+      "subject": "電子學實習",
+      "evidence": {
+        "url": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-04-2.pdf",
+        "printedPage": 4,
+        "answerUrl": "https://web1.tcte.edu.tw/EXAM/092_4y/92-4y-04-2-solve.pdf",
+        "section": "依卷首考科、實際題型及相鄰題型核對",
+        "note": "卷首列電子電路實習、計算機概論與微處理機實習。類比振盪、波形整形、555 及濾波題位於前段電子電路題群，第 21 題起為電腦相關題。"
+      },
+      "decision": "保留第十一章",
+      "chapterEvidence": "比較 RC 高低通的截止頻率及串接成帶通的條件。"
     }
   ],
   "pending": [
     {
-      "scope": "第十一章其餘 37 道可練習題",
+      "scope": "第十一章其餘 25 道可練習題",
       "reason": "依年、考科與原卷科目分段逐批覆核，優先查近批收錄的基本電學與實習候選題。"
+    },
+    {
+      "scope": "92 年二技電機類、電子類共卷第 31、32 題",
+      "reason": "第 31、32 題共用圖（二十），只含訊號源、電阻及電容，考一階 RC 高通響應與截止頻率，電子學濾波器及電路學均可能涵蓋。前一題及後續題為電晶體、放大器與回授，但卷面無分科標示，也缺逐題命題資料及課本對照。整組暫停正式練習並完整備存。",
+      "originalIds": [
+        "ch11-latest-92-2y-01-1-31",
+        "ch11-latest-92-2y-01-1-32"
+      ]
     },
     {
       "scope": "94 年二技電機類、電子類共卷第 40 題",
